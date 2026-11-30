@@ -40029,15 +40029,21 @@
     "labels": [
       {
         "color": "94A3B8",
-        "description": "Anything related to Vector's regression tests",
-        "id": 2037052127404765272,
-        "name": "domain:regression tests"
+        "description": "Anything related to Vector's internal tests",
+        "id": 5489522564843688803,
+        "name": "domain:tests"
+      },
+      {
+        "color": "94A3B8",
+        "description": "Anything related to Vector's performance",
+        "id": 7501419672228520413,
+        "name": "domain:performance"
       }
     ],
     "number": 12447,
     "state": "closed",
     "title": "`fluent_remap_aws_firehose` is not functional",
-    "updated_at": "2022-12-24T01:38:06Z",
+    "updated_at": "2026-11-20T16:18:27Z",
     "user": {
       "login": "blt"
     }
@@ -46261,7 +46267,7 @@
     "number": 12710,
     "state": "open",
     "title": "New transform: trace to metric",
-    "updated_at": "2026-05-29T23:41:19Z",
+    "updated_at": "2026-11-24T13:45:01Z",
     "user": {
       "login": "kamalmarhubi"
     }
@@ -49391,21 +49397,27 @@
     "labels": [
       {
         "color": "94A3B8",
+        "description": "Anything related to Vector's internal tests",
+        "id": 5489522564843688803,
+        "name": "domain:tests"
+      },
+      {
+        "color": "94A3B8",
         "description": "Anything related to Vector's CI environment",
         "id": 6526936644602743638,
         "name": "domain:ci"
       },
       {
         "color": "94A3B8",
-        "description": "Anything related to Vector's regression tests",
-        "id": 2037052127404765272,
-        "name": "domain:regression tests"
+        "description": "Anything related to Vector's performance",
+        "id": 7501419672228520413,
+        "name": "domain:performance"
       }
     ],
     "number": 12847,
     "state": "closed",
     "title": "Investigate `syslog_log2metric_humio_metrics` and `syslog_log2metric_splunk_hec_metrics` soaks",
-    "updated_at": "2022-06-03T21:45:45Z",
+    "updated_at": "2026-11-20T16:18:13Z",
     "user": {
       "login": "wbew"
     }
@@ -52772,22 +52784,22 @@
     "labels": [
       {
         "color": "94A3B8",
-        "description": "Anything related to Vector's performance",
-        "id": 7501419672228520413,
-        "name": "domain:performance"
+        "description": "Anything related to Vector's internal tests",
+        "id": 5489522564843688803,
+        "name": "domain:tests"
       },
       {
         "color": "94A3B8",
-        "description": "Anything related to Vector's regression tests",
-        "id": 2037052127404765272,
-        "name": "domain:regression tests"
+        "description": "Anything related to Vector's performance",
+        "id": 7501419672228520413,
+        "name": "domain:performance"
       }
     ],
     "number": 12999,
     "pull_request": {},
     "state": "closed",
     "title": "chore(soak tests): Add file-to-blackhole soak test",
-    "updated_at": "2022-06-07T14:30:24Z",
+    "updated_at": "2026-11-20T16:17:51Z",
     "user": {
       "login": "bruceg"
     }
@@ -84474,12 +84486,19 @@
     "draft": true,
     "id": 1052542784,
     "issue_type": null,
-    "labels": [],
+    "labels": [
+      {
+        "color": "BDC3CD",
+        "description": "Pull requests that are awaiting their author.",
+        "id": 1951021668007277535,
+        "name": "meta:awaiting author"
+      }
+    ],
     "number": 14369,
     "pull_request": {},
     "state": "open",
     "title": "feat(grafana): add initial grafana dashboard",
-    "updated_at": "2025-07-10T15:43:13Z",
+    "updated_at": "2026-11-25T14:12:37Z",
     "user": {
       "login": "zamazan4ik"
     }
@@ -96334,16 +96353,16 @@
       },
       {
         "color": "94A3B8",
-        "description": "Anything related to Vector's regression tests",
-        "id": 2037052127404765272,
-        "name": "domain:regression tests"
+        "description": "Anything related to Vector's performance",
+        "id": 7501419672228520413,
+        "name": "domain:performance"
       }
     ],
     "number": 14912,
     "pull_request": {},
     "state": "closed",
     "title": "chore(soak tests): Add templated tags to log2metric soaks",
-    "updated_at": "2022-10-28T17:01:27Z",
+    "updated_at": "2026-11-20T16:17:37Z",
     "user": {
       "login": "bruceg"
     }
@@ -96411,19 +96430,13 @@
         "description": "Anything related to Vector's performance",
         "id": 7501419672228520413,
         "name": "domain:performance"
-      },
-      {
-        "color": "94A3B8",
-        "description": "Anything related to Vector's regression tests",
-        "id": 2037052127404765272,
-        "name": "domain:regression tests"
       }
     ],
     "number": 14915,
     "pull_request": {},
     "state": "closed",
     "title": "Revert \"enhancement(log_to_metric transform): Pre-parse all templates…",
-    "updated_at": "2022-10-21T22:19:57Z",
+    "updated_at": "2026-11-20T16:17:23Z",
     "user": {
       "login": "bruceg"
     }
@@ -111230,12 +111243,18 @@
         "description": "Anything `aws_cloudwatch_logs` sink related",
         "id": 7130733453807572296,
         "name": "sink:aws_cloudwatch_logs"
+      },
+      {
+        "color": "94A3B8",
+        "description": "Related to the global `log_namespace` config setting",
+        "id": 3046228147490997769,
+        "name": "domain:log_namespace"
       }
     ],
     "number": 15539,
     "state": "open",
     "title": "Sometimes `payload` is zero length...",
-    "updated_at": "2026-02-21T20:39:08Z",
+    "updated_at": "2026-11-30T14:13:20Z",
     "user": {
       "login": "solidsnack"
     }
@@ -114993,6 +115012,12 @@
     "issue_type": null,
     "labels": [
       {
+        "color": "94A3B8",
+        "description": "Anything related to Vector's internal tests",
+        "id": 5489522564843688803,
+        "name": "domain:tests"
+      },
+      {
         "color": "C5A7D5",
         "description": "A code change that does not add user value.",
         "id": 2473344330675535720,
@@ -115003,18 +115028,12 @@
         "description": "Anything related to Vector's performance",
         "id": 7501419672228520413,
         "name": "domain:performance"
-      },
-      {
-        "color": "94A3B8",
-        "description": "Anything related to Vector's regression tests",
-        "id": 2037052127404765272,
-        "name": "domain:regression tests"
       }
     ],
     "number": 15705,
     "state": "open",
     "title": "Add performance regression test(s) for metric components",
-    "updated_at": "2023-01-12T00:53:34Z",
+    "updated_at": "2026-11-20T16:16:27Z",
     "user": {
       "login": "bruceg"
     }

@@ -1,7 +1,7 @@
 {
-  "collectedAt": "2026-11-20T14:25:53.330032+00:00",
-  "excludedDrafts": 25,
-  "openPrs": 169,
+  "collectedAt": "2026-11-30T18:59:28.874097+00:00",
+  "excludedDrafts": 29,
+  "openPrs": 188,
   "prs": [
     {
       "linkedIssues": [],
@@ -756,44 +756,6 @@
       "updatedAt": "2026-09-02T17:15:36+00:00"
     },
     {
-      "linkedIssues": [
-        {
-          "number": 3031,
-          "reactions": 0,
-          "repository": "quickwit-oss/tantivy",
-          "state": "CLOSED",
-          "title": "QueryParser::parse_query panics on `- *` instead of returning Err (Exist query without a field)",
-          "unattributedComments": 0,
-          "uniqueCommenters": 0
-        }
-      ],
-      "number": 3075,
-      "reactions": 2,
-      "title": "fix(query-grammar): handle set_field(None) on Exists without panic",
-      "unattributedComments": 0,
-      "uniqueCommenters": 0,
-      "updatedAt": "2026-09-05T03:30:57+00:00"
-    },
-    {
-      "linkedIssues": [
-        {
-          "number": 2666,
-          "reactions": 0,
-          "repository": "quickwit-oss/tantivy",
-          "state": "OPEN",
-          "title": "IndexWriter's committed_opstamp is never updated after commits, breaking rollback and causing data integrity issues",
-          "unattributedComments": 0,
-          "uniqueCommenters": 0
-        }
-      ],
-      "number": 3105,
-      "reactions": 2,
-      "title": "Fix IndexWriter::commit_opstamp() never updating after a successful commit (#2666)",
-      "unattributedComments": 0,
-      "uniqueCommenters": 1,
-      "updatedAt": "2026-11-19T21:21:47+00:00"
-    },
-    {
       "linkedIssues": [],
       "number": 3113,
       "reactions": 1,
@@ -1005,15 +967,6 @@
       "updatedAt": "2026-10-11T10:00:58+00:00"
     },
     {
-      "linkedIssues": [],
-      "number": 3184,
-      "reactions": 1,
-      "title": "Bump ossf/scorecard-action from 2.4.4 to 2.5.0",
-      "unattributedComments": 0,
-      "uniqueCommenters": 1,
-      "updatedAt": "2026-11-17T12:57:49+00:00"
-    },
-    {
       "linkedIssues": [
         {
           "number": 3186,
@@ -1142,7 +1095,7 @@
       "title": "aggregation: charge the term dictionary of computed text sources against the memory limit",
       "unattributedComments": 0,
       "uniqueCommenters": 1,
-      "updatedAt": "2026-11-09T14:38:25+00:00"
+      "updatedAt": "2026-11-20T19:02:42+00:00"
     },
     {
       "linkedIssues": [],
@@ -1215,7 +1168,7 @@
       "title": "Fix sloppy phrase queries matching extra documents when scoring is disabled",
       "unattributedComments": 0,
       "uniqueCommenters": 2,
-      "updatedAt": "2026-10-28T17:32:05+00:00"
+      "updatedAt": "2026-11-25T11:28:59+00:00"
     },
     {
       "linkedIssues": [],
@@ -1269,7 +1222,7 @@
       "title": "Memoize jitexpr value sources per input term ord",
       "unattributedComments": 0,
       "uniqueCommenters": 1,
-      "updatedAt": "2026-11-04T12:35:06+00:00"
+      "updatedAt": "2026-11-30T14:44:46+00:00"
     },
     {
       "linkedIssues": [],
@@ -1389,16 +1342,7 @@
       "title": "fix(query): preserve phrase slop above 255",
       "unattributedComments": 0,
       "uniqueCommenters": 2,
-      "updatedAt": "2026-11-06T18:21:05+00:00"
-    },
-    {
-      "linkedIssues": [],
-      "number": 3249,
-      "reactions": 1,
-      "title": "Bump github/codeql-action/upload-sarif from 4.36.1 to 4.39.3",
-      "unattributedComments": 0,
-      "uniqueCommenters": 1,
-      "updatedAt": "2026-11-06T20:04:00+00:00"
+      "updatedAt": "2026-11-20T18:59:58+00:00"
     },
     {
       "linkedIssues": [],
@@ -1445,7 +1389,7 @@
       "title": "Use injected BM25 statistics in PhrasePrefixQuery",
       "unattributedComments": 0,
       "uniqueCommenters": 1,
-      "updatedAt": "2026-11-12T14:39:58+00:00"
+      "updatedAt": "2026-11-20T18:59:44+00:00"
     },
     {
       "linkedIssues": [
@@ -1484,15 +1428,6 @@
       "unattributedComments": 0,
       "uniqueCommenters": 1,
       "updatedAt": "2026-11-13T12:26:13+00:00"
-    },
-    {
-      "linkedIssues": [],
-      "number": 3267,
-      "reactions": 1,
-      "title": "Stream postings from automaton into Bitsets",
-      "unattributedComments": 0,
-      "uniqueCommenters": 2,
-      "updatedAt": "2026-11-20T09:11:04+00:00"
     },
     {
       "linkedIssues": [
@@ -1548,6 +1483,276 @@
       "unattributedComments": 0,
       "uniqueCommenters": 1,
       "updatedAt": "2026-11-20T08:37:58+00:00"
+    },
+    {
+      "linkedIssues": [],
+      "number": 3274,
+      "reactions": 2,
+      "title": "Support sorting by IP address in SortByErasedType",
+      "unattributedComments": 0,
+      "uniqueCommenters": 1,
+      "updatedAt": "2026-11-21T09:36:43+00:00"
+    },
+    {
+      "linkedIssues": [],
+      "number": 3275,
+      "reactions": 2,
+      "title": "Preserve mixed integer and float ordering in TopDocs",
+      "unattributedComments": 0,
+      "uniqueCommenters": 1,
+      "updatedAt": "2026-11-21T09:50:01+00:00"
+    },
+    {
+      "linkedIssues": [
+        {
+          "number": 3276,
+          "reactions": 0,
+          "repository": "quickwit-oss/tantivy",
+          "state": "OPEN",
+          "title": "`save_metas` does not sync the directory after writing `meta.json`",
+          "unattributedComments": 0,
+          "uniqueCommenters": 0
+        }
+      ],
+      "number": 3277,
+      "reactions": 2,
+      "title": "Sync directory after writing `meta.json` in `save_metas`",
+      "unattributedComments": 0,
+      "uniqueCommenters": 1,
+      "updatedAt": "2026-11-21T12:26:32+00:00"
+    },
+    {
+      "linkedIssues": [
+        {
+          "number": 2891,
+          "reactions": 0,
+          "repository": "quickwit-oss/tantivy",
+          "state": "OPEN",
+          "title": "Missing key handling in cardinality is glitchy",
+          "unattributedComments": 0,
+          "uniqueCommenters": 0
+        }
+      ],
+      "number": 3279,
+      "reactions": 2,
+      "title": "Fix cross-segment cardinality HLL consistency for missing keys and numeric types",
+      "unattributedComments": 0,
+      "uniqueCommenters": 1,
+      "updatedAt": "2026-11-23T05:36:07+00:00"
+    },
+    {
+      "linkedIssues": [],
+      "number": 3280,
+      "reactions": 1,
+      "title": "Align stop word and stemmer language coverage at 41 languages",
+      "unattributedComments": 0,
+      "uniqueCommenters": 1,
+      "updatedAt": "2026-11-23T11:10:35+00:00"
+    },
+    {
+      "linkedIssues": [],
+      "number": 3282,
+      "reactions": 1,
+      "title": "Bump ossf/scorecard-action from 2.4.4 to 2.6.0",
+      "unattributedComments": 0,
+      "uniqueCommenters": 1,
+      "updatedAt": "2026-11-23T20:04:06+00:00"
+    },
+    {
+      "linkedIssues": [],
+      "number": 3283,
+      "reactions": 1,
+      "title": "Copy position deltas directly when merging postings",
+      "unattributedComments": 0,
+      "uniqueCommenters": 2,
+      "updatedAt": "2026-11-24T06:05:26+00:00"
+    },
+    {
+      "linkedIssues": [],
+      "number": 3284,
+      "reactions": 1,
+      "title": "Build the block-wand BM25 weight only for full postings blocks",
+      "unattributedComments": 0,
+      "uniqueCommenters": 2,
+      "updatedAt": "2026-11-24T06:05:07+00:00"
+    },
+    {
+      "linkedIssues": [
+        {
+          "number": 3287,
+          "reactions": 0,
+          "repository": "quickwit-oss/tantivy",
+          "state": "OPEN",
+          "title": "SegmentPostings::seek is linear in the blocks it passes (single-level skip list), which slows conjunctions with a long filter term",
+          "unattributedComments": 0,
+          "uniqueCommenters": 1
+        }
+      ],
+      "number": 3290,
+      "reactions": 1,
+      "title": "Speed up skip reader seeks",
+      "unattributedComments": 0,
+      "uniqueCommenters": 1,
+      "updatedAt": "2026-11-25T15:05:24+00:00"
+    },
+    {
+      "linkedIssues": [],
+      "number": 3291,
+      "reactions": 0,
+      "title": "Optimize SSTable lookups with lazy TermInfo decoding",
+      "unattributedComments": 0,
+      "uniqueCommenters": 1,
+      "updatedAt": "2026-11-28T15:25:43+00:00"
+    },
+    {
+      "linkedIssues": [
+        {
+          "number": 2979,
+          "reactions": 0,
+          "repository": "quickwit-oss/tantivy",
+          "state": "OPEN",
+          "title": "term aggregation sort order isn't entire match with ES on ties",
+          "unattributedComments": 0,
+          "uniqueCommenters": 0
+        }
+      ],
+      "number": 3292,
+      "reactions": 1,
+      "title": "fix: break ties in terms aggregations by key",
+      "unattributedComments": 0,
+      "uniqueCommenters": 1,
+      "updatedAt": "2026-11-27T16:31:45+00:00"
+    },
+    {
+      "linkedIssues": [],
+      "number": 3294,
+      "reactions": 0,
+      "title": "Delete uncommitted documents in delete_all_documents",
+      "unattributedComments": 0,
+      "uniqueCommenters": 1,
+      "updatedAt": "2026-11-26T16:50:48+00:00"
+    },
+    {
+      "linkedIssues": [],
+      "number": 3296,
+      "reactions": 1,
+      "title": "Bump github/codeql-action/upload-sarif from 4.36.1 to 4.39.5",
+      "unattributedComments": 0,
+      "uniqueCommenters": 1,
+      "updatedAt": "2026-11-26T20:03:14+00:00"
+    },
+    {
+      "linkedIssues": [
+        {
+          "number": 2634,
+          "reactions": 0,
+          "repository": "quickwit-oss/tantivy",
+          "state": "OPEN",
+          "title": "Panic: \"The IndexWriter does not have any lock\"",
+          "unattributedComments": 0,
+          "uniqueCommenters": 0
+        }
+      ],
+      "number": 3297,
+      "reactions": 1,
+      "title": "Keep the directory lock when rollback() fails",
+      "unattributedComments": 0,
+      "uniqueCommenters": 1,
+      "updatedAt": "2026-11-26T22:44:46+00:00"
+    },
+    {
+      "linkedIssues": [],
+      "number": 3300,
+      "reactions": 0,
+      "title": "Optimize vint encode/decode hot paths in tantivy-common",
+      "unattributedComments": 0,
+      "uniqueCommenters": 1,
+      "updatedAt": "2026-11-28T13:47:55+00:00"
+    },
+    {
+      "linkedIssues": [],
+      "number": 3304,
+      "reactions": 1,
+      "title": "Decode posting blocks directly into bitset windows",
+      "unattributedComments": 0,
+      "uniqueCommenters": 1,
+      "updatedAt": "2026-11-30T09:42:02+00:00"
+    },
+    {
+      "linkedIssues": [
+        {
+          "number": 3299,
+          "reactions": 0,
+          "repository": "quickwit-oss/tantivy",
+          "state": "OPEN",
+          "title": "`BitSetDocSet::from` panics on an empty `BitSet` (`max_value == 0`)",
+          "unattributedComments": 0,
+          "uniqueCommenters": 1
+        }
+      ],
+      "number": 3305,
+      "reactions": 1,
+      "title": "Fix panic in BitSet::first_non_empty_bucket when bucket is out of range",
+      "unattributedComments": 0,
+      "uniqueCommenters": 1,
+      "updatedAt": "2026-11-30T00:17:27+00:00"
+    },
+    {
+      "linkedIssues": [
+        {
+          "number": 2216,
+          "reactions": 0,
+          "repository": "quickwit-oss/tantivy",
+          "state": "OPEN",
+          "title": "RefValue::Array is not indexed",
+          "unattributedComments": 0,
+          "uniqueCommenters": 0
+        }
+      ],
+      "number": 3306,
+      "reactions": 1,
+      "title": "Index ReferenceValue::Array elements for regular fields",
+      "unattributedComments": 0,
+      "uniqueCommenters": 1,
+      "updatedAt": "2026-11-30T00:32:33+00:00"
+    },
+    {
+      "linkedIssues": [
+        {
+          "number": 2720,
+          "reactions": 0,
+          "repository": "quickwit-oss/tantivy",
+          "state": "OPEN",
+          "title": "IndexWriter.delete_term() can fail silently",
+          "unattributedComments": 0,
+          "uniqueCommenters": 0
+        }
+      ],
+      "number": 3307,
+      "reactions": 1,
+      "title": "Add IndexWriter::try_delete_term that reports invalid terms",
+      "unattributedComments": 0,
+      "uniqueCommenters": 1,
+      "updatedAt": "2026-11-30T09:52:07+00:00"
+    },
+    {
+      "linkedIssues": [
+        {
+          "number": 2805,
+          "reactions": 0,
+          "repository": "quickwit-oss/tantivy",
+          "state": "OPEN",
+          "title": "behavior change in TopDocs#order_by_u64_field",
+          "unattributedComments": 0,
+          "uniqueCommenters": 1
+        }
+      ],
+      "number": 3308,
+      "reactions": 1,
+      "title": "Fix TopDocs::order_by_u64_field docs about non-u64 fields",
+      "unattributedComments": 0,
+      "uniqueCommenters": 1,
+      "updatedAt": "2026-11-30T09:56:00+00:00"
     }
   ],
   "repository": "quickwit-oss/tantivy",

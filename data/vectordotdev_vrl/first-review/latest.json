@@ -1,8 +1,8 @@
 {
-  "collectedAt": "2026-11-20T14:23:27.539172+00:00",
-  "excludedAwaitingAuthorPrs": 20,
-  "excludedBotPrs": 11,
-  "excludedDrafts": 14,
+  "collectedAt": "2026-11-30T18:18:32.048630+00:00",
+  "excludedAwaitingAuthorPrs": 21,
+  "excludedBotPrs": 3,
+  "excludedDrafts": 15,
   "openPrs": 53,
   "prs": [
     {
@@ -15,19 +15,55 @@
       "createdAt": "2026-10-31T17:17:21+00:00",
       "number": 2032,
       "title": "enhancement(compiler): cache structurally-constant object literals",
-      "updatedAt": "2026-11-20T14:22:55+00:00"
+      "updatedAt": "2026-11-30T16:16:51+00:00"
     },
     {
       "createdAt": "2026-11-02T12:50:32+00:00",
       "number": 2036,
       "title": "enhancement(stdlib): accept an array of formats in parse_timestamp",
-      "updatedAt": "2026-11-04T01:36:33+00:00"
+      "updatedAt": "2026-11-21T14:32:57+00:00"
     },
     {
       "createdAt": "2026-11-18T00:19:09+00:00",
       "number": 2071,
       "title": "chore(deps): replace serde_yaml_ng with serde-saphyr",
       "updatedAt": "2026-11-18T00:41:01+00:00"
+    },
+    {
+      "createdAt": "2026-11-23T02:24:45+00:00",
+      "number": 2076,
+      "title": "enhancement(stdlib): Optimize `unnest` to avoid redundant clones and map/key churn",
+      "updatedAt": "2026-11-23T02:27:56+00:00"
+    },
+    {
+      "createdAt": "2026-11-23T02:25:25+00:00",
+      "number": 2077,
+      "title": "enhancement(stdlib): eliminate full-payload clones and path allocations in `get`",
+      "updatedAt": "2026-11-23T03:30:23+00:00"
+    },
+    {
+      "createdAt": "2026-11-23T02:28:09+00:00",
+      "number": 2078,
+      "title": "enhancement(stdlib): Optimise del to eliminate cloning and redundant lookups",
+      "updatedAt": "2026-11-23T03:56:17+00:00"
+    },
+    {
+      "createdAt": "2026-11-24T16:27:26+00:00",
+      "number": 2084,
+      "title": "feat(stdlib): add parse_ddtags function",
+      "updatedAt": "2026-11-24T16:52:03+00:00"
+    },
+    {
+      "createdAt": "2026-11-25T19:48:20+00:00",
+      "number": 2087,
+      "title": "enhancement(value): avoid a temporary Vec when building an ObjectMap from an array",
+      "updatedAt": "2026-11-25T20:05:42+00:00"
+    },
+    {
+      "createdAt": "2026-11-29T21:42:48+00:00",
+      "number": 2089,
+      "title": "enhancement(stdlib): use lz4rip for encode_lz4 and decode_lz4",
+      "updatedAt": "2026-11-29T21:46:03+00:00"
     }
   ],
   "repository": "vectordotdev/vrl",

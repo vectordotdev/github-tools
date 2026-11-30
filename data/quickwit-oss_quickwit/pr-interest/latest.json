@@ -1,7 +1,7 @@
 {
-  "collectedAt": "2026-11-20T14:24:53.711871+00:00",
-  "excludedDrafts": 42,
-  "openPrs": 177,
+  "collectedAt": "2026-11-30T18:59:15.120311+00:00",
+  "excludedDrafts": 43,
+  "openPrs": 176,
   "prs": [
     {
       "linkedIssues": [],
@@ -588,7 +588,7 @@
       "title": "feat(storage): add per-bucket S3 configuration via storage.s3.buckets",
       "unattributedComments": 0,
       "uniqueCommenters": 4,
-      "updatedAt": "2026-11-12T08:24:04+00:00"
+      "updatedAt": "2026-11-27T13:39:51+00:00"
     },
     {
       "linkedIssues": [],
@@ -607,15 +607,6 @@
       "unattributedComments": 0,
       "uniqueCommenters": 0,
       "updatedAt": "2026-10-22T22:50:30+00:00"
-    },
-    {
-      "linkedIssues": [],
-      "number": 6590,
-      "reactions": 0,
-      "title": "Add IPFS storage backend support",
-      "unattributedComments": 0,
-      "uniqueCommenters": 2,
-      "updatedAt": "2026-10-22T22:50:20+00:00"
     },
     {
       "linkedIssues": [],
@@ -689,44 +680,6 @@
       "unattributedComments": 0,
       "uniqueCommenters": 2,
       "updatedAt": "2026-11-04T18:12:40+00:00"
-    },
-    {
-      "linkedIssues": [
-        {
-          "number": 6672,
-          "reactions": 0,
-          "repository": "quickwit-oss/quickwit",
-          "state": "OPEN",
-          "title": "Azure: indexer fails with storage error(kind=Unauthorized) exactly 24h after startup when using Workload Identity",
-          "unattributedComments": 0,
-          "uniqueCommenters": 2
-        }
-      ],
-      "number": 6687,
-      "reactions": 1,
-      "title": "fix(storage): re-read the Azure federated token file on every exchange",
-      "unattributedComments": 0,
-      "uniqueCommenters": 0,
-      "updatedAt": "2026-11-04T18:12:46+00:00"
-    },
-    {
-      "linkedIssues": [
-        {
-          "number": 6672,
-          "reactions": 0,
-          "repository": "quickwit-oss/quickwit",
-          "state": "OPEN",
-          "title": "Azure: indexer fails with storage error(kind=Unauthorized) exactly 24h after startup when using Workload Identity",
-          "unattributedComments": 0,
-          "uniqueCommenters": 2
-        }
-      ],
-      "number": 6693,
-      "reactions": 2,
-      "title": "Migrate Azure blob storage to azure_storage_blob 1.0.0",
-      "unattributedComments": 0,
-      "uniqueCommenters": 2,
-      "updatedAt": "2026-11-04T18:12:52+00:00"
     },
     {
       "linkedIssues": [
@@ -822,44 +775,6 @@
       "updatedAt": "2026-11-16T11:01:24+00:00"
     },
     {
-      "linkedIssues": [
-        {
-          "number": 6676,
-          "reactions": 0,
-          "repository": "quickwit-oss/quickwit",
-          "state": "OPEN",
-          "title": "doc_count_error_upper_bound is higher than necessary",
-          "unattributedComments": 0,
-          "uniqueCommenters": 1
-        }
-      ],
-      "number": 6778,
-      "reactions": 2,
-      "title": "do not prune intermediate aggregation results at the root",
-      "unattributedComments": 0,
-      "uniqueCommenters": 1,
-      "updatedAt": "2026-11-13T02:08:39+00:00"
-    },
-    {
-      "linkedIssues": [
-        {
-          "number": 6494,
-          "reactions": 0,
-          "repository": "quickwit-oss/quickwit",
-          "state": "OPEN",
-          "title": "Reduce part size on Google Storage / Opendal",
-          "unattributedComments": 0,
-          "uniqueCommenters": 0
-        }
-      ],
-      "number": 6779,
-      "reactions": 2,
-      "title": "reduce the multipart part size on the opendal backends",
-      "unattributedComments": 0,
-      "uniqueCommenters": 2,
-      "updatedAt": "2026-11-19T21:21:26+00:00"
-    },
-    {
       "linkedIssues": [],
       "number": 6781,
       "reactions": 1,
@@ -887,17 +802,7 @@
       "updatedAt": "2026-10-22T22:47:01+00:00"
     },
     {
-      "linkedIssues": [
-        {
-          "number": 6786,
-          "reactions": 0,
-          "repository": "quickwit-oss/quickwit",
-          "state": "OPEN",
-          "title": "OTLP record with `time_unix_nano: 0` is rejected with an empty `error_message`, and the response is JSON for a protobuf request",
-          "unattributedComments": 0,
-          "uniqueCommenters": 0
-        }
-      ],
+      "linkedIssues": [],
       "number": 6801,
       "reactions": 2,
       "title": "fix(otlp): return application/x-protobuf response format on otlp endpoints",
@@ -926,20 +831,20 @@
     {
       "linkedIssues": [],
       "number": 6811,
-      "reactions": 1,
+      "reactions": 2,
       "title": "Extract pipeline schedule logic from cooperative indexing",
       "unattributedComments": 0,
       "uniqueCommenters": 1,
-      "updatedAt": "2026-11-17T14:02:47+00:00"
+      "updatedAt": "2026-11-24T15:43:36+00:00"
     },
     {
       "linkedIssues": [],
       "number": 6813,
-      "reactions": 0,
+      "reactions": 1,
       "title": "Spread indexing pipelines",
       "unattributedComments": 0,
       "uniqueCommenters": 2,
-      "updatedAt": "2026-11-18T21:38:26+00:00"
+      "updatedAt": "2026-11-24T17:02:37+00:00"
     },
     {
       "linkedIssues": [],
@@ -978,17 +883,7 @@
       "updatedAt": "2026-10-22T22:46:03+00:00"
     },
     {
-      "linkedIssues": [
-        {
-          "number": 6785,
-          "reactions": 0,
-          "repository": "quickwit-oss/quickwit",
-          "state": "OPEN",
-          "title": "Elasticsearch API: the `missing` sort option is ignored",
-          "unattributedComments": 0,
-          "uniqueCommenters": 0
-        }
-      ],
+      "linkedIssues": [],
       "number": 6829,
       "reactions": 1,
       "title": "fix(es-api): reject unsupported sort missing values instead of ignoring them",
@@ -1081,17 +976,7 @@
       "updatedAt": "2026-11-04T18:13:17+00:00"
     },
     {
-      "linkedIssues": [
-        {
-          "number": 6784,
-          "reactions": 0,
-          "repository": "quickwit-oss/quickwit",
-          "state": "OPEN",
-          "title": "An empty OTLP export is answered 500",
-          "unattributedComments": 0,
-          "uniqueCommenters": 0
-        }
-      ],
+      "linkedIssues": [],
       "number": 6851,
       "reactions": 1,
       "title": "fix: Accept empty OTLP logs exports as a no-op",
@@ -1116,15 +1001,6 @@
       "unattributedComments": 0,
       "uniqueCommenters": 0,
       "updatedAt": "2026-10-22T22:45:26+00:00"
-    },
-    {
-      "linkedIssues": [],
-      "number": 6864,
-      "reactions": 2,
-      "title": "fix(ingest): Report sources without open shards in ingester persist responses",
-      "unattributedComments": 0,
-      "uniqueCommenters": 1,
-      "updatedAt": "2026-11-04T18:13:23+00:00"
     },
     {
       "linkedIssues": [],
@@ -1228,40 +1104,12 @@
     },
     {
       "linkedIssues": [],
-      "number": 6901,
-      "reactions": 1,
-      "title": "Cache regex and wildcard hitsets during warmup",
-      "unattributedComments": 0,
-      "uniqueCommenters": 1,
-      "updatedAt": "2026-11-17T15:42:48+00:00"
-    },
-    {
-      "linkedIssues": [],
       "number": 6909,
       "reactions": 10,
       "title": "feat: metastore recovery cli",
       "unattributedComments": 0,
       "uniqueCommenters": 1,
       "updatedAt": "2026-11-16T11:00:21+00:00"
-    },
-    {
-      "linkedIssues": [
-        {
-          "number": 6672,
-          "reactions": 0,
-          "repository": "quickwit-oss/quickwit",
-          "state": "OPEN",
-          "title": "Azure: indexer fails with storage error(kind=Unauthorized) exactly 24h after startup when using Workload Identity",
-          "unattributedComments": 0,
-          "uniqueCommenters": 2
-        }
-      ],
-      "number": 6910,
-      "reactions": 1,
-      "title": "Migrate Azure blob storage to the 1.0 Azure SDK",
-      "unattributedComments": 0,
-      "uniqueCommenters": 2,
-      "updatedAt": "2026-11-04T18:13:37+00:00"
     },
     {
       "linkedIssues": [
@@ -1312,11 +1160,11 @@
     {
       "linkedIssues": [],
       "number": 6927,
-      "reactions": 1,
+      "reactions": 2,
       "title": "Restore anonymous usage telemetry",
       "unattributedComments": 0,
       "uniqueCommenters": 2,
-      "updatedAt": "2026-11-19T20:11:30+00:00"
+      "updatedAt": "2026-11-30T18:44:39+00:00"
     },
     {
       "linkedIssues": [
@@ -1363,7 +1211,7 @@
       "title": "feat(api): allow creating an index without the default sources",
       "unattributedComments": 0,
       "uniqueCommenters": 1,
-      "updatedAt": "2026-10-28T17:22:51+00:00"
+      "updatedAt": "2026-11-20T19:35:01+00:00"
     },
     {
       "linkedIssues": [
@@ -1383,15 +1231,6 @@
       "unattributedComments": 0,
       "uniqueCommenters": 1,
       "updatedAt": "2026-10-28T23:23:39+00:00"
-    },
-    {
-      "linkedIssues": [],
-      "number": 6963,
-      "reactions": 0,
-      "title": "Two phase commit init shards",
-      "unattributedComments": 0,
-      "uniqueCommenters": 4,
-      "updatedAt": "2026-11-18T21:18:01+00:00"
     },
     {
       "linkedIssues": [
@@ -1469,25 +1308,6 @@
       "updatedAt": "2026-11-09T17:07:09+00:00"
     },
     {
-      "linkedIssues": [
-        {
-          "number": 4314,
-          "reactions": 0,
-          "repository": "quickwit-oss/quickwit",
-          "state": "OPEN",
-          "title": "Use tags and service name to derive a process ID in the jaeger REST API",
-          "unattributedComments": 0,
-          "uniqueCommenters": 1
-        }
-      ],
-      "number": 7014,
-      "reactions": 2,
-      "title": "fix(jaeger): derive process IDs from service name and tags",
-      "unattributedComments": 0,
-      "uniqueCommenters": 1,
-      "updatedAt": "2026-11-15T02:54:17+00:00"
-    },
-    {
       "linkedIssues": [],
       "number": 7017,
       "reactions": 8,
@@ -1526,20 +1346,11 @@
     {
       "linkedIssues": [],
       "number": 7030,
-      "reactions": 1,
+      "reactions": 2,
       "title": "search: add counting download bytes by data type",
       "unattributedComments": 0,
       "uniqueCommenters": 1,
-      "updatedAt": "2026-11-17T23:39:24+00:00"
-    },
-    {
-      "linkedIssues": [],
-      "number": 7031,
-      "reactions": 1,
-      "title": "Stream automaton postings and debounce matching reads",
-      "unattributedComments": 0,
-      "uniqueCommenters": 1,
-      "updatedAt": "2026-11-20T07:14:39+00:00"
+      "updatedAt": "2026-11-30T17:14:18+00:00"
     },
     {
       "linkedIssues": [],
@@ -1595,6 +1406,117 @@
       "unattributedComments": 0,
       "uniqueCommenters": 1,
       "updatedAt": "2026-11-19T03:39:55+00:00"
+    },
+    {
+      "linkedIssues": [],
+      "number": 7049,
+      "reactions": 2,
+      "title": "Document query_string behavior in Elasticsearch-compatible search",
+      "unattributedComments": 0,
+      "uniqueCommenters": 1,
+      "updatedAt": "2026-11-21T01:14:20+00:00"
+    },
+    {
+      "linkedIssues": [],
+      "number": 7051,
+      "reactions": 2,
+      "title": "Build IndexingMode once per node and hide cooperative indexing inside it",
+      "unattributedComments": 0,
+      "uniqueCommenters": 1,
+      "updatedAt": "2026-11-30T18:23:57+00:00"
+    },
+    {
+      "linkedIssues": [],
+      "number": 7057,
+      "reactions": 2,
+      "title": "Merge ORed wildcard queries into a single RegexQuery",
+      "unattributedComments": 0,
+      "uniqueCommenters": 1,
+      "updatedAt": "2026-11-30T18:24:02+00:00"
+    },
+    {
+      "linkedIssues": [],
+      "number": 7058,
+      "reactions": 2,
+      "title": "Unify workspace dependency features, remove test-feature leaks, and drop legacy AWS SDK rustls stack",
+      "unattributedComments": 0,
+      "uniqueCommenters": 1,
+      "updatedAt": "2026-11-30T18:24:02+00:00"
+    },
+    {
+      "linkedIssues": [
+        {
+          "number": 3598,
+          "reactions": 0,
+          "repository": "quickwit-oss/quickwit",
+          "state": "OPEN",
+          "title": "Add a way to change the number of displayed hits in the UI",
+          "unattributedComments": 0,
+          "uniqueCommenters": 0
+        }
+      ],
+      "number": 7064,
+      "reactions": 1,
+      "title": "Add a search result limit selector to the UI",
+      "unattributedComments": 0,
+      "uniqueCommenters": 2,
+      "updatedAt": "2026-11-30T18:24:08+00:00"
+    },
+    {
+      "linkedIssues": [],
+      "number": 7066,
+      "reactions": 1,
+      "title": "Replace caching onion",
+      "unattributedComments": 0,
+      "uniqueCommenters": 1,
+      "updatedAt": "2026-11-30T18:24:11+00:00"
+    },
+    {
+      "linkedIssues": [
+        {
+          "number": 3131,
+          "reactions": 0,
+          "repository": "quickwit-oss/quickwit",
+          "state": "OPEN",
+          "title": "aggs field expects an aggs object in the Swagger API screen",
+          "unattributedComments": 0,
+          "uniqueCommenters": 1
+        }
+      ],
+      "number": 7067,
+      "reactions": 2,
+      "title": "fix: clarify aggregation shape in Swagger schema",
+      "unattributedComments": 0,
+      "uniqueCommenters": 2,
+      "updatedAt": "2026-11-30T18:24:11+00:00"
+    },
+    {
+      "linkedIssues": [],
+      "number": 7070,
+      "reactions": 2,
+      "title": "stop double counting miss in partial request cache",
+      "unattributedComments": 0,
+      "uniqueCommenters": 1,
+      "updatedAt": "2026-11-30T18:24:14+00:00"
+    },
+    {
+      "linkedIssues": [
+        {
+          "number": 4314,
+          "reactions": 0,
+          "repository": "quickwit-oss/quickwit",
+          "state": "OPEN",
+          "title": "Use tags and service name to derive a process ID in the jaeger REST API",
+          "unattributedComments": 0,
+          "uniqueCommenters": 1
+        }
+      ],
+      "number": 7071,
+      "reactions": 1,
+      "title": "Use tags and service name to derive Jaeger process ID (#4314)",
+      "unattributedComments": 0,
+      "uniqueCommenters": 1,
+      "updatedAt": "2026-11-30T18:10:10+00:00"
     }
   ],
   "repository": "quickwit-oss/quickwit",

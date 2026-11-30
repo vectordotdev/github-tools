@@ -1,9 +1,9 @@
 {
-  "collectedAt": "2026-11-20T14:24:59.422123+00:00",
+  "collectedAt": "2026-11-30T18:20:10.589470+00:00",
   "excludedAwaitingAuthorPrs": 0,
   "excludedBotPrs": 0,
-  "excludedDrafts": 42,
-  "openPrs": 177,
+  "excludedDrafts": 43,
+  "openPrs": 176,
   "prs": [
     {
       "createdAt": "2023-06-19T08:44:17+00:00",
@@ -144,12 +144,6 @@
       "updatedAt": "2026-10-22T22:50:30+00:00"
     },
     {
-      "createdAt": "2026-07-11T03:38:57+00:00",
-      "number": 6590,
-      "title": "Add IPFS storage backend support",
-      "updatedAt": "2026-10-22T22:50:20+00:00"
-    },
-    {
       "createdAt": "2026-07-20T07:29:10+00:00",
       "number": 6618,
       "title": "use macro with cache to load env",
@@ -184,12 +178,6 @@
       "number": 6666,
       "title": "fix: sovereign Azure storage token scopes for managed identity",
       "updatedAt": "2026-11-04T18:12:40+00:00"
-    },
-    {
-      "createdAt": "2026-08-13T08:05:39+00:00",
-      "number": 6687,
-      "title": "fix(storage): re-read the Azure federated token file on every exchange",
-      "updatedAt": "2026-11-04T18:12:46+00:00"
     },
     {
       "createdAt": "2026-08-25T13:45:02+00:00",
@@ -232,18 +220,6 @@
       "number": 6768,
       "title": "feat(indexer): drain indexing pipelines on planned teardowns",
       "updatedAt": "2026-11-16T11:01:24+00:00"
-    },
-    {
-      "createdAt": "2026-09-08T03:37:02+00:00",
-      "number": 6778,
-      "title": "do not prune intermediate aggregation results at the root",
-      "updatedAt": "2026-11-13T02:08:39+00:00"
-    },
-    {
-      "createdAt": "2026-09-08T04:30:08+00:00",
-      "number": 6779,
-      "title": "reduce the multipart part size on the opendal backends",
-      "updatedAt": "2026-11-19T21:21:26+00:00"
     },
     {
       "createdAt": "2026-09-09T10:16:36+00:00",
@@ -342,12 +318,6 @@
       "updatedAt": "2026-10-22T22:45:26+00:00"
     },
     {
-      "createdAt": "2026-10-02T17:17:34+00:00",
-      "number": 6864,
-      "title": "fix(ingest): Report sources without open shards in ingester persist responses",
-      "updatedAt": "2026-11-04T18:13:23+00:00"
-    },
-    {
       "createdAt": "2026-10-09T15:19:45+00:00",
       "number": 6894,
       "title": "Remove replication remnant in control plane",
@@ -378,12 +348,6 @@
       "updatedAt": "2026-11-16T11:00:21+00:00"
     },
     {
-      "createdAt": "2026-10-19T18:54:02+00:00",
-      "number": 6910,
-      "title": "Migrate Azure blob storage to the 1.0 Azure SDK",
-      "updatedAt": "2026-11-04T18:13:37+00:00"
-    },
-    {
       "createdAt": "2026-10-20T10:44:40+00:00",
       "number": 6914,
       "title": "aws: use HTTP/1.1 for the S3 HTTP client to restore GCS throughput",
@@ -406,12 +370,6 @@
       "number": 6934,
       "title": "Add docs on tokenizers, filters and tokenizer API",
       "updatedAt": "2026-10-23T01:12:50+00:00"
-    },
-    {
-      "createdAt": "2026-10-27T16:55:39+00:00",
-      "number": 6955,
-      "title": "feat(api): allow creating an index without the default sources",
-      "updatedAt": "2026-10-28T17:22:51+00:00"
     },
     {
       "createdAt": "2026-10-28T23:20:15+00:00",
@@ -444,12 +402,6 @@
       "updatedAt": "2026-11-06T15:15:57+00:00"
     },
     {
-      "createdAt": "2026-11-14T08:13:18+00:00",
-      "number": 7014,
-      "title": "fix(jaeger): derive process IDs from service name and tags",
-      "updatedAt": "2026-11-15T02:54:17+00:00"
-    },
-    {
       "createdAt": "2026-11-16T13:56:36+00:00",
       "number": 7017,
       "title": "feat(indexers): add vrl support for otel source input ",
@@ -471,13 +423,7 @@
       "createdAt": "2026-11-17T23:37:53+00:00",
       "number": 7030,
       "title": "search: add counting download bytes by data type",
-      "updatedAt": "2026-11-17T23:39:24+00:00"
-    },
-    {
-      "createdAt": "2026-11-18T15:40:07+00:00",
-      "number": 7031,
-      "title": "Stream automaton postings and debounce matching reads",
-      "updatedAt": "2026-11-20T07:14:39+00:00"
+      "updatedAt": "2026-11-30T17:14:18+00:00"
     },
     {
       "createdAt": "2026-11-18T20:07:07+00:00",
@@ -490,10 +436,64 @@
       "number": 7040,
       "title": "Yield between DocProcessor batches",
       "updatedAt": "2026-11-19T03:39:55+00:00"
+    },
+    {
+      "createdAt": "2026-11-21T01:12:50+00:00",
+      "number": 7049,
+      "title": "Document query_string behavior in Elasticsearch-compatible search",
+      "updatedAt": "2026-11-21T01:14:20+00:00"
+    },
+    {
+      "createdAt": "2026-11-23T14:59:46+00:00",
+      "number": 7051,
+      "title": "Build IndexingMode once per node and hide cooperative indexing inside it",
+      "updatedAt": "2026-11-24T17:03:52+00:00"
+    },
+    {
+      "createdAt": "2026-11-26T13:08:39+00:00",
+      "number": 7057,
+      "title": "Merge ORed wildcard queries into a single RegexQuery",
+      "updatedAt": "2026-11-26T18:06:15+00:00"
+    },
+    {
+      "createdAt": "2026-11-26T17:54:26+00:00",
+      "number": 7058,
+      "title": "Unify workspace dependency features, remove test-feature leaks, and drop legacy AWS SDK rustls stack",
+      "updatedAt": "2026-11-26T20:03:03+00:00"
+    },
+    {
+      "createdAt": "2026-11-28T08:54:06+00:00",
+      "number": 7064,
+      "title": "Add a search result limit selector to the UI",
+      "updatedAt": "2026-11-28T09:45:02+00:00"
+    },
+    {
+      "createdAt": "2026-11-29T09:26:53+00:00",
+      "number": 7066,
+      "title": "Replace caching onion",
+      "updatedAt": "2026-11-30T16:19:44+00:00"
+    },
+    {
+      "createdAt": "2026-11-29T22:14:58+00:00",
+      "number": 7067,
+      "title": "fix: clarify aggregation shape in Swagger schema",
+      "updatedAt": "2026-11-29T22:33:28+00:00"
+    },
+    {
+      "createdAt": "2026-11-30T12:19:16+00:00",
+      "number": 7070,
+      "title": "stop double counting miss in partial request cache",
+      "updatedAt": "2026-11-30T12:46:31+00:00"
+    },
+    {
+      "createdAt": "2026-11-30T15:54:17+00:00",
+      "number": 7071,
+      "title": "Use tags and service name to derive Jaeger process ID (#4314)",
+      "updatedAt": "2026-11-30T18:10:10+00:00"
     }
   ],
   "repository": "quickwit-oss/quickwit",
-  "reviewedPrs": 54,
+  "reviewedPrs": 52,
   "schemaVersion": 1,
   "unknownPrs": 0
 }

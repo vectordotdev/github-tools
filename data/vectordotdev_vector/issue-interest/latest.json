@@ -1,5 +1,5 @@
 {
-  "collectedAt": "2026-11-20T14:21:50.747473+00:00",
+  "collectedAt": "2026-11-30T18:16:52.609132+00:00",
   "issues": [
     {
       "number": 33,
@@ -384,7 +384,7 @@
       "reactions": 20,
       "title": "Collect kubernetes audit logs",
       "unattributedComments": 0,
-      "uniqueCommenters": 4
+      "uniqueCommenters": 5
     },
     {
       "number": 1426,
@@ -5900,7 +5900,7 @@
       "reactions": 13,
       "title": "New transform: trace to metric",
       "unattributedComments": 0,
-      "uniqueCommenters": 1
+      "uniqueCommenters": 2
     },
     {
       "number": 12731,
@@ -7821,13 +7821,6 @@
       "uniqueCommenters": 0
     },
     {
-      "number": 16387,
-      "reactions": 38,
-      "title": "Include support for GCP authentication via workload identity federation",
-      "unattributedComments": 0,
-      "uniqueCommenters": 11
-    },
-    {
       "number": 16389,
       "reactions": 0,
       "title": "Auto-select tests to run in `vdev`",
@@ -8235,7 +8228,7 @@
     },
     {
       "number": 17050,
-      "reactions": 8,
+      "reactions": 9,
       "title": "generic support for endpoint URIs using unix:// scheme",
       "unattributedComments": 0,
       "uniqueCommenters": 2
@@ -8308,7 +8301,7 @@
       "reactions": 0,
       "title": "Update field names created by sources to use `const`",
       "unattributedComments": 0,
-      "uniqueCommenters": 4
+      "uniqueCommenters": 5
     },
     {
       "number": 17236,
@@ -9012,7 +9005,7 @@
     },
     {
       "number": 18591,
-      "reactions": 12,
+      "reactions": 13,
       "title": "Vector Does Not Properly Reload Updated AWS Credentials",
       "unattributedComments": 0,
       "uniqueCommenters": 5
@@ -9194,7 +9187,7 @@
     },
     {
       "number": 18857,
-      "reactions": 15,
+      "reactions": 16,
       "title": "Kubelet cAdvisor metrics",
       "unattributedComments": 0,
       "uniqueCommenters": 0
@@ -9775,7 +9768,7 @@
     },
     {
       "number": 19725,
-      "reactions": 6,
+      "reactions": 7,
       "title": "Enrichment table regex type support",
       "unattributedComments": 0,
       "uniqueCommenters": 4
@@ -9954,13 +9947,6 @@
       "title": "Missing metrics with source prometheus_scrape",
       "unattributedComments": 0,
       "uniqueCommenters": 2
-    },
-    {
-      "number": 20012,
-      "reactions": 0,
-      "title": "Content-Type is not dictated by Compression Scheme as Docs Claim",
-      "unattributedComments": 0,
-      "uniqueCommenters": 1
     },
     {
       "number": 20016,
@@ -10220,13 +10206,6 @@
       "title": "Replace heim with sysinfo [ fix build on FreeBSD ]",
       "unattributedComments": 0,
       "uniqueCommenters": 3
-    },
-    {
-      "number": 20428,
-      "reactions": 2,
-      "title": "Aggressive Retry Behavior with Non-Existent SQS Queue for S3 Source",
-      "unattributedComments": 0,
-      "uniqueCommenters": 0
     },
     {
       "number": 20431,
@@ -10726,13 +10705,6 @@
       "uniqueCommenters": 2
     },
     {
-      "number": 21353,
-      "reactions": 1,
-      "title": "Cannot parse syslog messages with empty timestamp",
-      "unattributedComments": 0,
-      "uniqueCommenters": 4
-    },
-    {
       "number": 21354,
       "reactions": 0,
       "title": "Add new sink: Apache Pinot",
@@ -11049,17 +11021,10 @@
     },
     {
       "number": 22006,
-      "reactions": 22,
+      "reactions": 23,
       "title": "On kafka consumer rebalance, Vector consumer stops consuming.",
       "unattributedComments": 0,
       "uniqueCommenters": 6
-    },
-    {
-      "number": 22007,
-      "reactions": 0,
-      "title": "Chronicle compression doesn't set the `content-encoding` header",
-      "unattributedComments": 0,
-      "uniqueCommenters": 0
     },
     {
       "number": 22008,
@@ -11283,7 +11248,7 @@
       "reactions": 8,
       "title": "Sink Healthcheck Bug (clickhouse)",
       "unattributedComments": 0,
-      "uniqueCommenters": 5
+      "uniqueCommenters": 6
     },
     {
       "number": 22433,
@@ -11846,13 +11811,6 @@
       "uniqueCommenters": 2
     },
     {
-      "number": 23029,
-      "reactions": 20,
-      "title": "InvalidRequest error when using S3 sink to CloudFlare R2",
-      "unattributedComments": 0,
-      "uniqueCommenters": 6
-    },
-    {
       "number": 23034,
       "reactions": 0,
       "title": "Add configuration option to `syslog` source to additionally namespace structured data objects",
@@ -12159,13 +12117,6 @@
       "title": "Metrics Opentelemetry sink is failing to push metrics with Bad Request error",
       "unattributedComments": 0,
       "uniqueCommenters": 4
-    },
-    {
-      "number": 23366,
-      "reactions": 0,
-      "title": "EventStatus is marked as `Delivered` when failing to build a partition key",
-      "unattributedComments": 0,
-      "uniqueCommenters": 1
     },
     {
       "number": 23368,
@@ -12537,13 +12488,6 @@
       "title": "Adding paths to the checkpoint file",
       "unattributedComments": 0,
       "uniqueCommenters": 4
-    },
-    {
-      "number": 23844,
-      "reactions": 0,
-      "title": "AWS_S3 Source Checksum warning",
-      "unattributedComments": 0,
-      "uniqueCommenters": 0
     },
     {
       "number": 23848,
@@ -13044,7 +12988,7 @@
     },
     {
       "number": 24541,
-      "reactions": 4,
+      "reactions": 5,
       "title": "Vector only reloads enrichment tables even when other config files are also updated",
       "unattributedComments": 0,
       "uniqueCommenters": 3
@@ -13352,7 +13296,7 @@
     },
     {
       "number": 24981,
-      "reactions": 3,
+      "reactions": 4,
       "title": "Incomplete log records in Kubernetes",
       "unattributedComments": 0,
       "uniqueCommenters": 0
@@ -13475,13 +13419,6 @@
       "title": "Redis source - support psubscribe",
       "unattributedComments": 0,
       "uniqueCommenters": 1
-    },
-    {
-      "number": 25191,
-      "reactions": 1,
-      "title": "fix(s3 sink): encoding failures after split_input silently ack batches as delivered",
-      "unattributedComments": 0,
-      "uniqueCommenters": 0
     },
     {
       "number": 25197,
@@ -13740,7 +13677,7 @@
       "reactions": 0,
       "title": "Vector terminates with an error if a transform does not have any inputs",
       "unattributedComments": 0,
-      "uniqueCommenters": 1
+      "uniqueCommenters": 2
     },
     {
       "number": 25642,
@@ -13929,7 +13866,7 @@
       "reactions": 2,
       "title": "docker_logs: a transient stream error replays every record since the Vector process started",
       "unattributedComments": 0,
-      "uniqueCommenters": 3
+      "uniqueCommenters": 4
     },
     {
       "number": 26076,
@@ -14107,13 +14044,6 @@
       "uniqueCommenters": 0
     },
     {
-      "number": 26439,
-      "reactions": 1,
-      "title": "syslog source: max_length silently drops oversized messages (docs say \"truncated\"); UDP mode ignores max_length entirely",
-      "unattributedComments": 0,
-      "uniqueCommenters": 1
-    },
-    {
       "number": 26442,
       "reactions": 0,
       "title": "websocket_server sink leaks its listener and fatally crashes Vector on reload when the address is reused",
@@ -14136,7 +14066,7 @@
     },
     {
       "number": 26492,
-      "reactions": 4,
+      "reactions": 5,
       "title": "TCP-based sources: idle connections starve busy connections (`RequestLimiter` capped at `num_threads()`)",
       "unattributedComments": 0,
       "uniqueCommenters": 3
@@ -14338,13 +14268,6 @@
       "uniqueCommenters": 1
     },
     {
-      "number": 26847,
-      "reactions": 0,
-      "title": "`http_server` acknowledgements follow the global setting instead of the per-sink override",
-      "unattributedComments": 0,
-      "uniqueCommenters": 1
-    },
-    {
       "number": 26887,
       "reactions": 0,
       "title": "file/kubernetes_logs source: lines written just before shutdown are not read (no final read after idle backoff)",
@@ -14395,10 +14318,10 @@
     },
     {
       "number": 26931,
-      "reactions": 2,
+      "reactions": 3,
       "title": "Support the new Google SecOps (Chronicle) REST Ingestion API (logs:import) in gcp_chronicle_unstructured sink",
       "unattributedComments": 0,
-      "uniqueCommenters": 0
+      "uniqueCommenters": 1
     },
     {
       "number": 26936,
@@ -14483,13 +14406,6 @@
       "title": "windows_event_log: task_name/opcode_name come from an earlier event (EvtFormatMessage on a reused publisher metadata handle)",
       "unattributedComments": 0,
       "uniqueCommenters": 1
-    },
-    {
-      "number": 27078,
-      "reactions": 1,
-      "title": "Confinement checks should not be applied to the `elasticsearch` sink `data_stream.*` attributes",
-      "unattributedComments": 0,
-      "uniqueCommenters": 0
     },
     {
       "number": 27082,
@@ -14590,13 +14506,6 @@
       "uniqueCommenters": 0
     },
     {
-      "number": 27245,
-      "reactions": 0,
-      "title": "HTTP client sinks leak sockets stuck in TLS handshake (background connect has no timeout), eventually exhausting file descriptors",
-      "unattributedComments": 0,
-      "uniqueCommenters": 0
-    },
-    {
       "number": 27254,
       "reactions": 0,
       "title": "Support Kubernetes Service backend discovery via EndpointSlices in prometheus_scrape",
@@ -14618,9 +14527,93 @@
       "uniqueCommenters": 0
     },
     {
-      "number": 27278,
+      "number": 27290,
+      "reactions": 1,
+      "title": "prometheus_remote_write: send staleness markers when series end (on shutdown, and for series/targets that disappear from prometheus_scrape)",
+      "unattributedComments": 0,
+      "uniqueCommenters": 0
+    },
+    {
+      "number": 27294,
       "reactions": 0,
-      "title": "Windows vector",
+      "title": "otlp codec: gauge/counter/histogram/summary NaN values (Prometheus staleness markers) are rejected with an encode error",
+      "unattributedComments": 0,
+      "uniqueCommenters": 0
+    },
+    {
+      "number": 27295,
+      "reactions": 0,
+      "title": "sinks: batch encoder aborts remaining events when one event fails to encode, but only counts 1 dropped event",
+      "unattributedComments": 0,
+      "uniqueCommenters": 0
+    },
+    {
+      "number": 27311,
+      "reactions": 0,
+      "title": "Redis source slow log",
+      "unattributedComments": 0,
+      "uniqueCommenters": 0
+    },
+    {
+      "number": 27322,
+      "reactions": 1,
+      "title": "Increased memory usage in vector 0.61",
+      "unattributedComments": 0,
+      "uniqueCommenters": 1
+    },
+    {
+      "number": 27325,
+      "reactions": 0,
+      "title": "Support different throttle thresholds per key_field",
+      "unattributedComments": 0,
+      "uniqueCommenters": 0
+    },
+    {
+      "number": 27326,
+      "reactions": 0,
+      "title": "Vector hangs indefinitely during startup when disk buffer reader references a nonexistent data file",
+      "unattributedComments": 0,
+      "uniqueCommenters": 1
+    },
+    {
+      "number": 27327,
+      "reactions": 0,
+      "title": "Shared buffer or allow overcommit",
+      "unattributedComments": 0,
+      "uniqueCommenters": 0
+    },
+    {
+      "number": 27333,
+      "reactions": 0,
+      "title": "Add opt-in pod cpu and memory requests to pod_annotation_fields",
+      "unattributedComments": 0,
+      "uniqueCommenters": 0
+    },
+    {
+      "number": 27343,
+      "reactions": 0,
+      "title": "Support SSLKEYLOGFILE for sources, to match support on sinks",
+      "unattributedComments": 0,
+      "uniqueCommenters": 0
+    },
+    {
+      "number": 27345,
+      "reactions": 0,
+      "title": "Support Binary columns in Parquet / Arrow batch encoding",
+      "unattributedComments": 0,
+      "uniqueCommenters": 0
+    },
+    {
+      "number": 27352,
+      "reactions": 0,
+      "title": "mqtt sink: QoS 1/2 events are marked delivered before the broker acknowledges them",
+      "unattributedComments": 0,
+      "uniqueCommenters": 0
+    },
+    {
+      "number": 27354,
+      "reactions": 0,
+      "title": "file source panics on invalid include/exclude glob patterns",
       "unattributedComments": 0,
       "uniqueCommenters": 0
     }

@@ -3277,7 +3277,7 @@
     "number": 2979,
     "state": "open",
     "title": "term aggregation sort order isn't entire match with ES on ties",
-    "updated_at": "2026-06-26T22:00:53Z",
+    "updated_at": "2026-11-26T16:07:38Z",
     "user": {
       "login": "trinity-1686a"
     }
@@ -3793,7 +3793,7 @@
     "pull_request": {},
     "state": "open",
     "title": "Fix intersection regression with fastfield range queries",
-    "updated_at": "2026-07-28T15:01:55Z",
+    "updated_at": "2026-11-25T14:21:25Z",
     "user": {
       "login": "PSeitz"
     }
@@ -5028,7 +5028,7 @@
     }
   },
   {
-    "closed_at": null,
+    "closed_at": "2026-11-23T13:16:11Z",
     "created_at": "2026-09-04T22:49:42Z",
     "draft": false,
     "id": 4447325414,
@@ -5036,9 +5036,9 @@
     "labels": [],
     "number": 3075,
     "pull_request": {},
-    "state": "open",
+    "state": "closed",
     "title": "fix(query-grammar): handle set_field(None) on Exists without panic",
-    "updated_at": "2026-09-05T03:30:57Z",
+    "updated_at": "2026-11-23T13:16:11Z",
     "user": {
       "login": "puretechteam"
     }
@@ -6946,7 +6946,7 @@
     }
   },
   {
-    "closed_at": null,
+    "closed_at": "2026-11-23T20:03:14Z",
     "created_at": "2026-10-14T02:38:57Z",
     "draft": false,
     "id": 4852168103,
@@ -6967,9 +6967,9 @@
     ],
     "number": 3184,
     "pull_request": {},
-    "state": "open",
+    "state": "closed",
     "title": "Bump ossf/scorecard-action from 2.4.4 to 2.5.0",
-    "updated_at": "2026-11-17T12:57:49Z",
+    "updated_at": "2026-11-23T20:03:19Z",
     "user": {
       "login": "dependabot"
     }
@@ -7308,7 +7308,7 @@
     "pull_request": {},
     "state": "open",
     "title": "aggregation: charge the term dictionary of computed text sources against the memory limit",
-    "updated_at": "2026-11-09T14:38:25Z",
+    "updated_at": "2026-11-20T19:02:42Z",
     "user": {
       "login": "0xamlab"
     }
@@ -7494,7 +7494,7 @@
     "pull_request": {},
     "state": "open",
     "title": "Fix sloppy phrase queries matching extra documents when scoring is disabled",
-    "updated_at": "2026-10-28T17:32:05Z",
+    "updated_at": "2026-11-25T11:28:59Z",
     "user": {
       "login": "ViderStar"
     }
@@ -7654,7 +7654,7 @@
     "pull_request": {},
     "state": "open",
     "title": "Memoize jitexpr value sources per input term ord",
-    "updated_at": "2026-11-04T12:35:06Z",
+    "updated_at": "2026-11-30T14:44:46Z",
     "user": {
       "login": "Mallets"
     }
@@ -7686,7 +7686,7 @@
     "pull_request": {},
     "state": "open",
     "title": "Skip docs missing a required input in jitexpr value sources",
-    "updated_at": "2026-10-30T14:29:44Z",
+    "updated_at": "2026-11-30T13:26:03Z",
     "user": {
       "login": "Mallets"
     }
@@ -8026,13 +8026,13 @@
     "pull_request": {},
     "state": "open",
     "title": "fix(query): preserve phrase slop above 255",
-    "updated_at": "2026-11-06T18:21:05Z",
+    "updated_at": "2026-11-20T18:59:58Z",
     "user": {
       "login": "0xamlab"
     }
   },
   {
-    "closed_at": null,
+    "closed_at": "2026-11-23T20:02:57Z",
     "created_at": "2026-11-06T20:02:38Z",
     "draft": false,
     "id": 5193842695,
@@ -8053,9 +8053,9 @@
     ],
     "number": 3249,
     "pull_request": {},
-    "state": "open",
+    "state": "closed",
     "title": "Bump github/codeql-action/upload-sarif from 4.36.1 to 4.39.3",
-    "updated_at": "2026-11-06T20:04:00Z",
+    "updated_at": "2026-11-23T20:03:03Z",
     "user": {
       "login": "dependabot"
     }
@@ -8197,7 +8197,7 @@
     "pull_request": {},
     "state": "open",
     "title": "Use injected BM25 statistics in PhrasePrefixQuery",
-    "updated_at": "2026-11-12T14:39:58Z",
+    "updated_at": "2026-11-20T18:59:44Z",
     "user": {
       "login": "0xamlab"
     }
@@ -8327,7 +8327,7 @@
     }
   },
   {
-    "closed_at": null,
+    "closed_at": "2026-11-24T15:31:37Z",
     "created_at": "2026-11-17T14:59:47Z",
     "draft": false,
     "id": 5359270777,
@@ -8335,9 +8335,9 @@
     "labels": [],
     "number": 3267,
     "pull_request": {},
-    "state": "open",
+    "state": "closed",
     "title": "Stream postings from automaton into Bitsets",
-    "updated_at": "2026-11-20T09:11:04Z",
+    "updated_at": "2026-11-24T15:31:37Z",
     "user": {
       "login": "PSeitz"
     }
@@ -8436,6 +8436,629 @@
     "updated_at": "2026-11-20T08:37:58Z",
     "user": {
       "login": "g4lb"
+    }
+  },
+  {
+    "closed_at": null,
+    "created_at": "2026-11-21T09:34:49Z",
+    "draft": false,
+    "id": 5426477069,
+    "issue_type": null,
+    "labels": [],
+    "number": 3274,
+    "pull_request": {},
+    "state": "open",
+    "title": "Support sorting by IP address in SortByErasedType",
+    "updated_at": "2026-11-21T09:36:43Z",
+    "user": {
+      "login": "bingdongni"
+    }
+  },
+  {
+    "closed_at": null,
+    "created_at": "2026-11-21T09:48:09Z",
+    "draft": false,
+    "id": 5426571858,
+    "issue_type": null,
+    "labels": [],
+    "number": 3275,
+    "pull_request": {},
+    "state": "open",
+    "title": "Preserve mixed integer and float ordering in TopDocs",
+    "updated_at": "2026-11-21T09:50:01Z",
+    "user": {
+      "login": "bingdongni"
+    }
+  },
+  {
+    "closed_at": null,
+    "created_at": "2026-11-21T11:41:06Z",
+    "id": 6528331429,
+    "issue_type": null,
+    "labels": [],
+    "number": 3276,
+    "state": "open",
+    "title": "`save_metas` does not sync the directory after writing `meta.json`",
+    "updated_at": "2026-11-21T11:41:06Z",
+    "user": {
+      "login": "hcrosse"
+    }
+  },
+  {
+    "closed_at": null,
+    "created_at": "2026-11-21T11:41:32Z",
+    "draft": false,
+    "id": 5427445861,
+    "issue_type": null,
+    "labels": [],
+    "number": 3277,
+    "pull_request": {},
+    "state": "open",
+    "title": "Sync directory after writing `meta.json` in `save_metas`",
+    "updated_at": "2026-11-21T12:26:32Z",
+    "user": {
+      "login": "hcrosse"
+    }
+  },
+  {
+    "closed_at": null,
+    "created_at": "2026-11-23T03:00:12Z",
+    "draft": true,
+    "id": 5446321084,
+    "issue_type": null,
+    "labels": [],
+    "number": 3278,
+    "pull_request": {},
+    "state": "open",
+    "title": "Expose read-only block postings, fieldnorm, and BM25 hooks for lazy block execution",
+    "updated_at": "2026-11-23T03:00:12Z",
+    "user": {
+      "login": "sdrshn-nmbr"
+    }
+  },
+  {
+    "closed_at": null,
+    "created_at": "2026-11-23T04:14:30Z",
+    "draft": false,
+    "id": 5446975282,
+    "issue_type": null,
+    "labels": [],
+    "number": 3279,
+    "pull_request": {},
+    "state": "open",
+    "title": "Fix cross-segment cardinality HLL consistency for missing keys and numeric types",
+    "updated_at": "2026-11-23T05:36:07Z",
+    "user": {
+      "login": "wasabihu"
+    }
+  },
+  {
+    "closed_at": null,
+    "created_at": "2026-11-23T11:04:06Z",
+    "draft": false,
+    "id": 5451838993,
+    "issue_type": null,
+    "labels": [],
+    "number": 3280,
+    "pull_request": {},
+    "state": "open",
+    "title": "Align stop word and stemmer language coverage at 41 languages",
+    "updated_at": "2026-11-23T11:10:35Z",
+    "user": {
+      "login": "emarks-eyevi"
+    }
+  },
+  {
+    "closed_at": "2026-11-26T20:02:51Z",
+    "created_at": "2026-11-23T20:02:47Z",
+    "draft": false,
+    "id": 5460286045,
+    "issue_type": null,
+    "labels": [
+      {
+        "color": "0025ff",
+        "description": null,
+        "id": 4576553370448459310,
+        "name": "dependencies"
+      },
+      {
+        "color": "000000",
+        "description": "Pull requests that update GitHub Actions code",
+        "id": 3397884688459367338,
+        "name": "github_actions"
+      }
+    ],
+    "number": 3281,
+    "pull_request": {},
+    "state": "closed",
+    "title": "Bump github/codeql-action/upload-sarif from 4.36.1 to 4.39.4",
+    "updated_at": "2026-11-26T20:02:54Z",
+    "user": {
+      "login": "dependabot"
+    }
+  },
+  {
+    "closed_at": null,
+    "created_at": "2026-11-23T20:03:03Z",
+    "draft": false,
+    "id": 5460290302,
+    "issue_type": null,
+    "labels": [
+      {
+        "color": "0025ff",
+        "description": null,
+        "id": 4576553370448459310,
+        "name": "dependencies"
+      },
+      {
+        "color": "000000",
+        "description": "Pull requests that update GitHub Actions code",
+        "id": 3397884688459367338,
+        "name": "github_actions"
+      }
+    ],
+    "number": 3282,
+    "pull_request": {},
+    "state": "open",
+    "title": "Bump ossf/scorecard-action from 2.4.4 to 2.6.0",
+    "updated_at": "2026-11-23T20:04:06Z",
+    "user": {
+      "login": "dependabot"
+    }
+  },
+  {
+    "closed_at": null,
+    "created_at": "2026-11-23T21:21:19Z",
+    "draft": false,
+    "id": 5461437819,
+    "issue_type": null,
+    "labels": [],
+    "number": 3283,
+    "pull_request": {},
+    "state": "open",
+    "title": "Copy position deltas directly when merging postings",
+    "updated_at": "2026-11-24T06:05:26Z",
+    "user": {
+      "login": "GNP50"
+    }
+  },
+  {
+    "closed_at": null,
+    "created_at": "2026-11-23T21:27:27Z",
+    "draft": false,
+    "id": 5461521217,
+    "issue_type": null,
+    "labels": [],
+    "number": 3284,
+    "pull_request": {},
+    "state": "open",
+    "title": "Build the block-wand BM25 weight only for full postings blocks",
+    "updated_at": "2026-11-24T06:05:07Z",
+    "user": {
+      "login": "GNP50"
+    }
+  },
+  {
+    "closed_at": "2026-11-26T11:10:42Z",
+    "created_at": "2026-11-25T10:37:33Z",
+    "draft": false,
+    "id": 5489675509,
+    "issue_type": null,
+    "labels": [],
+    "number": 3285,
+    "pull_request": {},
+    "state": "closed",
+    "title": "Optimize OnPair16 plain block open and value decoding",
+    "updated_at": "2026-11-26T11:11:31Z",
+    "user": {
+      "login": "fulmicoton"
+    }
+  },
+  {
+    "closed_at": "2026-11-25T11:07:09Z",
+    "created_at": "2026-11-25T10:57:10Z",
+    "draft": false,
+    "id": 5489977790,
+    "issue_type": null,
+    "labels": [],
+    "number": 3286,
+    "pull_request": {},
+    "state": "closed",
+    "title": "Add plain block benchmark (bench_plain_block)",
+    "updated_at": "2026-11-25T11:07:24Z",
+    "user": {
+      "login": "fulmicoton"
+    }
+  },
+  {
+    "closed_at": null,
+    "created_at": "2026-11-25T11:31:39Z",
+    "id": 6603509773,
+    "issue_type": null,
+    "labels": [],
+    "number": 3287,
+    "state": "open",
+    "title": "SegmentPostings::seek is linear in the blocks it passes (single-level skip list), which slows conjunctions with a long filter term",
+    "updated_at": "2026-11-25T14:27:20Z",
+    "user": {
+      "login": "fern4lvarez"
+    }
+  },
+  {
+    "closed_at": "2026-11-25T13:18:23Z",
+    "created_at": "2026-11-25T11:42:11Z",
+    "draft": false,
+    "id": 5490648472,
+    "issue_type": null,
+    "labels": [],
+    "number": 3288,
+    "pull_request": {},
+    "state": "closed",
+    "title": "Add ColumnValues::get_pair and use it for multivalued offsets",
+    "updated_at": "2026-11-25T13:18:26Z",
+    "user": {
+      "login": "fulmicoton"
+    }
+  },
+  {
+    "closed_at": "2026-11-25T14:38:34Z",
+    "created_at": "2026-11-25T13:25:31Z",
+    "draft": false,
+    "id": 5492207716,
+    "issue_type": null,
+    "labels": [],
+    "number": 3289,
+    "pull_request": {},
+    "state": "closed",
+    "title": "Use BlockwiseLinearCodec directly for plain block offsets",
+    "updated_at": "2026-11-25T14:38:36Z",
+    "user": {
+      "login": "fulmicoton"
+    }
+  },
+  {
+    "closed_at": null,
+    "created_at": "2026-11-25T15:02:19Z",
+    "draft": false,
+    "id": 5493852603,
+    "issue_type": null,
+    "labels": [],
+    "number": 3290,
+    "pull_request": {},
+    "state": "open",
+    "title": "Speed up skip reader seeks",
+    "updated_at": "2026-11-25T15:05:24Z",
+    "user": {
+      "login": "0xamlab"
+    }
+  },
+  {
+    "closed_at": null,
+    "created_at": "2026-11-25T21:39:40Z",
+    "draft": false,
+    "id": 5499624999,
+    "issue_type": null,
+    "labels": [],
+    "number": 3291,
+    "pull_request": {},
+    "state": "open",
+    "title": "Optimize SSTable lookups with lazy TermInfo decoding",
+    "updated_at": "2026-11-28T15:25:43Z",
+    "user": {
+      "login": "PSeitz"
+    }
+  },
+  {
+    "closed_at": null,
+    "created_at": "2026-11-26T07:01:12Z",
+    "draft": false,
+    "id": 5505525687,
+    "issue_type": null,
+    "labels": [],
+    "number": 3292,
+    "pull_request": {},
+    "state": "open",
+    "title": "fix: break ties in terms aggregations by key",
+    "updated_at": "2026-11-27T16:31:45Z",
+    "user": {
+      "login": "mdashti"
+    }
+  },
+  {
+    "closed_at": "2026-11-26T20:08:09Z",
+    "created_at": "2026-11-26T16:44:18Z",
+    "draft": false,
+    "id": 5513896723,
+    "issue_type": null,
+    "labels": [],
+    "number": 3293,
+    "pull_request": {},
+    "state": "closed",
+    "title": "Accept an executor callback in create_bitset_for_automaton",
+    "updated_at": "2026-11-26T20:08:09Z",
+    "user": {
+      "login": "PSeitz"
+    }
+  },
+  {
+    "closed_at": null,
+    "created_at": "2026-11-26T16:44:37Z",
+    "draft": false,
+    "id": 5513901388,
+    "issue_type": null,
+    "labels": [],
+    "number": 3294,
+    "pull_request": {},
+    "state": "open",
+    "title": "Delete uncommitted documents in delete_all_documents",
+    "updated_at": "2026-11-26T16:50:48Z",
+    "user": {
+      "login": "tomaionescu"
+    }
+  },
+  {
+    "closed_at": "2026-11-26T16:55:29Z",
+    "created_at": "2026-11-26T16:55:12Z",
+    "draft": false,
+    "id": 5514057863,
+    "issue_type": null,
+    "labels": [],
+    "number": 3295,
+    "pull_request": {},
+    "state": "closed",
+    "title": "Cargo fmt",
+    "updated_at": "2026-11-26T16:55:50Z",
+    "user": {
+      "login": "fulmicoton"
+    }
+  },
+  {
+    "closed_at": null,
+    "created_at": "2026-11-26T20:02:40Z",
+    "draft": false,
+    "id": 5516430949,
+    "issue_type": null,
+    "labels": [
+      {
+        "color": "0025ff",
+        "description": null,
+        "id": 4576553370448459310,
+        "name": "dependencies"
+      },
+      {
+        "color": "000000",
+        "description": "Pull requests that update GitHub Actions code",
+        "id": 3397884688459367338,
+        "name": "github_actions"
+      }
+    ],
+    "number": 3296,
+    "pull_request": {},
+    "state": "open",
+    "title": "Bump github/codeql-action/upload-sarif from 4.36.1 to 4.39.5",
+    "updated_at": "2026-11-26T20:03:14Z",
+    "user": {
+      "login": "dependabot"
+    }
+  },
+  {
+    "closed_at": null,
+    "created_at": "2026-11-26T22:43:14Z",
+    "draft": false,
+    "id": 5518142336,
+    "issue_type": null,
+    "labels": [],
+    "number": 3297,
+    "pull_request": {},
+    "state": "open",
+    "title": "Keep the directory lock when rollback() fails",
+    "updated_at": "2026-11-26T22:44:46Z",
+    "user": {
+      "login": "tomaionescu"
+    }
+  },
+  {
+    "closed_at": "2026-11-30T14:42:26Z",
+    "created_at": "2026-11-27T08:36:17Z",
+    "draft": false,
+    "id": 5523653249,
+    "issue_type": null,
+    "labels": [],
+    "number": 3298,
+    "pull_request": {},
+    "state": "closed",
+    "title": "Add a plain codec option to text and bytes fast fields",
+    "updated_at": "2026-11-30T14:42:28Z",
+    "user": {
+      "login": "fulmicoton"
+    }
+  },
+  {
+    "closed_at": null,
+    "created_at": "2026-11-28T06:52:02Z",
+    "id": 6660684979,
+    "issue_type": null,
+    "labels": [],
+    "number": 3299,
+    "state": "open",
+    "title": "`BitSetDocSet::from` panics on an empty `BitSet` (`max_value == 0`)",
+    "updated_at": "2026-11-28T10:21:08Z",
+    "user": {
+      "login": "fmassot"
+    }
+  },
+  {
+    "closed_at": null,
+    "created_at": "2026-11-28T09:48:47Z",
+    "draft": false,
+    "id": 5538898514,
+    "issue_type": null,
+    "labels": [],
+    "number": 3300,
+    "pull_request": {},
+    "state": "open",
+    "title": "Optimize vint encode/decode hot paths in tantivy-common",
+    "updated_at": "2026-11-28T13:47:55Z",
+    "user": {
+      "login": "fmassot"
+    }
+  },
+  {
+    "closed_at": null,
+    "created_at": "2026-11-28T10:19:25Z",
+    "draft": true,
+    "id": 5539125580,
+    "issue_type": null,
+    "labels": [],
+    "number": 3301,
+    "pull_request": {},
+    "state": "open",
+    "title": "Optimize fast_short_slice_compare with branchless and NEON paths",
+    "updated_at": "2026-11-28T11:15:14Z",
+    "user": {
+      "login": "fmassot"
+    }
+  },
+  {
+    "closed_at": "2026-11-28T16:09:20Z",
+    "created_at": "2026-11-28T13:30:44Z",
+    "draft": true,
+    "id": 5540619705,
+    "issue_type": null,
+    "labels": [],
+    "number": 3302,
+    "pull_request": {},
+    "state": "closed",
+    "title": "perf(sstable): speed up common_prefix_len with 64-bit word comparison",
+    "updated_at": "2026-11-28T16:09:20Z",
+    "user": {
+      "login": "fmassot"
+    }
+  },
+  {
+    "closed_at": null,
+    "created_at": "2026-11-28T14:48:31Z",
+    "draft": true,
+    "id": 5541313567,
+    "issue_type": null,
+    "labels": [],
+    "number": 3303,
+    "pull_request": {},
+    "state": "open",
+    "title": "perf(bitpacker): optimize BitPacker::write and BitUnpacker get/get_range",
+    "updated_at": "2026-11-29T09:41:44Z",
+    "user": {
+      "login": "fmassot"
+    }
+  },
+  {
+    "closed_at": null,
+    "created_at": "2026-11-29T07:27:17Z",
+    "draft": false,
+    "id": 5548625199,
+    "issue_type": null,
+    "labels": [],
+    "number": 3304,
+    "pull_request": {},
+    "state": "open",
+    "title": "Decode posting blocks directly into bitset windows",
+    "updated_at": "2026-11-30T09:42:02Z",
+    "user": {
+      "login": "PSeitz"
+    }
+  },
+  {
+    "closed_at": null,
+    "created_at": "2026-11-30T00:16:16Z",
+    "draft": false,
+    "id": 5556709668,
+    "issue_type": null,
+    "labels": [],
+    "number": 3305,
+    "pull_request": {},
+    "state": "open",
+    "title": "Fix panic in BitSet::first_non_empty_bucket when bucket is out of range",
+    "updated_at": "2026-11-30T00:17:27Z",
+    "user": {
+      "login": "semanym"
+    }
+  },
+  {
+    "closed_at": null,
+    "created_at": "2026-11-30T00:30:34Z",
+    "draft": false,
+    "id": 5556844080,
+    "issue_type": null,
+    "labels": [],
+    "number": 3306,
+    "pull_request": {},
+    "state": "open",
+    "title": "Index ReferenceValue::Array elements for regular fields",
+    "updated_at": "2026-11-30T00:32:33Z",
+    "user": {
+      "login": "semanym"
+    }
+  },
+  {
+    "closed_at": null,
+    "created_at": "2026-11-30T09:50:28Z",
+    "draft": false,
+    "id": 5562878186,
+    "issue_type": null,
+    "labels": [],
+    "number": 3307,
+    "pull_request": {},
+    "state": "open",
+    "title": "Add IndexWriter::try_delete_term that reports invalid terms",
+    "updated_at": "2026-11-30T09:52:07Z",
+    "user": {
+      "login": "upendrx"
+    }
+  },
+  {
+    "closed_at": null,
+    "created_at": "2026-11-30T09:54:36Z",
+    "draft": false,
+    "id": 5562940235,
+    "issue_type": null,
+    "labels": [],
+    "number": 3308,
+    "pull_request": {},
+    "state": "open",
+    "title": "Fix TopDocs::order_by_u64_field docs about non-u64 fields",
+    "updated_at": "2026-11-30T09:56:00Z",
+    "user": {
+      "login": "upendrx"
+    }
+  },
+  {
+    "closed_at": null,
+    "created_at": "2026-11-30T11:27:19Z",
+    "id": 6695190656,
+    "issue_type": null,
+    "labels": [],
+    "number": 3309,
+    "state": "open",
+    "title": "SSTable block encoding overhead on JSON and high-cardinality fields",
+    "updated_at": "2026-11-30T11:34:17Z",
+    "user": {
+      "login": "PSeitz"
+    }
+  },
+  {
+    "closed_at": null,
+    "created_at": "2026-11-30T14:46:38Z",
+    "draft": true,
+    "id": 5567539957,
+    "issue_type": null,
+    "labels": [],
+    "number": 3310,
+    "pull_request": {},
+    "state": "open",
+    "title": "Support merging plain-encoded columns",
+    "updated_at": "2026-11-30T14:46:38Z",
+    "user": {
+      "login": "fulmicoton"
     }
   }
 ]

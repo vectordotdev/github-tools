@@ -1,5 +1,5 @@
 {
-  "collectedAt": "2026-11-20T14:24:46.038543+00:00",
+  "collectedAt": "2026-11-30T18:19:56.695385+00:00",
   "issues": [
     {
       "number": 103,
@@ -4608,13 +4608,6 @@
       "uniqueCommenters": 2
     },
     {
-      "number": 6672,
-      "reactions": 0,
-      "title": "Azure: indexer fails with storage error(kind=Unauthorized) exactly 24h after startup when using Workload Identity",
-      "unattributedComments": 0,
-      "uniqueCommenters": 2
-    },
-    {
       "number": 6676,
       "reactions": 0,
       "title": "doc_count_error_upper_bound is higher than necessary",
@@ -4648,41 +4641,6 @@
       "title": "MemorySizedCache could be leaking memory.",
       "unattributedComments": 0,
       "uniqueCommenters": 3
-    },
-    {
-      "number": 6783,
-      "reactions": 0,
-      "title": "OTLP log record with an int64 body is accepted, discarded, and reported as fully successful",
-      "unattributedComments": 0,
-      "uniqueCommenters": 3
-    },
-    {
-      "number": 6784,
-      "reactions": 0,
-      "title": "An empty OTLP export is answered 500",
-      "unattributedComments": 0,
-      "uniqueCommenters": 0
-    },
-    {
-      "number": 6785,
-      "reactions": 0,
-      "title": "Elasticsearch API: the `missing` sort option is ignored",
-      "unattributedComments": 0,
-      "uniqueCommenters": 0
-    },
-    {
-      "number": 6786,
-      "reactions": 0,
-      "title": "OTLP record with `time_unix_nano: 0` is rejected with an empty `error_message`, and the response is JSON for a protobuf request",
-      "unattributedComments": 0,
-      "uniqueCommenters": 0
-    },
-    {
-      "number": 6787,
-      "reactions": 0,
-      "title": "Elasticsearch API: a term query on a string field matches only the exact value, and no `.keyword` subfield exists",
-      "unattributedComments": 0,
-      "uniqueCommenters": 0
     },
     {
       "number": 6827,
@@ -4772,6 +4730,20 @@
       "number": 7039,
       "reactions": 0,
       "title": "Backlogged Kafka indexing pipelines can stall checkpoint publication on other pipelines",
+      "unattributedComments": 0,
+      "uniqueCommenters": 0
+    },
+    {
+      "number": 7063,
+      "reactions": 0,
+      "title": "MergePipeline deadlocks on graceful shutdown if a merge actor fails before or during shutdown",
+      "unattributedComments": 0,
+      "uniqueCommenters": 1
+    },
+    {
+      "number": 7065,
+      "reactions": 0,
+      "title": "Support native Parquet ingestion from S3 via SQS",
       "unattributedComments": 0,
       "uniqueCommenters": 0
     }
