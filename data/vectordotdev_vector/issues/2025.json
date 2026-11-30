@@ -5341,7 +5341,7 @@
     "pull_request": {},
     "state": "open",
     "title": "enhancement(kubernetes_logs source): Wire up acknowledgement support via existing file ack support",
-    "updated_at": "2026-11-12T14:42:54Z",
+    "updated_at": "2026-11-22T13:28:26Z",
     "user": {
       "login": "ganelo"
     }
@@ -6554,7 +6554,7 @@
     "number": 22429,
     "state": "open",
     "title": "Sink Healthcheck Bug (clickhouse)",
-    "updated_at": "2026-05-29T23:25:19Z",
+    "updated_at": "2026-11-28T20:38:13Z",
     "user": {
       "login": "satellite-no"
     }
@@ -8286,15 +8286,21 @@
     "labels": [
       {
         "color": "94A3B8",
-        "description": "Anything related to Vector's Obersvability API",
+        "description": "Anything related to Vector's Observability API",
         "id": 6628510519989428064,
         "name": "domain:api"
+      },
+      {
+        "color": "94A3B8",
+        "description": "Related to the global `log_namespace` config setting",
+        "id": 3046228147490997769,
+        "name": "domain:log_namespace"
       }
     ],
     "number": 22517,
     "state": "open",
     "title": "`vector tap` does not print metadata when log namespacing is enabled",
-    "updated_at": "2026-05-29T23:25:29Z",
+    "updated_at": "2026-11-30T14:13:23Z",
     "user": {
       "login": "Ilmarii"
     }
@@ -18542,7 +18548,7 @@
     }
   },
   {
-    "closed_at": null,
+    "closed_at": "2026-11-21T00:59:49Z",
     "created_at": "2025-05-11T14:27:40Z",
     "id": 3055022759,
     "issue_type": "Bug",
@@ -18555,9 +18561,9 @@
       }
     ],
     "number": 23029,
-    "state": "open",
+    "state": "closed",
     "title": "InvalidRequest error when using S3 sink to CloudFlare R2",
-    "updated_at": "2026-11-19T12:30:28Z",
+    "updated_at": "2026-11-21T00:59:49Z",
     "user": {
       "login": "fahminlb33"
     }
@@ -25647,7 +25653,7 @@
     }
   },
   {
-    "closed_at": null,
+    "closed_at": "2026-11-26T19:00:01Z",
     "created_at": "2025-07-13T19:10:11Z",
     "id": 3226750199,
     "issue_type": "Bug",
@@ -25672,9 +25678,9 @@
       }
     ],
     "number": 23366,
-    "state": "open",
+    "state": "closed",
     "title": "EventStatus is marked as `Delivered` when failing to build a partition key",
-    "updated_at": "2026-05-29T23:26:46Z",
+    "updated_at": "2026-11-26T19:00:02Z",
     "user": {
       "login": "jorgehermo9"
     }
@@ -31073,7 +31079,7 @@
     "pull_request": {},
     "state": "open",
     "title": "feat(new sink): new `journald` sink",
-    "updated_at": "2026-05-16T15:55:45Z",
+    "updated_at": "2026-11-24T10:09:21Z",
     "user": {
       "login": "wiktorsikora"
     }
@@ -35748,23 +35754,29 @@
         "name": "domain:sources"
       },
       {
+        "color": "94A3B8",
+        "description": "Anything related to Vector's external, public documentation",
+        "id": 5210716293491119031,
+        "name": "domain:external docs"
+      },
+      {
         "color": "85BFAF",
         "description": "Anything `internal_metrics` source related",
         "id": 5016304788044877220,
         "name": "source:internal_metrics"
       },
       {
-        "color": "BDC3CD",
-        "description": "Pull requests that are awaiting their author.",
-        "id": 1951021668007277535,
-        "name": "meta:awaiting author"
+        "color": "605f58",
+        "description": "The documentation team reviews PRs only after a PR is approved by the COSE team.",
+        "id": 6102271970520709555,
+        "name": "docs review on hold"
       }
     ],
     "number": 23793,
     "pull_request": {},
     "state": "open",
     "title": "feat(internal_metrics source): expose topology connections as metrics",
-    "updated_at": "2026-11-19T20:56:07Z",
+    "updated_at": "2026-11-30T14:22:13Z",
     "user": {
       "login": "elohmeier"
     }
@@ -36891,7 +36903,7 @@
     }
   },
   {
-    "closed_at": null,
+    "closed_at": "2026-11-20T17:30:04Z",
     "created_at": "2025-09-24T14:52:42Z",
     "id": 3449784664,
     "issue_type": "Bug",
@@ -36904,9 +36916,9 @@
       }
     ],
     "number": 23844,
-    "state": "open",
+    "state": "closed",
     "title": "AWS_S3 Source Checksum warning",
-    "updated_at": "2026-02-21T20:42:29Z",
+    "updated_at": "2026-11-20T17:30:04Z",
     "user": {
       "login": "laurencechau"
     }
@@ -41613,22 +41625,28 @@
       },
       {
         "color": "94A3B8",
-        "description": "Anything related to Vector's codecs (encoding/decoding)",
-        "id": 24217296173635418,
-        "name": "domain:codecs"
+        "description": "Anything related to Vector's external, public documentation",
+        "id": 5210716293491119031,
+        "name": "domain:external docs"
       },
       {
         "color": "BDC3CD",
         "description": "Pull requests that are awaiting their author.",
         "id": 1951021668007277535,
         "name": "meta:awaiting author"
+      },
+      {
+        "color": "605f58",
+        "description": "The documentation team reviews PRs only after a PR is approved by the COSE team.",
+        "id": 6102271970520709555,
+        "name": "docs review on hold"
       }
     ],
     "number": 24043,
     "pull_request": {},
     "state": "open",
     "title": "enhancement(codecs): add influx line protocol serializer",
-    "updated_at": "2026-11-19T20:55:17Z",
+    "updated_at": "2026-11-28T20:31:01Z",
     "user": {
       "login": "elohmeier"
     }
@@ -41687,7 +41705,7 @@
     "pull_request": {},
     "state": "open",
     "title": "feat(new source): Add ODBC source implementation",
-    "updated_at": "2026-11-19T20:56:24Z",
+    "updated_at": "2026-11-23T19:27:25Z",
     "user": {
       "login": "powerumc"
     }
@@ -47448,7 +47466,7 @@
     }
   },
   {
-    "closed_at": null,
+    "closed_at": "2026-11-25T17:22:03Z",
     "created_at": "2025-11-19T22:15:28Z",
     "draft": true,
     "id": 3027517288,
@@ -47475,9 +47493,9 @@
     ],
     "number": 24279,
     "pull_request": {},
-    "state": "open",
+    "state": "closed",
     "title": "fix(core): handle errors from Partitioner",
-    "updated_at": "2026-11-19T20:59:28Z",
+    "updated_at": "2026-11-25T17:22:16Z",
     "user": {
       "login": "thomasqueirozb"
     }
@@ -50109,12 +50127,18 @@
         "description": "Changes to the progressive type system of VRL.",
         "id": 8467979709656846566,
         "name": "vrl:typedef"
+      },
+      {
+        "color": "94A3B8",
+        "description": "Related to the global `log_namespace` config setting",
+        "id": 3046228147490997769,
+        "name": "domain:log_namespace"
       }
     ],
     "number": 24397,
     "state": "open",
     "title": "VRL function fallible for `vector` but infallible for `vector test`",
-    "updated_at": "2026-02-21T20:42:54Z",
+    "updated_at": "2026-11-30T14:13:22Z",
     "user": {
       "login": "flyingflo"
     }

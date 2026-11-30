@@ -502,6 +502,13 @@ result. Commenters include authors and bots, matching issue interest; unavailabl
 authors are counted separately. Inline review comments, review bodies, and comment
 reactions are excluded.
 
+If GitHub returns zero closing links across all eligible PRs after an earlier
+snapshot recorded links, the collector checks the Development panel on every
+open non-draft PR in the public repository, including newly opened PRs. It
+reads current engagement for each linked issue through the API. A confirmed
+empty panel allows a removal. If the repository is private or a panel cannot
+be verified, the collector leaves the previous snapshot in place.
+
 All PR, linked-issue, and comment pages must succeed before atomically replacing
 the previous snapshot. Saved data contains titles, repository/issue numbers,
 update times and aggregate counts, with no comment bodies or commenter identities.

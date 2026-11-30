@@ -13325,7 +13325,7 @@
     }
   },
   {
-    "closed_at": null,
+    "closed_at": "2026-11-20T19:56:53Z",
     "created_at": "2024-03-05T17:56:14Z",
     "id": 2169827320,
     "issue_type": "Bug",
@@ -13338,9 +13338,9 @@
       }
     ],
     "number": 20012,
-    "state": "open",
+    "state": "closed",
     "title": "Content-Type is not dictated by Compression Scheme as Docs Claim",
-    "updated_at": "2026-02-21T20:40:12Z",
+    "updated_at": "2026-11-20T19:56:53Z",
     "user": {
       "login": "hillmandj"
     }
@@ -23339,7 +23339,7 @@
     }
   },
   {
-    "closed_at": null,
+    "closed_at": "2026-11-30T14:50:30Z",
     "created_at": "2024-05-03T18:40:45Z",
     "id": 2278227571,
     "issue_type": "Bug",
@@ -23358,9 +23358,9 @@
       }
     ],
     "number": 20428,
-    "state": "open",
+    "state": "closed",
     "title": "Aggressive Retry Behavior with Non-Existent SQS Queue for S3 Source",
-    "updated_at": "2026-02-21T20:40:44Z",
+    "updated_at": "2026-11-30T14:50:30Z",
     "user": {
       "login": "Shadow6363"
     }
@@ -24640,7 +24640,7 @@
     }
   },
   {
-    "closed_at": null,
+    "closed_at": "2026-11-29T14:21:50Z",
     "created_at": "2024-05-12T16:21:17Z",
     "draft": false,
     "id": 1865358184,
@@ -24655,9 +24655,9 @@
     ],
     "number": 20479,
     "pull_request": {},
-    "state": "open",
+    "state": "closed",
     "title": "Draft: chore: Add an end-to-end batching benchmark",
-    "updated_at": "2025-07-10T15:43:12Z",
+    "updated_at": "2026-11-29T14:21:50Z",
     "user": {
       "login": "orf"
     }
@@ -29473,12 +29473,18 @@
         "description": "Anything `kubernetes_logs` source related",
         "id": 8380833141092437707,
         "name": "source:kubernetes_logs"
+      },
+      {
+        "color": "94A3B8",
+        "description": "Related to the global `log_namespace` config setting",
+        "id": 3046228147490997769,
+        "name": "domain:log_namespace"
       }
     ],
     "number": 20682,
     "state": "open",
     "title": "Unable to suppress pod metadata with log_namespace: true",
-    "updated_at": "2026-02-21T20:40:56Z",
+    "updated_at": "2026-11-30T14:13:15Z",
     "user": {
       "login": "Anton0C"
     }
@@ -32490,12 +32496,18 @@
         "description": "Anything `fluent` source related",
         "id": 5735344556701418231,
         "name": "source:fluent"
+      },
+      {
+        "color": "94A3B8",
+        "description": "Related to the global `log_namespace` config setting",
+        "id": 3046228147490997769,
+        "name": "domain:log_namespace"
       }
     ],
     "number": 20814,
     "state": "open",
     "title": "fluent source with log_namespace puts all fields to namespace",
-    "updated_at": "2026-02-21T20:41:10Z",
+    "updated_at": "2026-11-30T14:13:16Z",
     "user": {
       "login": "jiping-s"
     }
@@ -38461,7 +38473,7 @@
     "number": 21084,
     "state": "open",
     "title": "File source: wrong offset if line is written without delimiter",
-    "updated_at": "2026-02-21T20:41:21Z",
+    "updated_at": "2026-11-24T16:48:13Z",
     "user": {
       "login": "mikelsid"
     }
@@ -44759,12 +44771,18 @@
         "description": "Anything related to configuring Vector",
         "id": 4606596601252306592,
         "name": "domain:config"
+      },
+      {
+        "color": "94A3B8",
+        "description": "Related to the global `log_namespace` config setting",
+        "id": 3046228147490997769,
+        "name": "domain:log_namespace"
       }
     ],
     "number": 21342,
     "state": "open",
     "title": "Vector unit tests do not take log namespacing (and other global settings?) into account",
-    "updated_at": "2026-02-21T20:41:41Z",
+    "updated_at": "2026-11-30T14:13:21Z",
     "user": {
       "login": "byronwolfman"
     }
@@ -45004,7 +45022,7 @@
     }
   },
   {
-    "closed_at": null,
+    "closed_at": "2026-11-25T15:36:32Z",
     "created_at": "2024-09-25T13:28:02Z",
     "id": 2548001800,
     "issue_type": "Bug",
@@ -45023,9 +45041,9 @@
       }
     ],
     "number": 21353,
-    "state": "open",
+    "state": "closed",
     "title": "Cannot parse syslog messages with empty timestamp",
-    "updated_at": "2026-02-21T20:41:44Z",
+    "updated_at": "2026-11-25T15:36:33Z",
     "user": {
       "login": "chatziko"
     }
@@ -59449,7 +59467,7 @@
     }
   },
   {
-    "closed_at": null,
+    "closed_at": "2026-11-23T20:26:07Z",
     "created_at": "2024-12-10T16:35:14Z",
     "id": 2730617608,
     "issue_type": "Bug",
@@ -59462,9 +59480,9 @@
       }
     ],
     "number": 22007,
-    "state": "open",
+    "state": "closed",
     "title": "Chronicle compression doesn't set the `content-encoding` header",
-    "updated_at": "2026-02-21T20:42:05Z",
+    "updated_at": "2026-11-23T20:26:07Z",
     "user": {
       "login": "10x-mattsearle"
     }

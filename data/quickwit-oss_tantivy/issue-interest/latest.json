@@ -1,5 +1,5 @@
 {
-  "collectedAt": "2026-11-20T14:25:46.259817+00:00",
+  "collectedAt": "2026-11-30T18:20:59.024232+00:00",
   "issues": [
     {
       "number": 7,
@@ -615,7 +615,7 @@
       "reactions": 0,
       "title": "Investigate the bottleneck in the search benchmark using toplev",
       "unattributedComments": 0,
-      "uniqueCommenters": 3
+      "uniqueCommenters": 4
     },
     {
       "number": 1034,
@@ -2099,7 +2099,7 @@
       "reactions": 0,
       "title": "IndexWriter's committed_opstamp is never updated after commits, breaking rollback and causing data integrity issues",
       "unattributedComments": 0,
-      "uniqueCommenters": 0
+      "uniqueCommenters": 1
     },
     {
       "number": 2667,
@@ -2499,6 +2499,34 @@
       "title": "Cannot write external SegmentPlugin as DocIdMapping public API is incomplete",
       "unattributedComments": 0,
       "uniqueCommenters": 1
+    },
+    {
+      "number": 3276,
+      "reactions": 0,
+      "title": "`save_metas` does not sync the directory after writing `meta.json`",
+      "unattributedComments": 0,
+      "uniqueCommenters": 0
+    },
+    {
+      "number": 3287,
+      "reactions": 0,
+      "title": "SegmentPostings::seek is linear in the blocks it passes (single-level skip list), which slows conjunctions with a long filter term",
+      "unattributedComments": 0,
+      "uniqueCommenters": 1
+    },
+    {
+      "number": 3299,
+      "reactions": 0,
+      "title": "`BitSetDocSet::from` panics on an empty `BitSet` (`max_value == 0`)",
+      "unattributedComments": 0,
+      "uniqueCommenters": 1
+    },
+    {
+      "number": 3309,
+      "reactions": 0,
+      "title": "SSTable block encoding overhead on JSON and high-cardinality fields",
+      "unattributedComments": 0,
+      "uniqueCommenters": 0
     }
   ],
   "repository": "quickwit-oss/tantivy",

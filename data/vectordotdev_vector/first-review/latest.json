@@ -1,10 +1,16 @@
 {
-  "collectedAt": "2026-11-20T14:22:35.101452+00:00",
-  "excludedAwaitingAuthorPrs": 253,
-  "excludedBotPrs": 16,
+  "collectedAt": "2026-11-30T18:17:38.831616+00:00",
+  "excludedAwaitingAuthorPrs": 273,
+  "excludedBotPrs": 12,
   "excludedDrafts": 124,
-  "openPrs": 497,
+  "openPrs": 509,
   "prs": [
+    {
+      "createdAt": "2025-09-17T05:12:14+00:00",
+      "number": 23793,
+      "title": "feat(internal_metrics source): expose topology connections as metrics",
+      "updatedAt": "2026-11-30T14:22:13+00:00"
+    },
     {
       "createdAt": "2026-04-02T13:10:34+00:00",
       "number": 25109,
@@ -15,12 +21,6 @@
       "createdAt": "2026-04-26T03:43:45+00:00",
       "number": 25270,
       "title": "fix(aws_s3 source, aws_sqs source): cap poll_secs at AWS limit of 20",
-      "updatedAt": "2026-07-13T13:13:19+00:00"
-    },
-    {
-      "createdAt": "2026-05-06T09:40:51+00:00",
-      "number": 25378,
-      "title": "fix(redis sink): treat PUBLISH with 0 subscribers as success",
       "updatedAt": "2026-07-13T13:13:19+00:00"
     },
     {
@@ -36,46 +36,28 @@
       "updatedAt": "2026-10-29T11:07:24+00:00"
     },
     {
-      "createdAt": "2026-05-31T18:34:47+00:00",
-      "number": 25541,
-      "title": "fix(gcp_cloud_storage sink): apply timezone to key_prefix strftime",
-      "updatedAt": "2026-10-29T12:39:24+00:00"
-    },
-    {
       "createdAt": "2026-07-01T12:50:03+00:00",
       "number": 25724,
       "title": "enhancement(redis source): add pchannel pattern subscribe support",
-      "updatedAt": "2026-11-10T09:10:18+00:00"
+      "updatedAt": "2026-11-27T19:35:40+00:00"
     },
     {
-      "createdAt": "2026-07-11T05:55:44+00:00",
-      "number": 25803,
-      "title": "fix(aws_s3 sink): restrict checksum calculation to fix R2 InvalidRequest",
-      "updatedAt": "2026-09-09T04:51:10+00:00"
+      "createdAt": "2026-07-06T11:51:22+00:00",
+      "number": 25751,
+      "title": "feat(kafka source, kafka sink): support AWS MSK IAM auth via SASL/OAUTHBEARER",
+      "updatedAt": "2026-11-26T14:37:20+00:00"
     },
     {
       "createdAt": "2026-07-12T04:59:53+00:00",
       "number": 25810,
       "title": "fix(windows platform): report SERVICE_STOPPED to SCM when startup fails",
-      "updatedAt": "2026-07-12T04:59:54+00:00"
+      "updatedAt": "2026-11-25T17:51:40+00:00"
     },
     {
       "createdAt": "2026-07-23T20:51:28+00:00",
       "number": 25939,
       "title": "feat(clickhouse sink): add extra_query_params for arbitrary ClickHouse settings",
       "updatedAt": "2026-11-12T20:05:12+00:00"
-    },
-    {
-      "createdAt": "2026-08-15T05:40:48+00:00",
-      "number": 26118,
-      "title": "fix(windows_event_log source): correct wevtapi error codes and re-subscribe on unusable handles",
-      "updatedAt": "2026-11-12T22:06:55+00:00"
-    },
-    {
-      "createdAt": "2026-08-17T10:49:16+00:00",
-      "number": 26125,
-      "title": "fix(windows_event_log): soft bookmark resume before future-events fallback",
-      "updatedAt": "2026-09-24T13:25:29+00:00"
     },
     {
       "createdAt": "2026-08-31T17:46:30+00:00",
@@ -94,12 +76,6 @@
       "number": 26316,
       "title": "fix(buffers): report a record ID behind the acked ID as a monotonicity violation",
       "updatedAt": "2026-09-07T14:29:02+00:00"
-    },
-    {
-      "createdAt": "2026-09-08T01:24:48+00:00",
-      "number": 26318,
-      "title": "fix(prometheus_remote_write source): skip NaN histogram and summary counts",
-      "updatedAt": "2026-11-13T03:12:27+00:00"
     },
     {
       "createdAt": "2026-09-14T14:22:11+00:00",
@@ -123,19 +99,13 @@
       "createdAt": "2026-09-30T15:06:40+00:00",
       "number": 26517,
       "title": "enhancement(codecs): add json.bytes_format option to encode binary data as base64",
-      "updatedAt": "2026-11-05T12:37:09+00:00"
-    },
-    {
-      "createdAt": "2026-10-02T14:32:07+00:00",
-      "number": 26530,
-      "title": "fix(buffers): Flush tokio file to guarantee write has finished in buf…",
-      "updatedAt": "2026-10-02T14:43:01+00:00"
+      "updatedAt": "2026-11-27T08:38:13+00:00"
     },
     {
       "createdAt": "2026-10-07T05:40:02+00:00",
       "number": 26566,
       "title": "fix(kubernetes_logs source): merge partial events per stream",
-      "updatedAt": "2026-10-07T06:10:39+00:00"
+      "updatedAt": "2026-11-22T13:28:27+00:00"
     },
     {
       "createdAt": "2026-10-07T10:01:29+00:00",
@@ -150,18 +120,6 @@
       "updatedAt": "2026-10-07T15:42:00+00:00"
     },
     {
-      "createdAt": "2026-10-08T21:50:41+00:00",
-      "number": 26605,
-      "title": "feat(codecs): convert native Vector logs to OTLP in otlp serializer",
-      "updatedAt": "2026-11-11T22:37:04+00:00"
-    },
-    {
-      "createdAt": "2026-10-12T18:24:01+00:00",
-      "number": 26641,
-      "title": "fix(topology): apply fanout control messages while components are idle",
-      "updatedAt": "2026-10-15T11:25:12+00:00"
-    },
-    {
       "createdAt": "2026-10-13T14:16:10+00:00",
       "number": 26647,
       "title": "fix(buffers): split oversized disk_v2 records instead of dropping all their events",
@@ -171,7 +129,7 @@
       "createdAt": "2026-10-15T12:51:16+00:00",
       "number": 26693,
       "title": "enhancement(redis source): add `list.batch_size` to read multiple list entries per round trip",
-      "updatedAt": "2026-11-09T20:42:36+00:00"
+      "updatedAt": "2026-11-30T11:34:27+00:00"
     },
     {
       "createdAt": "2026-10-16T00:11:53+00:00",
@@ -186,16 +144,10 @@
       "updatedAt": "2026-10-20T04:56:10+00:00"
     },
     {
-      "createdAt": "2026-10-19T17:06:30+00:00",
-      "number": 26738,
-      "title": "fix(elasticsearch sink): bound pending requests during retries",
-      "updatedAt": "2026-11-18T20:21:05+00:00"
-    },
-    {
-      "createdAt": "2026-10-19T17:38:18+00:00",
-      "number": 26739,
-      "title": "fix(file source): don't remove files skipped by ignore_older_secs before reading them",
-      "updatedAt": "2026-11-17T11:35:55+00:00"
+      "createdAt": "2026-10-18T09:47:20+00:00",
+      "number": 26727,
+      "title": "fix(amqp sink): bound pending publish requests",
+      "updatedAt": "2026-11-24T14:53:49+00:00"
     },
     {
       "createdAt": "2026-10-22T08:46:55+00:00",
@@ -213,13 +165,7 @@
       "createdAt": "2026-10-27T02:05:15+00:00",
       "number": 26885,
       "title": "fix(gcp_cloud_storage sink): retry requests on connection errors",
-      "updatedAt": "2026-11-18T12:15:43+00:00"
-    },
-    {
-      "createdAt": "2026-10-27T06:38:54+00:00",
-      "number": 26886,
-      "title": "fix(sinks): report component_sent_bytes_total before compression",
-      "updatedAt": "2026-11-11T04:00:28+00:00"
+      "updatedAt": "2026-11-27T04:00:54+00:00"
     },
     {
       "createdAt": "2026-10-27T11:52:00+00:00",
@@ -234,16 +180,10 @@
       "updatedAt": "2026-11-04T18:59:02+00:00"
     },
     {
-      "createdAt": "2026-10-29T04:10:11+00:00",
-      "number": 26935,
-      "title": "fix(gcp_chronicle_unstructured): retry transient errors",
-      "updatedAt": "2026-11-14T03:08:35+00:00"
-    },
-    {
       "createdAt": "2026-10-29T15:09:27+00:00",
       "number": 26946,
       "title": "fix(buffers): retry transient EOF behind published disk progress",
-      "updatedAt": "2026-10-30T05:08:33+00:00"
+      "updatedAt": "2026-11-22T13:28:31+00:00"
     },
     {
       "createdAt": "2026-10-30T13:20:48+00:00",
@@ -279,25 +219,7 @@
       "createdAt": "2026-11-04T09:06:15+00:00",
       "number": 27037,
       "title": "fix(buffers): do not acknowledge records replayed during disk buffer …",
-      "updatedAt": "2026-11-20T13:54:41+00:00"
-    },
-    {
-      "createdAt": "2026-11-04T15:33:52+00:00",
-      "number": 27042,
-      "title": "enhancement(datadog_metrics sink): add expire_metrics_secs for series cache TTL",
-      "updatedAt": "2026-11-17T07:27:38+00:00"
-    },
-    {
-      "createdAt": "2026-11-05T20:21:42+00:00",
-      "number": 27069,
-      "title": "chore(opentelemetry): Share resource and scope across trace partitions",
-      "updatedAt": "2026-11-16T22:07:25+00:00"
-    },
-    {
-      "createdAt": "2026-11-07T05:49:38+00:00",
-      "number": 27095,
-      "title": "fix(docker_logs): prevent duplicate final logs on reattachment",
-      "updatedAt": "2026-11-07T07:28:01+00:00"
+      "updatedAt": "2026-11-22T13:28:30+00:00"
     },
     {
       "createdAt": "2026-11-07T17:09:27+00:00",
@@ -315,7 +237,7 @@
       "createdAt": "2026-11-11T17:13:41+00:00",
       "number": 27133,
       "title": "enhancement(kubernetes_logs source): batch pod metadata insertion",
-      "updatedAt": "2026-11-11T18:13:06+00:00"
+      "updatedAt": "2026-11-22T18:08:58+00:00"
     },
     {
       "createdAt": "2026-11-12T13:31:05+00:00",
@@ -324,82 +246,28 @@
       "updatedAt": "2026-11-12T13:33:15+00:00"
     },
     {
-      "createdAt": "2026-11-12T13:41:58+00:00",
-      "number": 27149,
-      "title": "enhancement(observability): rate limit heartbeat trace to one per minute",
-      "updatedAt": "2026-11-20T08:40:43+00:00"
-    },
-    {
-      "createdAt": "2026-11-12T17:06:00+00:00",
-      "number": 27155,
-      "title": "fix(vector-buffers): report memory buffer byte limits in the correct gauge",
-      "updatedAt": "2026-11-18T22:25:19+00:00"
-    },
-    {
-      "createdAt": "2026-11-13T09:51:15+00:00",
-      "number": 27162,
-      "title": "feat(opensearch sink): support tls certificate hot-reload for elasticsearch and opensearch sinks",
-      "updatedAt": "2026-11-18T12:23:21+00:00"
-    },
-    {
       "createdAt": "2026-11-13T11:45:56+00:00",
       "number": 27163,
       "title": "fix(buffers): make disk buffer record reads cancel-safe",
       "updatedAt": "2026-11-13T20:17:35+00:00"
     },
     {
-      "createdAt": "2026-11-13T12:54:53+00:00",
-      "number": 27164,
-      "title": "enhancement(loki sink): add expanded_key_case option to keep the case of expanded keys",
-      "updatedAt": "2026-11-13T13:06:21+00:00"
-    },
-    {
-      "createdAt": "2026-11-13T13:31:54+00:00",
-      "number": 27165,
-      "title": "fix(loki sink): keep protobuf timestamp nanos non-negative for pre-epoch events",
-      "updatedAt": "2026-11-13T13:34:16+00:00"
-    },
-    {
-      "createdAt": "2026-11-13T23:32:31+00:00",
-      "number": 27196,
-      "title": "chore(datadog): map Datadog traces onto the RFC 25329 typed event",
-      "updatedAt": "2026-11-13T23:48:26+00:00"
-    },
-    {
       "createdAt": "2026-11-14T19:53:25+00:00",
       "number": 27201,
       "title": "fix(kafka): support non-PEM certificates for Kafka connections via `TlsSettings`",
-      "updatedAt": "2026-11-15T09:53:48+00:00"
-    },
-    {
-      "createdAt": "2026-11-15T21:36:14+00:00",
-      "number": 27208,
-      "title": "fix(aws_s3 source): support response checksum validation configuration",
-      "updatedAt": "2026-11-15T21:39:46+00:00"
-    },
-    {
-      "createdAt": "2026-11-15T22:36:15+00:00",
-      "number": 27209,
-      "title": "fix(aws_s3 sink): clarify content_type default value in docs",
-      "updatedAt": "2026-11-15T22:54:58+00:00"
+      "updatedAt": "2026-11-20T17:12:16+00:00"
     },
     {
       "createdAt": "2026-11-16T15:01:56+00:00",
       "number": 27215,
       "title": "fix(codecs): decompress gzip/zlib GELF frames on stream transports",
-      "updatedAt": "2026-11-19T20:50:27+00:00"
+      "updatedAt": "2026-11-27T21:40:17+00:00"
     },
     {
       "createdAt": "2026-11-16T18:18:05+00:00",
       "number": 27217,
       "title": "chore(dev): compare full records in datadog trace e2e",
-      "updatedAt": "2026-11-17T15:57:49+00:00"
-    },
-    {
-      "createdAt": "2026-11-16T23:18:39+00:00",
-      "number": 27224,
-      "title": "fix(topology): preserve semantic meanings through fan-in and disk buffers",
-      "updatedAt": "2026-11-17T01:17:37+00:00"
+      "updatedAt": "2026-11-26T15:40:42+00:00"
     },
     {
       "createdAt": "2026-11-18T02:45:32+00:00",
@@ -411,13 +279,13 @@
       "createdAt": "2026-11-18T08:20:02+00:00",
       "number": 27246,
       "title": "feat(socket): add receive_concurrency to UDP source",
-      "updatedAt": "2026-11-19T20:22:16+00:00"
+      "updatedAt": "2026-11-27T21:18:54+00:00"
     },
     {
       "createdAt": "2026-11-18T12:22:05+00:00",
       "number": 27248,
       "title": "fix(azure_blob sink): retry transport errors and lost-response uploads",
-      "updatedAt": "2026-11-18T12:31:24+00:00"
+      "updatedAt": "2026-11-23T14:40:29+00:00"
     },
     {
       "createdAt": "2026-11-18T17:30:17+00:00",
@@ -426,34 +294,16 @@
       "updatedAt": "2026-11-18T18:56:54+00:00"
     },
     {
-      "createdAt": "2026-11-18T21:32:56+00:00",
-      "number": 27260,
-      "title": "fix(buffers): flush partial sink batches during disk-buffer shutdown",
-      "updatedAt": "2026-11-18T21:46:47+00:00"
-    },
-    {
-      "createdAt": "2026-11-18T22:04:07+00:00",
-      "number": 27264,
-      "title": "enhancement(remap transform): read metric values in VRL",
-      "updatedAt": "2026-11-19T22:04:29+00:00"
-    },
-    {
       "createdAt": "2026-11-19T00:40:45+00:00",
       "number": 27266,
       "title": "feat(clickhouse sink): accept metric events",
-      "updatedAt": "2026-11-19T23:26:00+00:00"
+      "updatedAt": "2026-11-24T00:25:22+00:00"
     },
     {
       "createdAt": "2026-11-19T09:44:11+00:00",
       "number": 27268,
       "title": "enhancement(codecs): coerce numeric strings in GELF numeric fields in relaxed mode",
-      "updatedAt": "2026-11-19T20:43:39+00:00"
-    },
-    {
-      "createdAt": "2026-11-19T15:13:34+00:00",
-      "number": 27269,
-      "title": "chore(file source): add deterministic simulation testing harness and I/O seams",
-      "updatedAt": "2026-11-19T22:54:42+00:00"
+      "updatedAt": "2026-11-30T16:46:12+00:00"
     },
     {
       "createdAt": "2026-11-20T00:15:05+00:00",
@@ -477,17 +327,107 @@
       "createdAt": "2026-11-20T08:55:50+00:00",
       "number": 27276,
       "title": "feat(metrics): add shared-transport network byte counters",
-      "updatedAt": "2026-11-20T09:13:30+00:00"
+      "updatedAt": "2026-11-23T15:45:34+00:00"
     },
     {
-      "createdAt": "2026-11-20T13:53:33+00:00",
-      "number": 27280,
-      "title": "enhancement(windows): add executable version information",
-      "updatedAt": "2026-11-20T14:12:35+00:00"
+      "createdAt": "2026-11-22T21:00:38+00:00",
+      "number": 27289,
+      "title": "fix(tls): send no SNI for bracketed IPv6 hosts and verify them as IPs",
+      "updatedAt": "2026-11-22T21:03:52+00:00"
+    },
+    {
+      "createdAt": "2026-11-23T15:49:40+00:00",
+      "number": 27296,
+      "title": "enhancement(vector sink): make the idle connection timeout configurable",
+      "updatedAt": "2026-11-24T09:57:32+00:00"
+    },
+    {
+      "createdAt": "2026-11-23T23:42:16+00:00",
+      "number": 27306,
+      "title": "feat(http sink): support OAuth 2.0 client credentials in auth",
+      "updatedAt": "2026-11-25T19:11:58+00:00"
+    },
+    {
+      "createdAt": "2026-11-24T16:05:21+00:00",
+      "number": 27313,
+      "title": "chore(internal_metrics source): make the capture loop reusable",
+      "updatedAt": "2026-11-24T17:50:36+00:00"
+    },
+    {
+      "createdAt": "2026-11-25T12:47:57+00:00",
+      "number": 27330,
+      "title": "fix(codec/otlp): map NaN metric values to NO_RECORDED_VALUE instead of erroring",
+      "updatedAt": "2026-11-25T14:28:46+00:00"
+    },
+    {
+      "createdAt": "2026-11-25T17:10:31+00:00",
+      "number": 27334,
+      "title": "Implement `threshold_field` in throttle transform",
+      "updatedAt": "2026-11-30T16:27:29+00:00"
+    },
+    {
+      "createdAt": "2026-11-25T18:08:12+00:00",
+      "number": 27335,
+      "title": "Add effective pod CPU and memory requests to Kubernetes logs",
+      "updatedAt": "2026-11-30T16:29:52+00:00"
+    },
+    {
+      "createdAt": "2026-11-26T12:59:08+00:00",
+      "number": 27341,
+      "title": "fix(prometheus_exporter sink): hash a negative zero bound like zero",
+      "updatedAt": "2026-11-26T13:02:16+00:00"
+    },
+    {
+      "createdAt": "2026-11-27T03:58:15+00:00",
+      "number": 27344,
+      "title": "enhancement(website): make content headings keyboard-focusable (#26581)",
+      "updatedAt": "2026-11-27T06:47:26+00:00"
+    },
+    {
+      "createdAt": "2026-11-28T04:49:28+00:00",
+      "number": 27349,
+      "title": "refactor(logstash, aws_kinesis_firehose, docker_logs sources): use const for field names",
+      "updatedAt": "2026-11-28T04:52:41+00:00"
+    },
+    {
+      "createdAt": "2026-11-28T11:21:50+00:00",
+      "number": 27350,
+      "title": "fix(docker_logs source): resume from the last log after a transient stream error",
+      "updatedAt": "2026-11-28T16:44:56+00:00"
+    },
+    {
+      "createdAt": "2026-11-28T19:29:22+00:00",
+      "number": 27353,
+      "title": "fix(gcp): respect proxy configuration for implicit credentials",
+      "updatedAt": "2026-11-28T20:57:08+00:00"
+    },
+    {
+      "createdAt": "2026-11-28T23:52:14+00:00",
+      "number": 27356,
+      "title": "feat(new source): add kubernetes_audit_logs source",
+      "updatedAt": "2026-11-29T17:44:31+00:00"
+    },
+    {
+      "createdAt": "2026-11-29T21:44:45+00:00",
+      "number": 27357,
+      "title": "fix(cli): respect log format in `validate` subcommand",
+      "updatedAt": "2026-11-29T21:58:25+00:00"
+    },
+    {
+      "createdAt": "2026-11-30T01:54:54+00:00",
+      "number": 27358,
+      "title": "enhancement(kubernetes_logs source): trim unused fields from cached pods",
+      "updatedAt": "2026-11-30T02:51:00+00:00"
+    },
+    {
+      "createdAt": "2026-11-30T18:06:03+00:00",
+      "number": 27367,
+      "title": "fix(ci): avoid unnecessary tool builds in macOS tests",
+      "updatedAt": "2026-11-30T18:11:41+00:00"
     }
   ],
   "repository": "vectordotdev/vector",
-  "reviewedPrs": 24,
+  "reviewedPrs": 30,
   "schemaVersion": 1,
   "unknownPrs": 0
 }

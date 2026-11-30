@@ -1,8 +1,8 @@
 //! Shared engagement counts for issue and PR interest snapshots.
-use serde::Serialize;
+use serde::{Deserialize, Serialize};
 use std::collections::HashSet;
 
-#[derive(Clone, Serialize)]
+#[derive(Clone, Serialize, Deserialize)]
 #[serde(rename_all = "camelCase")]
 pub(super) struct Engagement {
     pub(super) reactions: u64,
