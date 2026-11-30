@@ -8,7 +8,7 @@ use crate::config::Config;
 use anyhow::{Context, Result, ensure};
 use chrono::Utc;
 use reqwest::blocking::Client;
-use serde::Serialize;
+use serde::{Deserialize, Serialize};
 use serde_json::{Value, json};
 use std::{collections::HashMap, path::Path};
 
@@ -39,7 +39,7 @@ const COMMENTS: &str = r#"query($id:ID!,$after:String) {
   }
 }"#;
 
-#[derive(Clone, Serialize)]
+#[derive(Clone, Deserialize, Serialize)]
 #[serde(rename_all = "camelCase")]
 struct LinkedIssue {
     repository: String,
@@ -49,7 +49,7 @@ struct LinkedIssue {
     #[serde(flatten)]
     engagement: Engagement,
 }
-#[derive(Serialize)]
+#[derive(Deserialize, Serialize)]
 #[serde(rename_all = "camelCase")]
 struct InterestPr {
     number: u64,
@@ -59,7 +59,7 @@ struct InterestPr {
     engagement: Engagement,
     linked_issues: Vec<LinkedIssue>,
 }
-#[derive(Serialize)]
+#[derive(Deserialize, Serialize)]
 #[serde(rename_all = "camelCase")]
 struct Snapshot {
     schema_version: u8,
@@ -125,6 +125,29 @@ fn engagement(
     }
     Ok(commenters.finish(reactions))
 }
+fn linked_issue(
+    issue: &Value,
+    fetch: &mut impl FnMut(&str, Value) -> Result<Value>,
+) -> Result<LinkedIssue> {
+    let repository = gql::required(issue, "repository")?;
+    ensure!(
+        gql::required(repository, "isPrivate")?.as_bool() == Some(false),
+        "Private or unknown linked issue repository"
+    );
+    let state = gql::string(issue, "state")?;
+    ensure!(
+        matches!(state, "OPEN" | "CLOSED"),
+        "Invalid linked issue state"
+    );
+    Ok(LinkedIssue {
+        repository: gql::string(repository, "nameWithOwner")?.to_owned(),
+        number: number(issue, "issueNumber")?,
+        title: title(issue)?,
+        state: state.to_owned(),
+        engagement: engagement(issue, fetch)?,
+    })
+}
+
 fn collect(
     config: &Config,
     mut fetch: impl FnMut(&str, Value) -> Result<Value>,
@@ -180,30 +203,7 @@ fn collect(
         for issue in linked {
             let id = gql::string(&issue, "id")?.to_owned();
             if !cache.contains_key(&id) {
-                ensure!(
-                    gql::required(gql::required(&issue, "repository")?, "isPrivate")?.as_bool()
-                        == Some(false),
-                    "Private or unknown linked issue repository"
-                );
-                let state = gql::string(&issue, "state")?;
-                ensure!(
-                    matches!(state, "OPEN" | "CLOSED"),
-                    "Invalid linked issue state"
-                );
-                cache.insert(
-                    id.clone(),
-                    LinkedIssue {
-                        repository: gql::string(
-                            gql::required(&issue, "repository")?,
-                            "nameWithOwner",
-                        )?
-                        .to_owned(),
-                        number: number(&issue, "issueNumber")?,
-                        title: title(&issue)?,
-                        state: state.to_owned(),
-                        engagement: engagement(&issue, &mut fetch)?,
-                    },
-                );
+                cache.insert(id.clone(), linked_issue(&issue, &mut fetch)?);
             }
             linked_issues.push(cache[&id].clone());
         }
@@ -221,15 +221,93 @@ fn collect(
         });
     }
     snapshot.prs.sort_by_key(|pr| pr.number);
-    snapshot.collected_at = Utc::now().to_rfc3339();
     Ok(snapshot)
 }
+
+// A repository-wide empty connection can be a successful but incomplete API response.
+fn recover_closing_links(
+    snapshot: &mut Snapshot,
+    directory: &Path,
+    fetch: &mut impl FnMut(&str, Value) -> Result<Value>,
+    mut panel: impl FnMut(&str, u64) -> Result<Vec<(String, u64)>>,
+) -> Result<()> {
+    if snapshot.prs.is_empty() || snapshot.prs.iter().any(|pr| !pr.linked_issues.is_empty()) {
+        return Ok(());
+    }
+    let bytes = match std::fs::read(directory.join("latest.json")) {
+        Ok(bytes) => bytes,
+        Err(e) if e.kind() == std::io::ErrorKind::NotFound => return Ok(()),
+        Err(e) => return Err(e.into()),
+    };
+    let previous: Snapshot =
+        serde_json::from_slice(&bytes).context("Invalid saved PR interest snapshot")?;
+    ensure!(
+        previous.schema_version == snapshot.schema_version
+            && previous.repository == snapshot.repository,
+        "Saved PR interest snapshot identity mismatch"
+    );
+    if previous.prs.iter().all(|pr| pr.linked_issues.is_empty()) {
+        return Ok(());
+    }
+
+    let (owner, name) = snapshot
+        .repository
+        .split_once('/')
+        .context("Invalid repository")?;
+    let repo = fetch(
+        "query($owner:String!,$name:String!){repository(owner:$owner,name:$name){nameWithOwner visibility}}",
+        json!({"owner":owner,"name":name}),
+    )?;
+    let repo = gql::required(&repo, "repository")?;
+    let canonical = gql::string(repo, "nameWithOwner")?;
+    ensure!(
+        gql::string(repo, "visibility")? == "PUBLIC"
+            && canonical.eq_ignore_ascii_case(&snapshot.repository),
+        "Cannot independently verify missing closing links for {}",
+        snapshot.repository
+    );
+    eprintln!(
+        "GitHub returned no closing links for {canonical}. Checking the public Development panels for {} non-draft PRs.",
+        snapshot.prs.len()
+    );
+    let query = format!(
+        "query($owner:String!,$name:String!,$number:Int!){{repository(owner:$owner,name:$name){{issue(number:$number){{...InterestIssue}}}}}}\n{ISSUE}"
+    );
+    let mut cache = HashMap::<(String, u64), LinkedIssue>::new();
+    for pr in &mut snapshot.prs {
+        for key in panel(canonical, pr.number)
+            .with_context(|| format!("Checking {canonical}#{}", pr.number))?
+        {
+            if !cache.contains_key(&key) {
+                let (owner, name) = key.0.split_once('/').context("Invalid linked repository")?;
+                let data = fetch(&query, json!({"owner":owner,"name":name,"number":key.1}))?;
+                let issue = linked_issue(
+                    gql::required(gql::required(&data, "repository")?, "issue")?,
+                    fetch,
+                )?;
+                ensure!(
+                    issue.repository.eq_ignore_ascii_case(&key.0) && issue.number == key.1,
+                    "Linked issue identity mismatch"
+                );
+                cache.insert(key.clone(), issue);
+            }
+            pr.linked_issues.push(cache[&key].clone());
+        }
+        pr.linked_issues
+            .sort_by(|a, b| (&a.repository, a.number).cmp(&(&b.repository, b.number)));
+    }
+    Ok(())
+}
+
 fn run_with_fetch(
     config: &Config,
     directory: &Path,
-    fetch: impl FnMut(&str, Value) -> Result<Value>,
+    mut fetch: impl FnMut(&str, Value) -> Result<Value>,
+    panel: impl FnMut(&str, u64) -> Result<Vec<(String, u64)>>,
 ) -> Result<()> {
-    let snapshot = collect(config, fetch)?;
+    let mut snapshot = collect(config, &mut fetch)?;
+    recover_closing_links(&mut snapshot, directory, &mut fetch, panel)?;
+    snapshot.collected_at = Utc::now().to_rfc3339();
     snapshots::save_latest(directory, &snapshot)?;
     println!(
         "Saved PR interest for {} non-draft PRs in {}",
@@ -246,6 +324,7 @@ pub fn run(config: &Config) -> Result<()> {
             .join(format!("{}_{}", config.org, config.repo))
             .join("pr-interest"),
         |q, v| gql::request_authenticated(&client, config, q, v),
+        |repo, pr| super::public_closing_links::read(&client, repo, pr),
     )
 }
 
@@ -322,14 +401,152 @@ mod tests {
                 && !saved.contains("comments-2")
         );
     }
+    fn prior_snapshot(dir: &Path) -> Vec<u8> {
+        let mut previous = collect(&config(), |_, _| {
+            Ok(json!({"repository":{"pullRequests":page(
+            vec![pr(1,false,page(vec![],None))],None)}}))
+        })
+        .unwrap();
+        previous.prs[0].linked_issues.push(LinkedIssue {
+            repository: "other/repo".into(),
+            number: 7,
+            title: "Previous".into(),
+            state: "OPEN".into(),
+            engagement: Engagement {
+                reactions: 99,
+                unique_commenters: 0,
+                unattributed_comments: 0,
+            },
+        });
+        snapshots::save_latest(dir, &previous).unwrap();
+        fs::read(dir.join("latest.json")).unwrap()
+    }
+
+    #[test]
+    fn repository_wide_empty_response_rechecks_all_eligible_prs_and_refreshes_public_issues() {
+        let dir = TempDir::new();
+        prior_snapshot(dir.path());
+        let mut checked = vec![];
+        let mut hydrated = vec![];
+        run_with_fetch(
+            &config(),
+            dir.path(),
+            |query, variables| {
+                if query.contains("pullRequests(") {
+                    let prs = (1..=4)
+                        .map(|n| pr(n, n == 4, page(vec![], None)))
+                        .collect();
+                    Ok(json!({"repository": {"pullRequests": page(prs, None)}}))
+                } else if query.contains("visibility") {
+                    Ok(json!({"repository": {"nameWithOwner": "example/project", "visibility": "PUBLIC"}}))
+                } else if query.contains("issue(number:") {
+                    let number = variables["number"].as_u64().unwrap();
+                    hydrated.push(number);
+                    assert_eq!(variables["owner"], "other");
+                    assert_eq!(variables["name"], "repo");
+                    let mut linked = issue("other/repo", number);
+                    linked["comments"] = comments(false);
+                    Ok(json!({"repository": {"issue": linked}}))
+                } else {
+                    panic!("Unexpected query: {query}")
+                }
+            },
+            |repo, number| {
+                assert_eq!(repo, "example/project");
+                checked.push(number);
+                // The old PR lost its link. Two newer PRs share a new issue.
+                if number == 1 {
+                    Ok(vec![])
+                } else {
+                    Ok(vec![("other/repo".into(), 8)])
+                }
+            },
+        )
+        .unwrap();
+        assert_eq!(checked, [1, 2, 3]);
+        assert_eq!(hydrated, [8]);
+        let snapshot: Snapshot =
+            serde_json::from_slice(&fs::read(dir.path().join("latest.json")).unwrap()).unwrap();
+        assert!(snapshot.prs[0].linked_issues.is_empty());
+        for pr in &snapshot.prs[1..] {
+            assert_eq!(pr.linked_issues[0].number, 8);
+            assert_eq!(pr.linked_issues[0].engagement.reactions, 7);
+        }
+        assert_eq!(snapshot.excluded_drafts, 1);
+    }
+
+    #[test]
+    fn confirmed_removal_of_the_last_link_does_not_trigger_future_panel_scans() {
+        let dir = TempDir::new();
+        prior_snapshot(dir.path());
+        for expect_verification in [true, false] {
+            let mut checked = false;
+            run_with_fetch(
+                &config(),
+                dir.path(),
+                |query, _| {
+                    if query.contains("pullRequests(") {
+                        let prs = page(vec![pr(1, false, page(vec![], None))], None);
+                        Ok(json!({"repository": {"pullRequests": prs}}))
+                    } else {
+                        assert!(expect_verification && query.contains("visibility"));
+                        Ok(json!({"repository": {"nameWithOwner": "example/project", "visibility": "PUBLIC"}}))
+                    }
+                },
+                |_, number| {
+                    assert_eq!(number, 1);
+                    checked = true;
+                    Ok(vec![])
+                },
+            )
+            .unwrap();
+            assert_eq!(checked, expect_verification);
+            let bytes = fs::read(dir.path().join("latest.json")).unwrap();
+            let saved: Snapshot = serde_json::from_slice(&bytes).unwrap();
+            assert!(saved.prs[0].linked_issues.is_empty());
+        }
+    }
+
+    #[test]
+    fn failed_panel_or_nonpublic_repository_preserves_prior_snapshot() {
+        for visibility in ["PUBLIC", "PRIVATE", "INTERNAL"] {
+            let dir = TempDir::new();
+            let old = prior_snapshot(dir.path());
+            let result = run_with_fetch(
+                &config(),
+                dir.path(),
+                |q, _| {
+                    if q.contains("pullRequests(") {
+                        Ok(
+                            json!({"repository":{"pullRequests":page(vec![pr(1,false,page(vec![],None))],None)}}),
+                        )
+                    } else {
+                        Ok(
+                            json!({"repository":{"nameWithOwner":"example/project","visibility":visibility}}),
+                        )
+                    }
+                },
+                |_, _| {
+                    assert_eq!(visibility, "PUBLIC");
+                    anyhow::bail!("Missing Development panel")
+                },
+            );
+            assert!(result.is_err());
+            assert_eq!(fs::read(dir.path().join("latest.json")).unwrap(), old);
+        }
+    }
+
     #[test]
     fn empty_commenter_logins_remain_errors() {
         for login in ["", " "] {
             let mut node = pr(1, false, page(vec![], None));
             node["comments"]["nodes"][0]["author"]["login"] = json!(login);
-            assert!(collect(&config(), |_, _| Ok(json!({
-                "repository": {"pullRequests": page(vec![node.clone()], None)}
-            }))).is_err());
+            assert!(
+                collect(&config(), |_, _| Ok(json!({
+                    "repository": {"pullRequests": page(vec![node.clone()], None)}
+                })))
+                .is_err()
+            );
         }
     }
 
@@ -351,9 +568,15 @@ mod tests {
             let path = dir.path().join("latest.json");
             fs::write(&path, "previous").unwrap();
             assert!(
-                run_with_fetch(&config(), dir.path(), |_, _| Ok(
-                    json!({"repository":{"pullRequests":page(vec![pr(1,false,bad.clone())],None)}})
-                ))
+                run_with_fetch(
+                    &config(),
+                    dir.path(),
+                    |_, _| {
+                        let prs = page(vec![pr(1, false, bad.clone())], None);
+                        Ok(json!({"repository": {"pullRequests": prs}}))
+                    },
+                    |_, _| panic!("Unexpected panel lookup"),
+                )
                 .is_err()
             );
             assert_eq!(fs::read_to_string(path).unwrap(), "previous");
@@ -362,7 +585,21 @@ mod tests {
         let path = dir.path().join("latest.json");
         fs::write(&path, "previous").unwrap();
         let mut calls = 0;
-        assert!(run_with_fetch(&config(),dir.path(),|_,_|{calls+=1; if calls>1 {anyhow::bail!("offline")}; Ok(json!({"repository":{"pullRequests":page(vec![pr(1,false,page(vec![issue("one/repo",7)],None))],None)}}))}).is_err());
+        let result = run_with_fetch(
+            &config(),
+            dir.path(),
+            |_, _| {
+                calls += 1;
+                if calls > 1 {
+                    anyhow::bail!("offline");
+                }
+                let links = page(vec![issue("one/repo", 7)], None);
+                let prs = page(vec![pr(1, false, links)], None);
+                Ok(json!({"repository": {"pullRequests": prs}}))
+            },
+            |_, _| panic!("Unexpected panel lookup"),
+        );
+        assert!(result.is_err());
         assert_eq!(fs::read_to_string(path).unwrap(), "previous");
     }
 }
