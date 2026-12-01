@@ -23308,7 +23308,7 @@
     "pull_request": {},
     "state": "open",
     "title": "Restore anonymous usage telemetry",
-    "updated_at": "2026-11-30T18:07:05Z",
+    "updated_at": "2026-12-01T07:00:59Z",
     "user": {
       "login": "dayaffe"
     }
@@ -24841,17 +24841,36 @@
     }
   },
   {
-    "closed_at": null,
+    "closed_at": "2026-12-01T15:24:22Z",
     "created_at": "2026-11-02T15:24:12Z",
-    "draft": true,
+    "draft": false,
     "id": 5122786698,
     "issue_type": null,
-    "labels": [],
+    "labels": [
+      {
+        "color": "0e8a16",
+        "description": "A new capability, such as an endpoint, query type, source, setting or command",
+        "id": 2190467787450955896,
+        "name": "type:feature"
+      },
+      {
+        "color": "c5def5",
+        "description": "Root and leaf search, caches, sorting, pagination, Lambda offload",
+        "id": 2433098826676246568,
+        "name": "area:search"
+      },
+      {
+        "color": "c5def5",
+        "description": "Query language, ES query DSL, aggregations",
+        "id": 6561393434152843714,
+        "name": "area:query"
+      }
+    ],
     "number": 6980,
     "pull_request": {},
-    "state": "open",
+    "state": "closed",
     "title": "(Calculated fields) Allow aggregations on calculated fields (refresh of #6905)",
-    "updated_at": "2026-11-30T13:29:46Z",
+    "updated_at": "2026-12-01T15:24:24Z",
     "user": {
       "login": "Mallets"
     }
@@ -26321,7 +26340,7 @@
     "pull_request": {},
     "state": "open",
     "title": "search: add counting download bytes by data type",
-    "updated_at": "2026-11-30T17:14:18Z",
+    "updated_at": "2026-12-01T17:45:26Z",
     "user": {
       "login": "Abdul-Andha"
     }
@@ -26911,12 +26930,25 @@
     "draft": false,
     "id": 5455513936,
     "issue_type": null,
-    "labels": [],
+    "labels": [
+      {
+        "color": "cfd3d7",
+        "description": "No user-visible change, such as refactors, tests, CI, dependency bumps and flaky tests",
+        "id": 3198312636878800864,
+        "name": "type:chore"
+      },
+      {
+        "color": "c5def5",
+        "description": "Indexing and merge pipelines, compactor",
+        "id": 5746514523672509643,
+        "name": "area:indexing"
+      }
+    ],
     "number": 7051,
     "pull_request": {},
     "state": "open",
     "title": "Build IndexingMode once per node and hide cooperative indexing inside it",
-    "updated_at": "2026-11-24T17:03:52Z",
+    "updated_at": "2026-11-30T18:23:57Z",
     "user": {
       "login": "loutPhilipps"
     }
@@ -26943,12 +26975,37 @@
     "draft": false,
     "id": 5460420010,
     "issue_type": null,
-    "labels": [],
+    "labels": [
+      {
+        "color": "c5def5",
+        "description": "S3, GCS, Azure and local storage",
+        "id": 1907476925564528387,
+        "name": "area:storage"
+      },
+      {
+        "color": "a2eeef",
+        "description": "An improvement to something that exists, or its deprecation or removal",
+        "id": 7469650383003461888,
+        "name": "type:enhancement"
+      },
+      {
+        "color": "c5def5",
+        "description": "Root and leaf search, caches, sorting, pagination, Lambda offload",
+        "id": 2433098826676246568,
+        "name": "area:search"
+      },
+      {
+        "color": "e99695",
+        "description": "APIs, config, metrics or data formats change incompatibly",
+        "id": 3124399196811027651,
+        "name": "meta:breaking-change"
+      }
+    ],
     "number": 7053,
     "pull_request": {},
     "state": "closed",
     "title": "Revert \"Revert \"Use Feuer Disk-Cache (#6962)\" (#7045)\"",
-    "updated_at": "2026-11-24T15:41:45Z",
+    "updated_at": "2026-11-30T18:23:59Z",
     "user": {
       "login": "PSeitz"
     }
@@ -26964,7 +27021,7 @@
     "pull_request": {},
     "state": "open",
     "title": "Rewrite exact string TermSetQuery to RegexQuery via QueryAstTransformer",
-    "updated_at": "2026-11-30T10:13:24Z",
+    "updated_at": "2026-12-01T16:04:34Z",
     "user": {
       "login": "Platane"
     }
@@ -26975,12 +27032,25 @@
     "draft": false,
     "id": 5499173927,
     "issue_type": null,
-    "labels": [],
+    "labels": [
+      {
+        "color": "cfd3d7",
+        "description": "No user-visible change, such as refactors, tests, CI, dependency bumps and flaky tests",
+        "id": 3198312636878800864,
+        "name": "type:chore"
+      },
+      {
+        "color": "c5def5",
+        "description": "Server layer, CLI, config, actors, shared crates",
+        "id": 4255442775243768848,
+        "name": "area:core"
+      }
+    ],
     "number": 7055,
     "pull_request": {},
     "state": "closed",
     "title": "Box shared Warp sub-filters and deep chains in quickwit-serve",
-    "updated_at": "2026-11-26T15:26:41Z",
+    "updated_at": "2026-11-30T18:23:59Z",
     "user": {
       "login": "PSeitz"
     }
@@ -26991,12 +27061,25 @@
     "draft": false,
     "id": 5506649969,
     "issue_type": null,
-    "labels": [],
+    "labels": [
+      {
+        "color": "0075ca",
+        "description": "Documentation only",
+        "id": 4264803440413478105,
+        "name": "type:docs"
+      },
+      {
+        "color": "c5def5",
+        "description": "Index schema, field types, tokenizers, date formats",
+        "id": 8259985754685014489,
+        "name": "area:doc-mapping"
+      }
+    ],
     "number": 7056,
     "pull_request": {},
     "state": "closed",
     "title": "Docs: list tie_breaker in index-config field types and document value range",
-    "updated_at": "2026-11-26T14:42:39Z",
+    "updated_at": "2026-11-30T18:24:00Z",
     "user": {
       "login": "Mallets"
     }
@@ -27007,12 +27090,31 @@
     "draft": false,
     "id": 5510605254,
     "issue_type": null,
-    "labels": [],
+    "labels": [
+      {
+        "color": "d4c5f9",
+        "description": "Speed, memory or cost is the point. Added on top of the code areas",
+        "id": 798951655199625886,
+        "name": "area:performance"
+      },
+      {
+        "color": "a2eeef",
+        "description": "An improvement to something that exists, or its deprecation or removal",
+        "id": 7469650383003461888,
+        "name": "type:enhancement"
+      },
+      {
+        "color": "c5def5",
+        "description": "Query language, ES query DSL, aggregations",
+        "id": 6561393434152843714,
+        "name": "area:query"
+      }
+    ],
     "number": 7057,
     "pull_request": {},
     "state": "open",
     "title": "Merge ORed wildcard queries into a single RegexQuery",
-    "updated_at": "2026-11-26T18:06:15Z",
+    "updated_at": "2026-11-30T18:24:02Z",
     "user": {
       "login": "PSeitz"
     }
@@ -27023,12 +27125,31 @@
     "draft": false,
     "id": 5514858984,
     "issue_type": null,
-    "labels": [],
+    "labels": [
+      {
+        "color": "c5def5",
+        "description": "S3, GCS, Azure and local storage",
+        "id": 1907476925564528387,
+        "name": "area:storage"
+      },
+      {
+        "color": "cfd3d7",
+        "description": "No user-visible change, such as refactors, tests, CI, dependency bumps and flaky tests",
+        "id": 3198312636878800864,
+        "name": "type:chore"
+      },
+      {
+        "color": "c5def5",
+        "description": "Ingest API, Ingest V2, WAL, shards, _bulk writes",
+        "id": 7540669830975836018,
+        "name": "area:ingest"
+      }
+    ],
     "number": 7058,
     "pull_request": {},
     "state": "open",
     "title": "Unify workspace dependency features, remove test-feature leaks, and drop legacy AWS SDK rustls stack",
-    "updated_at": "2026-11-26T20:03:03Z",
+    "updated_at": "2026-11-30T18:24:02Z",
     "user": {
       "login": "PSeitz"
     }
@@ -27055,12 +27176,25 @@
     "draft": false,
     "id": 5529342381,
     "issue_type": null,
-    "labels": [],
+    "labels": [
+      {
+        "color": "cfd3d7",
+        "description": "No user-visible change, such as refactors, tests, CI, dependency bumps and flaky tests",
+        "id": 3198312636878800864,
+        "name": "type:chore"
+      },
+      {
+        "color": "c5def5",
+        "description": "CI, test infrastructure, dev environment",
+        "id": 4984374509985217181,
+        "name": "area:ci"
+      }
+    ],
     "number": 7060,
     "pull_request": {},
     "state": "closed",
     "title": "ci: optimize GitHub Actions caching, linking, and test targets",
-    "updated_at": "2026-11-27T16:51:20Z",
+    "updated_at": "2026-11-30T18:24:03Z",
     "user": {
       "login": "fmassot"
     }
@@ -27071,12 +27205,31 @@
     "draft": false,
     "id": 5530067138,
     "issue_type": null,
-    "labels": [],
+    "labels": [
+      {
+        "color": "cfd3d7",
+        "description": "No user-visible change, such as refactors, tests, CI, dependency bumps and flaky tests",
+        "id": 3198312636878800864,
+        "name": "type:chore"
+      },
+      {
+        "color": "c5def5",
+        "description": "CI, test infrastructure, dev environment",
+        "id": 4984374509985217181,
+        "name": "area:ci"
+      },
+      {
+        "color": "c5def5",
+        "description": "Docker images, binaries, releases, platforms",
+        "id": 4224372316935564414,
+        "name": "area:packaging"
+      }
+    ],
     "number": 7061,
     "pull_request": {},
     "state": "closed",
     "title": "ci: optimize metrics-inventory, UI/release builds, and storage test binaries",
-    "updated_at": "2026-11-27T16:55:31Z",
+    "updated_at": "2026-11-30T18:24:04Z",
     "user": {
       "login": "fmassot"
     }
@@ -27087,12 +27240,25 @@
     "draft": false,
     "id": 5530638989,
     "issue_type": null,
-    "labels": [],
+    "labels": [
+      {
+        "color": "cfd3d7",
+        "description": "No user-visible change, such as refactors, tests, CI, dependency bumps and flaky tests",
+        "id": 3198312636878800864,
+        "name": "type:chore"
+      },
+      {
+        "color": "c5def5",
+        "description": "CI, test infrastructure, dev environment",
+        "id": 4984374509985217181,
+        "name": "area:ci"
+      }
+    ],
     "number": 7062,
     "pull_request": {},
     "state": "closed",
     "title": "ci: cache merge-queue full-tests, coverage, and UI e2e builds",
-    "updated_at": "2026-11-27T18:02:40Z",
+    "updated_at": "2026-11-30T18:24:06Z",
     "user": {
       "login": "fmassot"
     }
@@ -27108,12 +27274,24 @@
         "description": "Something isn't working",
         "id": 1525837148569873106,
         "name": "bug"
+      },
+      {
+        "color": "c5def5",
+        "description": "Indexing and merge pipelines, compactor",
+        "id": 5746514523672509643,
+        "name": "area:indexing"
+      },
+      {
+        "color": "fbca04",
+        "description": "The bot labeled it and no maintainer has confirmed yet",
+        "id": 6665141372089049609,
+        "name": "needs-triage"
       }
     ],
     "number": 7063,
     "state": "open",
     "title": "MergePipeline deadlocks on graceful shutdown if a merge actor fails before or during shutdown",
-    "updated_at": "2026-11-28T10:21:10Z",
+    "updated_at": "2026-11-30T18:24:06Z",
     "user": {
       "login": "fmassot"
     }
@@ -27124,12 +27302,25 @@
     "draft": false,
     "id": 5538488487,
     "issue_type": null,
-    "labels": [],
+    "labels": [
+      {
+        "color": "c5def5",
+        "description": "Web UI",
+        "id": 3269640562008226985,
+        "name": "area:ui"
+      },
+      {
+        "color": "0e8a16",
+        "description": "A new capability, such as an endpoint, query type, source, setting or command",
+        "id": 2190467787450955896,
+        "name": "type:feature"
+      }
+    ],
     "number": 7064,
     "pull_request": {},
     "state": "open",
     "title": "Add a search result limit selector to the UI",
-    "updated_at": "2026-11-28T09:45:02Z",
+    "updated_at": "2026-11-30T18:24:08Z",
     "user": {
       "login": "rvyyv-n"
     }
@@ -27139,11 +27330,24 @@
     "created_at": "2026-11-28T19:03:02Z",
     "id": 6669926755,
     "issue_type": null,
-    "labels": [],
+    "labels": [
+      {
+        "color": "c5def5",
+        "description": "Kafka, Kinesis, Pulsar, SQS, Pub/Sub and file sources",
+        "id": 6819608011975247486,
+        "name": "area:sources"
+      },
+      {
+        "color": "fbca04",
+        "description": "The bot labeled it and no maintainer has confirmed yet",
+        "id": 6665141372089049609,
+        "name": "needs-triage"
+      }
+    ],
     "number": 7065,
     "state": "open",
     "title": "Support native Parquet ingestion from S3 via SQS",
-    "updated_at": "2026-11-28T19:03:02Z",
+    "updated_at": "2026-11-30T18:24:07Z",
     "user": {
       "login": "saliagadotcom"
     }
@@ -27154,12 +27358,31 @@
     "draft": false,
     "id": 5549402719,
     "issue_type": null,
-    "labels": [],
+    "labels": [
+      {
+        "color": "c5def5",
+        "description": "S3, GCS, Azure and local storage",
+        "id": 1907476925564528387,
+        "name": "area:storage"
+      },
+      {
+        "color": "cfd3d7",
+        "description": "No user-visible change, such as refactors, tests, CI, dependency bumps and flaky tests",
+        "id": 3198312636878800864,
+        "name": "type:chore"
+      },
+      {
+        "color": "c5def5",
+        "description": "Root and leaf search, caches, sorting, pagination, Lambda offload",
+        "id": 2433098826676246568,
+        "name": "area:search"
+      }
+    ],
     "number": 7066,
     "pull_request": {},
     "state": "open",
     "title": "Replace caching onion",
-    "updated_at": "2026-11-30T16:19:44Z",
+    "updated_at": "2026-12-01T13:36:54Z",
     "user": {
       "login": "PSeitz"
     }
@@ -27170,12 +27393,31 @@
     "draft": false,
     "id": 5555712801,
     "issue_type": null,
-    "labels": [],
+    "labels": [
+      {
+        "color": "0075ca",
+        "description": "Documentation only",
+        "id": 4264803440413478105,
+        "name": "type:docs"
+      },
+      {
+        "color": "c5def5",
+        "description": "Root and leaf search, caches, sorting, pagination, Lambda offload",
+        "id": 2433098826676246568,
+        "name": "area:search"
+      },
+      {
+        "color": "c5def5",
+        "description": "Query language, ES query DSL, aggregations",
+        "id": 6561393434152843714,
+        "name": "area:query"
+      }
+    ],
     "number": 7067,
     "pull_request": {},
     "state": "open",
     "title": "fix: clarify aggregation shape in Swagger schema",
-    "updated_at": "2026-11-29T22:33:28Z",
+    "updated_at": "2026-11-30T18:24:11Z",
     "user": {
       "login": "imharjot"
     }
@@ -27185,11 +27427,24 @@
     "created_at": "2026-11-30T10:56:27Z",
     "id": 6694630587,
     "issue_type": "Feature",
-    "labels": [],
+    "labels": [
+      {
+        "color": "c5def5",
+        "description": "Quickwit's own metrics, logs and traces",
+        "id": 6990182148964070640,
+        "name": "area:instrumentation"
+      },
+      {
+        "color": "fbca04",
+        "description": "The bot labeled it and no maintainer has confirmed yet",
+        "id": 6665141372089049609,
+        "name": "needs-triage"
+      }
+    ],
     "number": 7068,
     "state": "closed",
     "title": "Add `quickwit_` prefix to feuer metrics",
-    "updated_at": "2026-11-30T14:20:53Z",
+    "updated_at": "2026-11-30T18:24:11Z",
     "user": {
       "login": "fmassot"
     }
@@ -27200,12 +27455,37 @@
     "draft": false,
     "id": 5564244763,
     "issue_type": null,
-    "labels": [],
+    "labels": [
+      {
+        "color": "c5def5",
+        "description": "S3, GCS, Azure and local storage",
+        "id": 1907476925564528387,
+        "name": "area:storage"
+      },
+      {
+        "color": "a2eeef",
+        "description": "An improvement to something that exists, or its deprecation or removal",
+        "id": 7469650383003461888,
+        "name": "type:enhancement"
+      },
+      {
+        "color": "c5def5",
+        "description": "Quickwit's own metrics, logs and traces",
+        "id": 6990182148964070640,
+        "name": "area:instrumentation"
+      },
+      {
+        "color": "e99695",
+        "description": "APIs, config, metrics or data formats change incompatibly",
+        "id": 3124399196811027651,
+        "name": "meta:breaking-change"
+      }
+    ],
     "number": 7069,
     "pull_request": {},
     "state": "closed",
     "title": "Prefix Feuer cache metrics with quickwit_",
-    "updated_at": "2026-11-30T14:21:58Z",
+    "updated_at": "2026-11-30T18:24:14Z",
     "user": {
       "login": "PSeitz"
     }
@@ -27216,12 +27496,31 @@
     "draft": false,
     "id": 5565140694,
     "issue_type": null,
-    "labels": [],
+    "labels": [
+      {
+        "color": "d73a4a",
+        "description": "Fixes something that is broken",
+        "id": 1744160974891855577,
+        "name": "type:bug"
+      },
+      {
+        "color": "c5def5",
+        "description": "Root and leaf search, caches, sorting, pagination, Lambda offload",
+        "id": 2433098826676246568,
+        "name": "area:search"
+      },
+      {
+        "color": "c5def5",
+        "description": "Quickwit's own metrics, logs and traces",
+        "id": 6990182148964070640,
+        "name": "area:instrumentation"
+      }
+    ],
     "number": 7070,
     "pull_request": {},
     "state": "open",
     "title": "stop double counting miss in partial request cache",
-    "updated_at": "2026-11-30T12:46:31Z",
+    "updated_at": "2026-11-30T18:24:14Z",
     "user": {
       "login": "trinity-1686a"
     }
@@ -27253,6 +27552,263 @@
     "updated_at": "2026-11-30T18:10:10Z",
     "user": {
       "login": "pethapixels-create"
+    }
+  },
+  {
+    "closed_at": null,
+    "created_at": "2026-11-30T20:28:35Z",
+    "draft": false,
+    "id": 5573186260,
+    "issue_type": null,
+    "labels": [
+      {
+        "color": "a2eeef",
+        "description": "An improvement to something that exists, or its deprecation or removal",
+        "id": 7469650383003461888,
+        "name": "type:enhancement"
+      },
+      {
+        "color": "c5def5",
+        "description": "Root and leaf search, caches, sorting, pagination, Lambda offload",
+        "id": 2433098826676246568,
+        "name": "area:search"
+      },
+      {
+        "color": "c5def5",
+        "description": "Quickwit's own metrics, logs and traces",
+        "id": 6990182148964070640,
+        "name": "area:instrumentation"
+      }
+    ],
+    "number": 7072,
+    "pull_request": {},
+    "state": "open",
+    "title": "track leaf response bytes in root node",
+    "updated_at": "2026-12-01T17:12:12Z",
+    "user": {
+      "login": "Abdul-Andha"
+    }
+  },
+  {
+    "closed_at": "2026-12-01T16:45:02Z",
+    "created_at": "2026-11-30T22:28:02Z",
+    "draft": false,
+    "id": 5574923089,
+    "issue_type": null,
+    "labels": [
+      {
+        "color": "a2eeef",
+        "description": "An improvement to something that exists, or its deprecation or removal",
+        "id": 7469650383003461888,
+        "name": "type:enhancement"
+      },
+      {
+        "color": "c5def5",
+        "description": "Root and leaf search, caches, sorting, pagination, Lambda offload",
+        "id": 2433098826676246568,
+        "name": "area:search"
+      },
+      {
+        "color": "c5def5",
+        "description": "Quickwit's own metrics, logs and traces",
+        "id": 6990182148964070640,
+        "name": "area:instrumentation"
+      }
+    ],
+    "number": 7073,
+    "pull_request": {},
+    "state": "closed",
+    "title": "emit query_complexity_factor in root_resource_stats",
+    "updated_at": "2026-12-01T16:45:04Z",
+    "user": {
+      "login": "Abdul-Andha"
+    }
+  },
+  {
+    "closed_at": null,
+    "created_at": "2026-11-30T22:37:33Z",
+    "draft": true,
+    "id": 5575041519,
+    "issue_type": null,
+    "labels": [],
+    "number": 7074,
+    "pull_request": {},
+    "state": "open",
+    "title": "Add pluggable transport, runtime, and storage seams for DST",
+    "updated_at": "2026-11-30T22:37:34Z",
+    "user": {
+      "login": "fmassot"
+    }
+  },
+  {
+    "closed_at": null,
+    "created_at": "2026-11-30T22:50:42Z",
+    "draft": true,
+    "id": 5575207158,
+    "issue_type": null,
+    "labels": [],
+    "number": 7075,
+    "pull_request": {},
+    "state": "open",
+    "title": "Add quickwit-sim DST crate with turmoil network and fault injectors",
+    "updated_at": "2026-12-01T07:08:28Z",
+    "user": {
+      "login": "fmassot"
+    }
+  },
+  {
+    "closed_at": "2026-12-01T08:37:41Z",
+    "created_at": "2026-12-01T07:44:59Z",
+    "draft": false,
+    "id": 5581319069,
+    "issue_type": null,
+    "labels": [
+      {
+        "color": "cfd3d7",
+        "description": "No user-visible change, such as refactors, tests, CI, dependency bumps and flaky tests",
+        "id": 3198312636878800864,
+        "name": "type:chore"
+      },
+      {
+        "color": "c5def5",
+        "description": "CI, test infrastructure, dev environment",
+        "id": 4984374509985217181,
+        "name": "area:ci"
+      }
+    ],
+    "number": 7077,
+    "pull_request": {},
+    "state": "closed",
+    "title": "ci: use clang+lld in coverage.yml on Ubuntu 22.04 ARM64 runner",
+    "updated_at": "2026-12-01T08:37:44Z",
+    "user": {
+      "login": "fmassot"
+    }
+  },
+  {
+    "closed_at": "2026-12-01T11:38:37Z",
+    "created_at": "2026-12-01T10:37:05Z",
+    "draft": false,
+    "id": 5583943100,
+    "issue_type": null,
+    "labels": [
+      {
+        "color": "cfd3d7",
+        "description": "No user-visible change, such as refactors, tests, CI, dependency bumps and flaky tests",
+        "id": 3198312636878800864,
+        "name": "type:chore"
+      },
+      {
+        "color": "c5def5",
+        "description": "CI, test infrastructure, dev environment",
+        "id": 4984374509985217181,
+        "name": "area:ci"
+      }
+    ],
+    "number": 7078,
+    "pull_request": {},
+    "state": "closed",
+    "title": "ci: fix daily lints cache invalidation and parallelize unit + REST API tests",
+    "updated_at": "2026-12-01T11:38:39Z",
+    "user": {
+      "login": "fmassot"
+    }
+  },
+  {
+    "closed_at": null,
+    "created_at": "2026-12-01T11:39:58Z",
+    "draft": false,
+    "id": 5584915394,
+    "issue_type": null,
+    "labels": [
+      {
+        "color": "0366d6",
+        "description": "Added by Dependabot",
+        "id": 1011518828275194980,
+        "name": "dependencies"
+      },
+      {
+        "color": "c5def5",
+        "description": "Web UI",
+        "id": 3269640562008226985,
+        "name": "area:ui"
+      },
+      {
+        "color": "cfd3d7",
+        "description": "No user-visible change, such as refactors, tests, CI, dependency bumps and flaky tests",
+        "id": 3198312636878800864,
+        "name": "type:chore"
+      }
+    ],
+    "number": 7079,
+    "pull_request": {},
+    "state": "open",
+    "title": "build(deps): bump cross-spawn from 7.0.6 to 7.1.2 in /quickwit/quickwit-ui in the npm-security group across 1 directory",
+    "updated_at": "2026-12-01T11:44:13Z",
+    "user": {
+      "login": "dependabot"
+    }
+  },
+  {
+    "closed_at": null,
+    "created_at": "2026-12-01T12:32:06Z",
+    "id": 6720392251,
+    "issue_type": null,
+    "labels": [
+      {
+        "color": "c5def5",
+        "description": "Scheduling, pipeline placement, shard scaling",
+        "id": 8017706257682046681,
+        "name": "area:control-plane"
+      },
+      {
+        "color": "c5def5",
+        "description": "Indexing and merge pipelines, compactor",
+        "id": 5746514523672509643,
+        "name": "area:indexing"
+      },
+      {
+        "color": "fbca04",
+        "description": "The bot labeled it and no maintainer has confirmed yet",
+        "id": 6665141372089049609,
+        "name": "needs-triage"
+      }
+    ],
+    "number": 7080,
+    "state": "open",
+    "title": "Standalone compactor: a merge that panics hangs its pipeline (MergePackager never exits) and the planner retries it forever",
+    "updated_at": "2026-12-01T12:32:15Z",
+    "user": {
+      "login": "braymave"
+    }
+  },
+  {
+    "closed_at": "2026-12-01T13:19:04Z",
+    "created_at": "2026-12-01T12:36:14Z",
+    "draft": false,
+    "id": 5585803971,
+    "issue_type": null,
+    "labels": [
+      {
+        "color": "cfd3d7",
+        "description": "No user-visible change, such as refactors, tests, CI, dependency bumps and flaky tests",
+        "id": 3198312636878800864,
+        "name": "type:chore"
+      },
+      {
+        "color": "c5def5",
+        "description": "CI, test infrastructure, dev environment",
+        "id": 4984374509985217181,
+        "name": "area:ci"
+      }
+    ],
+    "number": 7081,
+    "pull_request": {},
+    "state": "closed",
+    "title": "ci: add sccache for workspace crates and shard REST API tests",
+    "updated_at": "2026-12-01T13:19:06Z",
+    "user": {
+      "login": "fmassot"
     }
   }
 ]

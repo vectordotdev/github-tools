@@ -6831,12 +6831,19 @@
     "draft": false,
     "id": 4017072502,
     "issue_type": null,
-    "labels": [],
+    "labels": [
+      {
+        "color": "BDC3CD",
+        "description": "Pull requests that are awaiting their author.",
+        "id": 7173230675418129594,
+        "name": "meta:awaiting author"
+      }
+    ],
     "number": 1855,
     "pull_request": {},
     "state": "open",
     "title": "fix(datadog_filter): make wildcard regexes match across newlines",
-    "updated_at": "2026-07-09T00:17:14Z",
+    "updated_at": "2026-12-01T14:34:36Z",
     "user": {
       "login": "Stunned1"
     }
@@ -11749,7 +11756,7 @@
     }
   },
   {
-    "closed_at": null,
+    "closed_at": "2026-12-01T04:22:15Z",
     "created_at": "2026-11-17T18:59:07Z",
     "draft": false,
     "id": 5363108722,
@@ -11770,9 +11777,9 @@
     ],
     "number": 2056,
     "pull_request": {},
-    "state": "open",
+    "state": "closed",
     "title": "chore(deps): bump the cargo-major group with 3 updates",
-    "updated_at": "2026-11-23T18:38:52Z",
+    "updated_at": "2026-12-01T04:22:19Z",
     "user": {
       "login": "dependabot"
     }
@@ -12269,7 +12276,7 @@
     "pull_request": {},
     "state": "open",
     "title": "enhancement(stdlib): Optimize `unnest` to avoid redundant clones and map/key churn",
-    "updated_at": "2026-11-23T02:27:56Z",
+    "updated_at": "2026-12-01T02:58:27Z",
     "user": {
       "login": "jimmystewpot"
     }
@@ -12285,7 +12292,7 @@
     "pull_request": {},
     "state": "open",
     "title": "enhancement(stdlib): eliminate full-payload clones and path allocations in `get`",
-    "updated_at": "2026-11-23T03:30:23Z",
+    "updated_at": "2026-12-01T02:59:06Z",
     "user": {
       "login": "jimmystewpot"
     }
@@ -12301,7 +12308,7 @@
     "pull_request": {},
     "state": "open",
     "title": "enhancement(stdlib): Optimise del to eliminate cloning and redundant lookups",
-    "updated_at": "2026-11-23T03:56:17Z",
+    "updated_at": "2026-12-01T02:58:48Z",
     "user": {
       "login": "jimmystewpot"
     }
@@ -12430,7 +12437,7 @@
     }
   },
   {
-    "closed_at": null,
+    "closed_at": "2026-11-30T19:18:25Z",
     "created_at": "2026-11-25T14:08:15Z",
     "draft": false,
     "id": 5492931512,
@@ -12438,15 +12445,15 @@
     "labels": [],
     "number": 2085,
     "pull_request": {},
-    "state": "open",
+    "state": "closed",
     "title": "enhancement(path): check field quoting without a regex",
-    "updated_at": "2026-11-27T11:03:54Z",
+    "updated_at": "2026-11-30T19:18:28Z",
     "user": {
       "login": "gwenaskell"
     }
   },
   {
-    "closed_at": null,
+    "closed_at": "2026-12-01T14:30:15Z",
     "created_at": "2026-11-25T14:49:47Z",
     "draft": false,
     "id": 5493642475,
@@ -12454,9 +12461,9 @@
     "labels": [],
     "number": 2086,
     "pull_request": {},
-    "state": "open",
+    "state": "closed",
     "title": "enhancement(match_datadog_query): match edge wildcards without a regex",
-    "updated_at": "2026-11-25T15:23:39Z",
+    "updated_at": "2026-12-01T14:30:17Z",
     "user": {
       "login": "gwenaskell"
     }
@@ -12508,7 +12515,7 @@
     "pull_request": {},
     "state": "open",
     "title": "feat(stdlib): add extraction of embedded json to parse_json",
-    "updated_at": "2026-11-27T14:44:40Z",
+    "updated_at": "2026-11-30T22:45:14Z",
     "user": {
       "login": "sgargan"
     }
@@ -12550,6 +12557,115 @@
     "updated_at": "2026-11-30T16:05:43Z",
     "user": {
       "login": "vectordotdev-bot"
+    }
+  },
+  {
+    "closed_at": null,
+    "created_at": "2026-11-30T21:58:47Z",
+    "draft": false,
+    "id": 5574513734,
+    "issue_type": null,
+    "labels": [],
+    "number": 2091,
+    "pull_request": {},
+    "state": "open",
+    "title": "enhancement(value): optimize Timestamp formatting and Value serialization",
+    "updated_at": "2026-11-30T22:04:04Z",
+    "user": {
+      "login": "thomasqueirozb"
+    }
+  },
+  {
+    "closed_at": null,
+    "created_at": "2026-12-01T04:04:47Z",
+    "draft": false,
+    "id": 5578766847,
+    "issue_type": null,
+    "labels": [
+      {
+        "color": "94A3B8",
+        "description": "Anything related to dependencies",
+        "id": 2612821526597292841,
+        "name": "domain:deps"
+      },
+      {
+        "color": "4FC887",
+        "description": "Changes in this PR do not need user-facing explanations in the release changelog",
+        "id": 405647549714097197,
+        "name": "no-changelog"
+      }
+    ],
+    "number": 2092,
+    "pull_request": {},
+    "state": "open",
+    "title": "chore(deps): bump the prost group with 3 updates",
+    "updated_at": "2026-12-01T04:09:31Z",
+    "user": {
+      "login": "dependabot"
+    }
+  },
+  {
+    "closed_at": null,
+    "created_at": "2026-12-01T04:22:24Z",
+    "draft": false,
+    "id": 5578960060,
+    "issue_type": null,
+    "labels": [
+      {
+        "color": "94A3B8",
+        "description": "Anything related to dependencies",
+        "id": 2612821526597292841,
+        "name": "domain:deps"
+      },
+      {
+        "color": "BDC3CD",
+        "description": "Pull requests that are awaiting their author.",
+        "id": 7173230675418129594,
+        "name": "meta:awaiting author"
+      },
+      {
+        "color": "4FC887",
+        "description": "Changes in this PR do not need user-facing explanations in the release changelog",
+        "id": 405647549714097197,
+        "name": "no-changelog"
+      }
+    ],
+    "number": 2093,
+    "pull_request": {},
+    "state": "open",
+    "title": "chore(deps): bump the cargo-major group across 1 directory with 6 updates",
+    "updated_at": "2026-12-01T14:44:58Z",
+    "user": {
+      "login": "dependabot"
+    }
+  },
+  {
+    "closed_at": null,
+    "created_at": "2026-12-01T15:22:04Z",
+    "draft": false,
+    "id": 5588736261,
+    "issue_type": null,
+    "labels": [
+      {
+        "color": "94A3B8",
+        "description": "Anything related to Vector's CI environment",
+        "id": 3978135660969177644,
+        "name": "domain:ci"
+      },
+      {
+        "color": "4FC887",
+        "description": "Changes in this PR do not need user-facing explanations in the release changelog",
+        "id": 405647549714097197,
+        "name": "no-changelog"
+      }
+    ],
+    "number": 2094,
+    "pull_request": {},
+    "state": "open",
+    "title": "chore(ci): bump the github_actions group with 4 updates",
+    "updated_at": "2026-12-01T15:28:49Z",
+    "user": {
+      "login": "dependabot"
     }
   }
 ]

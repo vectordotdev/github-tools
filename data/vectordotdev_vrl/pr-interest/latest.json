@@ -1,7 +1,7 @@
 {
-  "collectedAt": "2026-11-30T18:18:29.714555+00:00",
+  "collectedAt": "2026-12-01T18:12:43.081871+00:00",
   "excludedDrafts": 15,
-  "openPrs": 53,
+  "openPrs": 54,
   "prs": [
     {
       "linkedIssues": [],
@@ -203,7 +203,7 @@
       "title": "fix(datadog_filter): make wildcard regexes match across newlines",
       "unattributedComments": 0,
       "uniqueCommenters": 0,
-      "updatedAt": "2026-07-09T00:17:14+00:00"
+      "updatedAt": "2026-12-01T14:34:36+00:00"
     },
     {
       "linkedIssues": [],
@@ -318,15 +318,6 @@
     },
     {
       "linkedIssues": [],
-      "number": 2056,
-      "reactions": 2,
-      "title": "chore(deps): bump the cargo-major group with 3 updates",
-      "unattributedComments": 0,
-      "uniqueCommenters": 1,
-      "updatedAt": "2026-11-23T18:38:52+00:00"
-    },
-    {
-      "linkedIssues": [],
       "number": 2057,
       "reactions": 1,
       "title": "chore(deps): bump cc from 1.2.65 to 1.11.2",
@@ -359,7 +350,7 @@
       "title": "enhancement(stdlib): Optimize `unnest` to avoid redundant clones and map/key churn",
       "unattributedComments": 0,
       "uniqueCommenters": 1,
-      "updatedAt": "2026-11-23T02:27:56+00:00"
+      "updatedAt": "2026-12-01T02:58:27+00:00"
     },
     {
       "linkedIssues": [],
@@ -368,7 +359,7 @@
       "title": "enhancement(stdlib): eliminate full-payload clones and path allocations in `get`",
       "unattributedComments": 0,
       "uniqueCommenters": 1,
-      "updatedAt": "2026-11-23T03:30:23+00:00"
+      "updatedAt": "2026-12-01T02:59:06+00:00"
     },
     {
       "linkedIssues": [],
@@ -377,7 +368,7 @@
       "title": "enhancement(stdlib): Optimise del to eliminate cloning and redundant lookups",
       "unattributedComments": 0,
       "uniqueCommenters": 1,
-      "updatedAt": "2026-11-23T03:56:17+00:00"
+      "updatedAt": "2026-12-01T02:58:48+00:00"
     },
     {
       "linkedIssues": [],
@@ -387,24 +378,6 @@
       "unattributedComments": 0,
       "uniqueCommenters": 1,
       "updatedAt": "2026-11-24T16:52:03+00:00"
-    },
-    {
-      "linkedIssues": [],
-      "number": 2085,
-      "reactions": 2,
-      "title": "enhancement(path): check field quoting without a regex",
-      "unattributedComments": 0,
-      "uniqueCommenters": 1,
-      "updatedAt": "2026-11-27T11:03:54+00:00"
-    },
-    {
-      "linkedIssues": [],
-      "number": 2086,
-      "reactions": 2,
-      "title": "enhancement(match_datadog_query): match edge wildcards without a regex",
-      "unattributedComments": 0,
-      "uniqueCommenters": 1,
-      "updatedAt": "2026-11-25T15:23:39+00:00"
     },
     {
       "linkedIssues": [],
@@ -422,7 +395,7 @@
       "title": "feat(stdlib): add extraction of embedded json to parse_json",
       "unattributedComments": 0,
       "uniqueCommenters": 1,
-      "updatedAt": "2026-11-27T14:44:40+00:00"
+      "updatedAt": "2026-11-30T22:45:14+00:00"
     },
     {
       "linkedIssues": [],
@@ -432,6 +405,42 @@
       "unattributedComments": 0,
       "uniqueCommenters": 1,
       "updatedAt": "2026-11-29T21:46:03+00:00"
+    },
+    {
+      "linkedIssues": [],
+      "number": 2091,
+      "reactions": 2,
+      "title": "enhancement(value): optimize Timestamp formatting and Value serialization",
+      "unattributedComments": 0,
+      "uniqueCommenters": 1,
+      "updatedAt": "2026-11-30T22:04:04+00:00"
+    },
+    {
+      "linkedIssues": [],
+      "number": 2092,
+      "reactions": 2,
+      "title": "chore(deps): bump the prost group with 3 updates",
+      "unattributedComments": 0,
+      "uniqueCommenters": 1,
+      "updatedAt": "2026-12-01T04:09:31+00:00"
+    },
+    {
+      "linkedIssues": [],
+      "number": 2093,
+      "reactions": 2,
+      "title": "chore(deps): bump the cargo-major group across 1 directory with 6 updates",
+      "unattributedComments": 0,
+      "uniqueCommenters": 1,
+      "updatedAt": "2026-12-01T14:44:58+00:00"
+    },
+    {
+      "linkedIssues": [],
+      "number": 2094,
+      "reactions": 2,
+      "title": "chore(ci): bump the github_actions group with 4 updates",
+      "unattributedComments": 0,
+      "uniqueCommenters": 1,
+      "updatedAt": "2026-12-01T15:28:49+00:00"
     }
   ],
   "repository": "vectordotdev/vrl",
