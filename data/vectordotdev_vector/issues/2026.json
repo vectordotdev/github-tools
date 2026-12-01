@@ -9003,7 +9003,7 @@
     "pull_request": {},
     "state": "open",
     "title": "feat(new sink): new `gcp_bigquery` sink",
-    "updated_at": "2026-11-28T14:22:51Z",
+    "updated_at": "2026-11-30T23:34:39Z",
     "user": {
       "login": "james9909"
     }
@@ -29565,7 +29565,7 @@
     "pull_request": {},
     "state": "open",
     "title": "enhancement(tag_cardinality_limit transform): add sliding-window TTL for tag values",
-    "updated_at": "2026-11-30T13:41:41Z",
+    "updated_at": "2026-12-01T09:24:19Z",
     "user": {
       "login": "kaarolch"
     }
@@ -38513,7 +38513,7 @@
     }
   },
   {
-    "closed_at": null,
+    "closed_at": "2026-11-30T20:13:58Z",
     "created_at": "2026-07-08T08:50:46Z",
     "id": 4835874705,
     "issue_type": "Bug",
@@ -38532,9 +38532,9 @@
       }
     ],
     "number": 25774,
-    "state": "open",
+    "state": "closed",
     "title": "Disk buffer for S3 sink is not flushed on graceful termination",
-    "updated_at": "2026-10-29T19:51:54Z",
+    "updated_at": "2026-11-30T20:13:58Z",
     "user": {
       "login": "corrieriluca"
     }
@@ -38593,7 +38593,7 @@
     "pull_request": {},
     "state": "open",
     "title": "enchancement(internal_logs_source)!: decouple internal_logs log level from vector startup log level",
-    "updated_at": "2026-11-19T21:28:38Z",
+    "updated_at": "2026-12-01T14:14:19Z",
     "user": {
       "login": "dekelpilli"
     }
@@ -43495,7 +43495,7 @@
     "pull_request": {},
     "state": "open",
     "title": "feat(http_server source): add unix domain socket support",
-    "updated_at": "2026-11-19T21:31:44Z",
+    "updated_at": "2026-12-01T04:27:44Z",
     "user": {
       "login": "GobinathAL"
     }
@@ -45980,7 +45980,7 @@
     "labels": [
       {
         "color": "94A3B8",
-        "description": "Anything related to Vector's dependencies",
+        "description": "Anything related to Vector's dependencies, including build, test and CI tool versions",
         "id": 7735142015044067771,
         "name": "domain:deps"
       },
@@ -46001,7 +46001,7 @@
     "pull_request": {},
     "state": "open",
     "title": "chore(deps): bump bytecheck from 0.6.11 to 0.7.0 in the rkyv-upgrade group across 1 directory",
-    "updated_at": "2026-11-19T21:28:10Z",
+    "updated_at": "2026-12-01T04:04:06Z",
     "user": {
       "login": "dependabot"
     }
@@ -53184,7 +53184,7 @@
     "pull_request": {},
     "state": "open",
     "title": "fix(disk buffer): record drop_newest discards from disk buffers",
-    "updated_at": "2026-11-17T01:56:18Z",
+    "updated_at": "2026-11-30T19:13:34Z",
     "user": {
       "login": "jonahgetz"
     }
@@ -53983,7 +53983,7 @@
     "pull_request": {},
     "state": "open",
     "title": "feat(azure_blob sink): make storage API version configurable",
-    "updated_at": "2026-11-30T15:08:01Z",
+    "updated_at": "2026-12-01T16:40:40Z",
     "user": {
       "login": "opencow"
     }
@@ -60461,13 +60461,19 @@
         "description": "Anything related to Vector's sources",
         "id": 2021938762883471635,
         "name": "domain:sources"
+      },
+      {
+        "color": "BDC3CD",
+        "description": "Pull requests that are awaiting their author.",
+        "id": 1951021668007277535,
+        "name": "meta:awaiting author"
       }
     ],
     "number": 26573,
     "pull_request": {},
     "state": "open",
     "title": "fix(kubernetes_logs source): do not merge partial CRI log lines across streams",
-    "updated_at": "2026-10-07T15:42:00Z",
+    "updated_at": "2026-12-01T15:34:52Z",
     "user": {
       "login": "jcantrill"
     }
@@ -61132,7 +61138,7 @@
     "pull_request": {},
     "state": "open",
     "title": "feat(aggregate transform): Add `set_interval_ms` option",
-    "updated_at": "2026-11-19T21:40:20Z",
+    "updated_at": "2026-11-30T21:27:11Z",
     "user": {
       "login": "gremlinops"
     }
@@ -61358,19 +61364,13 @@
         "description": "Pull requests that are awaiting their author.",
         "id": 1951021668007277535,
         "name": "meta:awaiting author"
-      },
-      {
-        "color": "605f58",
-        "description": "The documentation team reviews PRs only after a PR is approved by the COSE team.",
-        "id": 6102271970520709555,
-        "name": "docs review on hold"
       }
     ],
     "number": 26605,
     "pull_request": {},
     "state": "open",
     "title": "feat(codecs): convert native Vector logs to OTLP in otlp serializer",
-    "updated_at": "2026-11-20T15:14:06Z",
+    "updated_at": "2026-12-01T17:32:33Z",
     "user": {
       "login": "thomasqueirozb"
     }
@@ -64882,7 +64882,7 @@
     "pull_request": {},
     "state": "open",
     "title": "fix(amqp sink): bound pending publish requests",
-    "updated_at": "2026-11-24T14:53:49Z",
+    "updated_at": "2026-12-01T12:50:20Z",
     "user": {
       "login": "mojish"
     }
@@ -69686,7 +69686,7 @@
     "pull_request": {},
     "state": "open",
     "title": "fix(metrics): free expired metrics from the timeout cache",
-    "updated_at": "2026-11-30T14:02:35Z",
+    "updated_at": "2026-12-01T16:50:24Z",
     "user": {
       "login": "vinzee"
     }
@@ -70705,12 +70705,19 @@
     "draft": false,
     "id": 5070540069,
     "issue_type": null,
-    "labels": [],
+    "labels": [
+      {
+        "color": "BDC3CD",
+        "description": "Pull requests that are awaiting their author.",
+        "id": 1951021668007277535,
+        "name": "meta:awaiting author"
+      }
+    ],
     "number": 26946,
     "pull_request": {},
     "state": "open",
     "title": "fix(buffers): retry transient EOF behind published disk progress",
-    "updated_at": "2026-11-22T13:28:31Z",
+    "updated_at": "2026-12-01T16:05:14Z",
     "user": {
       "login": "phihos"
     }
@@ -73343,7 +73350,7 @@
     "pull_request": {},
     "state": "open",
     "title": "enhancement(datadog_metrics sink): add expire_metrics_secs for series cache TTL",
-    "updated_at": "2026-11-30T13:36:01Z",
+    "updated_at": "2026-12-01T09:21:35Z",
     "user": {
       "login": "kaarolch"
     }
@@ -74088,7 +74095,7 @@
     "pull_request": {},
     "state": "open",
     "title": " feat(reduce): add concurrency option to reduce groups across parallel tasks",
-    "updated_at": "2026-11-30T15:29:13Z",
+    "updated_at": "2026-12-01T15:56:01Z",
     "user": {
       "login": "armleth"
     }
@@ -76670,7 +76677,7 @@
     "pull_request": {},
     "state": "open",
     "title": "fix(buffers): make disk buffer record reads cancel-safe",
-    "updated_at": "2026-11-13T20:17:35Z",
+    "updated_at": "2026-12-01T06:26:57Z",
     "user": {
       "login": "wafgo"
     }
@@ -78245,7 +78252,7 @@
     "pull_request": {},
     "state": "open",
     "title": "fix(codecs): decompress gzip/zlib GELF frames on stream transports",
-    "updated_at": "2026-11-27T21:40:17Z",
+    "updated_at": "2026-12-01T16:49:30Z",
     "user": {
       "login": "yackushevas"
     }
@@ -79069,7 +79076,7 @@
     "pull_request": {},
     "state": "open",
     "title": "feat(socket): add receive_concurrency to UDP source",
-    "updated_at": "2026-11-27T21:18:54Z",
+    "updated_at": "2026-12-01T13:52:38Z",
     "user": {
       "login": "yackushevas"
     }
@@ -79441,7 +79448,7 @@
     }
   },
   {
-    "closed_at": null,
+    "closed_at": "2026-11-30T20:13:55Z",
     "created_at": "2026-11-18T21:32:56Z",
     "draft": false,
     "id": 5384459494,
@@ -79462,9 +79469,9 @@
     ],
     "number": 27260,
     "pull_request": {},
-    "state": "open",
+    "state": "closed",
     "title": "fix(buffers): flush partial sink batches during disk-buffer shutdown",
-    "updated_at": "2026-11-30T18:10:58Z",
+    "updated_at": "2026-11-30T20:14:08Z",
     "user": {
       "login": "garryliu-stripe"
     }
@@ -79704,7 +79711,7 @@
     }
   },
   {
-    "closed_at": null,
+    "closed_at": "2026-11-30T19:27:37Z",
     "created_at": "2026-11-19T09:44:11Z",
     "draft": false,
     "id": 5392482511,
@@ -79725,9 +79732,9 @@
     ],
     "number": 27268,
     "pull_request": {},
-    "state": "open",
+    "state": "closed",
     "title": "enhancement(codecs): coerce numeric strings in GELF numeric fields in relaxed mode",
-    "updated_at": "2026-11-30T16:46:12Z",
+    "updated_at": "2026-11-30T19:27:51Z",
     "user": {
       "login": "yackushevas"
     }
@@ -81523,12 +81530,6 @@
     "labels": [
       {
         "color": "94A3B8",
-        "description": "Anything related to Vector's sources",
-        "id": 2021938762883471635,
-        "name": "domain:sources"
-      },
-      {
-        "color": "94A3B8",
         "description": "Anything related to Vector's sinks",
         "id": 6524463192304363030,
         "name": "domain:sinks"
@@ -81549,8 +81550,8 @@
     "number": 27313,
     "pull_request": {},
     "state": "open",
-    "title": "chore(internal_metrics source): make the capture loop reusable",
-    "updated_at": "2026-11-24T17:50:36Z",
+    "title": "chore(datadog_metrics sink): name the internal metrics origin service",
+    "updated_at": "2026-11-30T20:27:13Z",
     "user": {
       "login": "ArunPiduguDD"
     }
@@ -81874,7 +81875,7 @@
     }
   },
   {
-    "closed_at": null,
+    "closed_at": "2026-11-30T22:21:23Z",
     "created_at": "2026-11-25T05:51:04Z",
     "draft": true,
     "id": 5485970896,
@@ -81895,9 +81896,9 @@
     ],
     "number": 27324,
     "pull_request": {},
-    "state": "open",
+    "state": "closed",
     "title": "fix(kubernetes_logs): preserve partial records across file rotation",
-    "updated_at": "2026-11-26T16:07:31Z",
+    "updated_at": "2026-11-30T22:21:36Z",
     "user": {
       "login": "ss25sand"
     }
@@ -82119,7 +82120,7 @@
     }
   },
   {
-    "closed_at": null,
+    "closed_at": "2026-11-30T19:31:46Z",
     "created_at": "2026-11-25T14:08:38Z",
     "draft": false,
     "id": 5492938260,
@@ -82140,9 +82141,9 @@
     ],
     "number": 27331,
     "pull_request": {},
-    "state": "open",
+    "state": "closed",
     "title": "perf(core): check field path quoting without a regex",
-    "updated_at": "2026-11-27T11:04:04Z",
+    "updated_at": "2026-11-30T19:31:57Z",
     "user": {
       "login": "gwenaskell"
     }
@@ -82207,7 +82208,7 @@
     "pull_request": {},
     "state": "open",
     "title": "refactor(sinks): report partition errors at the call site",
-    "updated_at": "2026-11-27T15:40:43Z",
+    "updated_at": "2026-11-30T22:35:16Z",
     "user": {
       "login": "thomasqueirozb"
     }
@@ -82523,12 +82524,6 @@
         "name": "domain:sources"
       },
       {
-        "color": "BDC3CD",
-        "description": "Pull requests that are awaiting their author.",
-        "id": 1951021668007277535,
-        "name": "meta:awaiting author"
-      },
-      {
         "color": "85BFAF",
         "description": "",
         "id": 438029186486489632,
@@ -82539,7 +82534,7 @@
     "pull_request": {},
     "state": "open",
     "title": "fix(windows_event_log): checkpoint forwarded events by subscription",
-    "updated_at": "2026-11-29T01:30:13Z",
+    "updated_at": "2026-12-01T16:10:10Z",
     "user": {
       "login": "pcbeingused33"
     }
@@ -82649,6 +82644,12 @@
     "issue_type": null,
     "labels": [
       {
+        "color": "BDC3CD",
+        "description": "Pull requests that are awaiting their author.",
+        "id": 1951021668007277535,
+        "name": "meta:awaiting author"
+      },
+      {
         "color": "94A3B8",
         "description": "",
         "id": 2325732780039486140,
@@ -82659,7 +82660,7 @@
     "pull_request": {},
     "state": "open",
     "title": "enhancement(website): make content headings keyboard-focusable (#26581)",
-    "updated_at": "2026-11-27T06:47:26Z",
+    "updated_at": "2026-12-01T16:45:08Z",
     "user": {
       "login": "z99wE"
     }
@@ -82686,7 +82687,7 @@
     }
   },
   {
-    "closed_at": null,
+    "closed_at": "2026-12-01T11:07:44Z",
     "created_at": "2026-11-27T11:36:48Z",
     "draft": false,
     "id": 5525959593,
@@ -82709,13 +82710,19 @@
         "description": "Anything related to Vector's performance",
         "id": 7501419672228520413,
         "name": "domain:performance"
+      },
+      {
+        "color": "605f58",
+        "description": "The documentation team reviews PRs only after a PR is approved by the COSE team.",
+        "id": 6102271970520709555,
+        "name": "docs review on hold"
       }
     ],
     "number": 27346,
     "pull_request": {},
-    "state": "open",
+    "state": "closed",
     "title": "perf(reduce): fill each shard's batch across input arrays",
-    "updated_at": "2026-11-30T16:35:13Z",
+    "updated_at": "2026-12-01T11:07:57Z",
     "user": {
       "login": "armleth"
     }
@@ -82832,7 +82839,7 @@
     "pull_request": {},
     "state": "open",
     "title": "refactor(logstash, aws_kinesis_firehose, docker_logs sources): use const for field names",
-    "updated_at": "2026-11-28T04:52:41Z",
+    "updated_at": "2026-11-30T20:39:07Z",
     "user": {
       "login": "mezgerj"
     }
@@ -82914,7 +82921,7 @@
     "pull_request": {},
     "state": "open",
     "title": "feat(aws_cloudwatch_logs sink): Implement log_group_class config for CloudWatch Logs sink (#24320).",
-    "updated_at": "2026-11-30T14:27:29Z",
+    "updated_at": "2026-11-30T20:52:59Z",
     "user": {
       "login": "johannesfloriangeiger"
     }
@@ -83042,7 +83049,7 @@
     "pull_request": {},
     "state": "open",
     "title": "fix(gcp): respect proxy configuration for implicit credentials",
-    "updated_at": "2026-11-28T20:57:08Z",
+    "updated_at": "2026-12-01T16:34:11Z",
     "user": {
       "login": "Captain1653"
     }
@@ -83180,7 +83187,7 @@
     "pull_request": {},
     "state": "open",
     "title": "fix(cli): respect log format in `validate` subcommand",
-    "updated_at": "2026-11-29T21:58:25Z",
+    "updated_at": "2026-11-30T22:11:08Z",
     "user": {
       "login": "Captain1653"
     }
@@ -83325,7 +83332,7 @@
     }
   },
   {
-    "closed_at": null,
+    "closed_at": "2026-11-30T19:24:03Z",
     "created_at": "2026-11-30T16:12:54Z",
     "draft": false,
     "id": 5569072599,
@@ -83364,9 +83371,9 @@
     ],
     "number": 27364,
     "pull_request": {},
-    "state": "open",
+    "state": "closed",
     "title": "perf(reduce): parse group_by paths once",
-    "updated_at": "2026-11-30T17:45:50Z",
+    "updated_at": "2026-11-30T19:24:15Z",
     "user": {
       "login": "armleth"
     }
@@ -83426,6 +83433,12 @@
         "name": "domain:vdev"
       },
       {
+        "color": "BDC3CD",
+        "description": "Pull requests that are awaiting their author.",
+        "id": 1951021668007277535,
+        "name": "meta:awaiting author"
+      },
+      {
         "color": "4FC887",
         "description": "Changes in this PR do not need user-facing explanations in the release changelog",
         "id": 115157577543356499,
@@ -83436,13 +83449,13 @@
     "pull_request": {},
     "state": "open",
     "title": "chore(deps): bump the cargo-major group across 1 directory with 32 updates",
-    "updated_at": "2026-11-30T17:44:59Z",
+    "updated_at": "2026-12-01T18:01:15Z",
     "user": {
       "login": "dependabot"
     }
   },
   {
-    "closed_at": null,
+    "closed_at": "2026-11-30T19:24:03Z",
     "created_at": "2026-11-30T18:06:03Z",
     "draft": false,
     "id": 5570932485,
@@ -83463,9 +83476,835 @@
     ],
     "number": 27367,
     "pull_request": {},
-    "state": "open",
+    "state": "closed",
     "title": "fix(ci): avoid unnecessary tool builds in macOS tests",
-    "updated_at": "2026-11-30T18:11:41Z",
+    "updated_at": "2026-11-30T19:24:15Z",
+    "user": {
+      "login": "pront"
+    }
+  },
+  {
+    "closed_at": null,
+    "created_at": "2026-11-30T19:11:54Z",
+    "draft": true,
+    "id": 5571986005,
+    "issue_type": null,
+    "labels": [
+      {
+        "color": "BDC3CD",
+        "description": "Anything that breaks backward compatibility.",
+        "id": 5159510221227689269,
+        "name": "meta:breaking change"
+      },
+      {
+        "color": "BDC3CD",
+        "description": "Pull requests that are awaiting their author.",
+        "id": 1951021668007277535,
+        "name": "meta:awaiting author"
+      },
+      {
+        "color": "605f58",
+        "description": "The documentation team reviews PRs only after a PR is approved by the COSE team.",
+        "id": 6102271970520709555,
+        "name": "docs review on hold"
+      }
+    ],
+    "number": 27368,
+    "pull_request": {},
+    "state": "open",
+    "title": "docs: record the APT and YUM signing key cutover",
+    "updated_at": "2026-12-01T16:51:34Z",
+    "user": {
+      "login": "pront"
+    }
+  },
+  {
+    "closed_at": "2026-11-30T19:47:56Z",
+    "created_at": "2026-11-30T19:14:00Z",
+    "draft": false,
+    "id": 5572020460,
+    "issue_type": null,
+    "labels": [
+      {
+        "color": "4FC887",
+        "description": "Changes in this PR do not need user-facing explanations in the release changelog",
+        "id": 115157577543356499,
+        "name": "no-changelog"
+      },
+      {
+        "color": "A5B4E3",
+        "description": "Anything related to Vector's native Protocol Buffers encoding/decoding",
+        "id": 7727345340759954984,
+        "name": "codec:native"
+      },
+      {
+        "color": "A5B4E3",
+        "description": "Anything related to Vector's native JSON encoding/decoding",
+        "id": 1555724409339323831,
+        "name": "codec:native_json"
+      }
+    ],
+    "number": 27369,
+    "pull_request": {},
+    "state": "closed",
+    "title": "test(codecs): verify native JSON wire format and metadata round trips",
+    "updated_at": "2026-11-30T19:48:09Z",
+    "user": {
+      "login": "pront"
+    }
+  },
+  {
+    "closed_at": "2026-11-30T21:40:22Z",
+    "created_at": "2026-11-30T19:45:52Z",
+    "draft": false,
+    "id": 5572538821,
+    "issue_type": null,
+    "labels": [
+      {
+        "color": "4FC887",
+        "description": "Changes in this PR do not need user-facing explanations in the release changelog",
+        "id": 115157577543356499,
+        "name": "no-changelog"
+      },
+      {
+        "color": "94A3B8",
+        "description": "",
+        "id": 2325732780039486140,
+        "name": "domain:website"
+      }
+    ],
+    "number": 27370,
+    "pull_request": {},
+    "state": "closed",
+    "title": "docs(website): update the signing key delay notice",
+    "updated_at": "2026-11-30T21:40:33Z",
+    "user": {
+      "login": "pront"
+    }
+  },
+  {
+    "closed_at": "2026-11-30T21:10:15Z",
+    "created_at": "2026-11-30T19:45:55Z",
+    "draft": false,
+    "id": 5572539595,
+    "issue_type": null,
+    "labels": [
+      {
+        "color": "4FC887",
+        "description": "Changes in this PR do not need user-facing explanations in the release changelog",
+        "id": 115157577543356499,
+        "name": "no-changelog"
+      },
+      {
+        "color": "94A3B8",
+        "description": "",
+        "id": 2325732780039486140,
+        "name": "domain:website"
+      }
+    ],
+    "number": 27371,
+    "pull_request": {},
+    "state": "closed",
+    "title": "docs(website): retain the signing key delay notice for future releases",
+    "updated_at": "2026-11-30T21:10:28Z",
+    "user": {
+      "login": "pront"
+    }
+  },
+  {
+    "closed_at": null,
+    "created_at": "2026-11-30T21:02:06Z",
+    "draft": false,
+    "id": 5573693469,
+    "issue_type": null,
+    "labels": [
+      {
+        "color": "C5A7D5",
+        "description": "A code change that does not add user value.",
+        "id": 2473344330675535720,
+        "name": "type:tech debt"
+      },
+      {
+        "color": "94A3B8",
+        "description": "Anything related to core crates i.e. vector-core, core-common, etc",
+        "id": 6154848213855315177,
+        "name": "domain:core"
+      },
+      {
+        "color": "4FC887",
+        "description": "Changes in this PR do not need user-facing explanations in the release changelog",
+        "id": 115157577543356499,
+        "name": "no-changelog"
+      },
+      {
+        "color": "A5B4E3",
+        "description": "Anything related to Vector's native JSON encoding/decoding",
+        "id": 1555724409339323831,
+        "name": "codec:native_json"
+      }
+    ],
+    "number": 27372,
+    "pull_request": {},
+    "state": "open",
+    "title": "chore(codecs): avoid deprecated native JSON field construction",
+    "updated_at": "2026-12-01T17:05:28Z",
+    "user": {
+      "login": "pront"
+    }
+  },
+  {
+    "closed_at": null,
+    "created_at": "2026-11-30T21:07:21Z",
+    "draft": false,
+    "id": 5573770539,
+    "issue_type": null,
+    "labels": [
+      {
+        "color": "94A3B8",
+        "description": "Anything related to Vector's CI environment",
+        "id": 6526936644602743638,
+        "name": "domain:ci"
+      },
+      {
+        "color": "B8C88D",
+        "description": "Changes to the VRL Web Playground.",
+        "id": 1259334216854198465,
+        "name": "vrl:playground"
+      }
+    ],
+    "number": 27373,
+    "pull_request": {},
+    "state": "open",
+    "title": "ci(playground): build and publish the VRL playground image",
+    "updated_at": "2026-11-30T21:12:53Z",
+    "user": {
+      "login": "nomalord"
+    }
+  },
+  {
+    "closed_at": "2026-12-01T17:59:58Z",
+    "created_at": "2026-11-30T21:41:07Z",
+    "draft": false,
+    "id": 5574262357,
+    "issue_type": null,
+    "labels": [
+      {
+        "color": "94A3B8",
+        "description": "Anything related to Vector's internal tests",
+        "id": 5489522564843688803,
+        "name": "domain:tests"
+      },
+      {
+        "color": "94A3B8",
+        "description": "Anything related to Vector's CI environment",
+        "id": 6526936644602743638,
+        "name": "domain:ci"
+      },
+      {
+        "color": "94A3B8",
+        "description": "Anything related to the vdev tooling",
+        "id": 6235798767080406514,
+        "name": "domain:vdev"
+      },
+      {
+        "color": "4FC887",
+        "description": "Changes in this PR do not need user-facing explanations in the release changelog",
+        "id": 115157577543356499,
+        "name": "no-changelog"
+      }
+    ],
+    "number": 27374,
+    "pull_request": {},
+    "state": "closed",
+    "title": "perf(ci): shard Kubernetes E2E in the merge queue",
+    "updated_at": "2026-12-01T18:00:11Z",
+    "user": {
+      "login": "pront"
+    }
+  },
+  {
+    "closed_at": null,
+    "created_at": "2026-11-30T21:42:05Z",
+    "draft": false,
+    "id": 5574275605,
+    "issue_type": null,
+    "labels": [
+      {
+        "color": "94A3B8",
+        "description": "Anything related to Vector's internal documentation",
+        "id": 5699211646743798198,
+        "name": "domain:internal docs"
+      },
+      {
+        "color": "605f58",
+        "description": "The documentation team reviews PRs only after a PR is approved by the COSE team.",
+        "id": 6102271970520709555,
+        "name": "docs review on hold"
+      }
+    ],
+    "number": 27375,
+    "pull_request": {},
+    "state": "open",
+    "title": "chore(agents): add make check-events to pre-push hook",
+    "updated_at": "2026-11-30T21:44:16Z",
+    "user": {
+      "login": "Captain1653"
+    }
+  },
+  {
+    "closed_at": null,
+    "created_at": "2026-11-30T22:20:42Z",
+    "draft": true,
+    "id": 5574826924,
+    "issue_type": null,
+    "labels": [
+      {
+        "color": "94A3B8",
+        "description": "Anything related to Vector's sources",
+        "id": 2021938762883471635,
+        "name": "domain:sources"
+      }
+    ],
+    "number": 27376,
+    "pull_request": {},
+    "state": "open",
+    "title": "fix(kubernetes_logs): read rotated files in container order",
+    "updated_at": "2026-11-30T22:20:54Z",
+    "user": {
+      "login": "ss25sand"
+    }
+  },
+  {
+    "closed_at": null,
+    "created_at": "2026-11-30T22:20:44Z",
+    "draft": true,
+    "id": 5574827478,
+    "issue_type": null,
+    "labels": [
+      {
+        "color": "94A3B8",
+        "description": "Anything related to Vector's sources",
+        "id": 2021938762883471635,
+        "name": "domain:sources"
+      },
+      {
+        "color": "BDC3CD",
+        "description": "Pull requests that are awaiting their author.",
+        "id": 1951021668007277535,
+        "name": "meta:awaiting author"
+      }
+    ],
+    "number": 27377,
+    "pull_request": {},
+    "state": "open",
+    "title": "fix(kubernetes_logs): assemble partial records across rotations",
+    "updated_at": "2026-12-01T16:54:32Z",
+    "user": {
+      "login": "ss25sand"
+    }
+  },
+  {
+    "closed_at": "2026-12-01T17:02:11Z",
+    "created_at": "2026-11-30T22:29:06Z",
+    "draft": false,
+    "id": 5574937156,
+    "issue_type": null,
+    "labels": [
+      {
+        "color": "C5A7D5",
+        "description": "A code change that does not add user value.",
+        "id": 2473344330675535720,
+        "name": "type:tech debt"
+      },
+      {
+        "color": "4FC887",
+        "description": "Changes in this PR do not need user-facing explanations in the release changelog",
+        "id": 115157577543356499,
+        "name": "no-changelog"
+      },
+      {
+        "color": "A5B4E3",
+        "description": "Anything related to Vector's native JSON encoding/decoding",
+        "id": 1555724409339323831,
+        "name": "codec:native_json"
+      }
+    ],
+    "number": 27378,
+    "pull_request": {},
+    "state": "closed",
+    "title": "chore(codecs): delegate native JSON structural checks to core",
+    "updated_at": "2026-12-01T17:02:29Z",
+    "user": {
+      "login": "pront"
+    }
+  },
+  {
+    "closed_at": null,
+    "created_at": "2026-12-01T04:12:58Z",
+    "draft": false,
+    "id": 5578852724,
+    "issue_type": null,
+    "labels": [
+      {
+        "color": "94A3B8",
+        "description": "Anything related to releasing Vector",
+        "id": 843604899509384131,
+        "name": "domain:releasing"
+      },
+      {
+        "color": "4FC887",
+        "description": "Changes in this PR do not need user-facing explanations in the release changelog",
+        "id": 115157577543356499,
+        "name": "no-changelog"
+      }
+    ],
+    "number": 27379,
+    "pull_request": {},
+    "state": "open",
+    "title": "chore(deps): bump the docker-images group across 3 directories with 3 updates",
+    "updated_at": "2026-12-01T04:16:11Z",
+    "user": {
+      "login": "dependabot"
+    }
+  },
+  {
+    "closed_at": null,
+    "created_at": "2026-12-01T05:07:55Z",
+    "draft": false,
+    "id": 5579461436,
+    "issue_type": null,
+    "labels": [
+      {
+        "color": "0366d6",
+        "description": "Pull requests that update a dependency file",
+        "id": 9188659864033715330,
+        "name": "dependencies"
+      },
+      {
+        "color": "4FC887",
+        "description": "Changes in this PR do not need user-facing explanations in the release changelog",
+        "id": 115157577543356499,
+        "name": "no-changelog"
+      },
+      {
+        "color": "94A3B8",
+        "description": "",
+        "id": 2325732780039486140,
+        "name": "domain:website"
+      }
+    ],
+    "number": 27380,
+    "pull_request": {},
+    "state": "open",
+    "title": "chore(website deps): bump the npm_and_yarn group in /website with 7 updates",
+    "updated_at": "2026-12-01T05:16:25Z",
+    "user": {
+      "login": "dependabot"
+    }
+  },
+  {
+    "closed_at": "2026-12-01T17:29:48Z",
+    "created_at": "2026-12-01T09:25:43Z",
+    "draft": false,
+    "id": 5582810946,
+    "issue_type": null,
+    "labels": [
+      {
+        "color": "8FB5DE",
+        "description": "Anything `aws_s3` sink related",
+        "id": 1963617647073758968,
+        "name": "sink:aws_s3"
+      },
+      {
+        "color": "94A3B8",
+        "description": "Anything related to Vector's sinks",
+        "id": 6524463192304363030,
+        "name": "domain:sinks"
+      },
+      {
+        "color": "8FB5DE",
+        "description": "Anything `azure_blob` sink related",
+        "id": 1651409443776833596,
+        "name": "sink:azure_blob"
+      },
+      {
+        "color": "4FC887",
+        "description": "Changes in this PR do not need user-facing explanations in the release changelog",
+        "id": 115157577543356499,
+        "name": "no-changelog"
+      }
+    ],
+    "number": 27381,
+    "pull_request": {},
+    "state": "closed",
+    "title": "chore(aws_s3 sink, azure_blob sink): make request finalizers public",
+    "updated_at": "2026-12-01T17:30:01Z",
+    "user": {
+      "login": "gwenaskell"
+    }
+  },
+  {
+    "closed_at": "2026-12-01T10:52:23Z",
+    "created_at": "2026-12-01T10:41:58Z",
+    "draft": false,
+    "id": 5584021768,
+    "issue_type": null,
+    "labels": [
+      {
+        "color": "8FB5DE",
+        "description": "Anything `aws_s3` sink related",
+        "id": 1963617647073758968,
+        "name": "sink:aws_s3"
+      },
+      {
+        "color": "94A3B8",
+        "description": "Anything related to Vector's sinks",
+        "id": 6524463192304363030,
+        "name": "domain:sinks"
+      },
+      {
+        "color": "8FB5DE",
+        "description": "Anything `azure_blob` sink related",
+        "id": 1651409443776833596,
+        "name": "sink:azure_blob"
+      },
+      {
+        "color": "4FC887",
+        "description": "Changes in this PR do not need user-facing explanations in the release changelog",
+        "id": 115157577543356499,
+        "name": "no-changelog"
+      }
+    ],
+    "number": 27382,
+    "pull_request": {},
+    "state": "closed",
+    "title": "chore(sinks): make S3Request and AzureBlobRequest finalizers public",
+    "updated_at": "2026-12-01T10:52:37Z",
+    "user": {
+      "login": "armleth"
+    }
+  },
+  {
+    "closed_at": null,
+    "created_at": "2026-12-01T11:05:01Z",
+    "id": 6718810879,
+    "issue_type": null,
+    "labels": [
+      {
+        "color": "D3A6BF",
+        "description": "Anything `debian` platform related",
+        "id": 4144380383188086185,
+        "name": "platform:debian"
+      },
+      {
+        "color": "94A3B8",
+        "description": "Anything related to releasing Vector",
+        "id": 843604899509384131,
+        "name": "domain:releasing"
+      }
+    ],
+    "number": 27383,
+    "state": "open",
+    "title": "APT repo blocked at vector 0.61",
+    "updated_at": "2026-12-01T11:05:24Z",
+    "user": {
+      "login": "MiniPierre"
+    }
+  },
+  {
+    "closed_at": null,
+    "created_at": "2026-12-01T11:54:48Z",
+    "id": 6719712000,
+    "issue_type": null,
+    "labels": [
+      {
+        "color": "B8A5D6",
+        "description": "Anything `reduce` transform related",
+        "id": 308046406784353022,
+        "name": "transform:reduce"
+      }
+    ],
+    "number": 27384,
+    "state": "open",
+    "title": "CONCAT, ARRAY and etc., in MS REDUCE duplicate value if there is a dot in the field name.",
+    "updated_at": "2026-12-01T11:54:58Z",
+    "user": {
+      "login": "Ellomo"
+    }
+  },
+  {
+    "closed_at": "2026-12-01T14:40:01Z",
+    "created_at": "2026-12-01T14:21:44Z",
+    "draft": false,
+    "id": 5587644673,
+    "issue_type": null,
+    "labels": [
+      {
+        "color": "94A3B8",
+        "description": "Anything related to Vector's internal documentation",
+        "id": 5699211646743798198,
+        "name": "domain:internal docs"
+      },
+      {
+        "color": "4FC887",
+        "description": "Changes in this PR do not need user-facing explanations in the release changelog",
+        "id": 115157577543356499,
+        "name": "no-changelog"
+      }
+    ],
+    "number": 27385,
+    "pull_request": {},
+    "state": "closed",
+    "title": "docs: clarify user-facing changelog wording",
+    "updated_at": "2026-12-01T14:40:16Z",
+    "user": {
+      "login": "pront"
+    }
+  },
+  {
+    "closed_at": null,
+    "created_at": "2026-12-01T14:34:00Z",
+    "draft": false,
+    "id": 5587866195,
+    "issue_type": null,
+    "labels": [
+      {
+        "color": "94A3B8",
+        "description": "Anything related to monitoring/observing Vector",
+        "id": 8902634565218545672,
+        "name": "domain:internal-observability"
+      },
+      {
+        "color": "94A3B8",
+        "description": "Anything related to Vector's sources",
+        "id": 2021938762883471635,
+        "name": "domain:sources"
+      },
+      {
+        "color": "85BFAF",
+        "description": "Anything `internal_logs` source related",
+        "id": 2527980821214814828,
+        "name": "source:internal_logs"
+      }
+    ],
+    "number": 27386,
+    "pull_request": {},
+    "state": "open",
+    "title": "fix(observability): Log TCP and UDP peer addresses",
+    "updated_at": "2026-12-01T17:02:00Z",
+    "user": {
+      "login": "pront"
+    }
+  },
+  {
+    "closed_at": null,
+    "created_at": "2026-12-01T14:58:04Z",
+    "draft": false,
+    "id": 5588288058,
+    "issue_type": null,
+    "labels": [
+      {
+        "color": "94A3B8",
+        "description": "Anything related to Vector's external, public documentation",
+        "id": 5210716293491119031,
+        "name": "domain:external docs"
+      },
+      {
+        "color": "94A3B8",
+        "description": "Anything related to the vdev tooling",
+        "id": 6235798767080406514,
+        "name": "domain:vdev"
+      },
+      {
+        "color": "4FC887",
+        "description": "Changes in this PR do not need user-facing explanations in the release changelog",
+        "id": 115157577543356499,
+        "name": "no-changelog"
+      },
+      {
+        "color": "94A3B8",
+        "description": "",
+        "id": 2325732780039486140,
+        "name": "domain:website"
+      }
+    ],
+    "number": 27387,
+    "pull_request": {},
+    "state": "open",
+    "title": "feat(releasing): add performance changelog category",
+    "updated_at": "2026-12-01T16:44:31Z",
+    "user": {
+      "login": "pront"
+    }
+  },
+  {
+    "closed_at": "2026-12-01T16:41:51Z",
+    "created_at": "2026-12-01T15:46:02Z",
+    "draft": false,
+    "id": 5589164445,
+    "issue_type": null,
+    "labels": [
+      {
+        "color": "4FC887",
+        "description": "Changes in this PR do not need user-facing explanations in the release changelog",
+        "id": 115157577543356499,
+        "name": "no-changelog"
+      },
+      {
+        "color": "605f58",
+        "description": "The documentation team reviews PRs only after a PR is approved by the COSE team.",
+        "id": 6102271970520709555,
+        "name": "docs review on hold"
+      }
+    ],
+    "number": 27388,
+    "pull_request": {},
+    "state": "closed",
+    "title": "fix(ci): retry GitHub downloads on HTTP 618",
+    "updated_at": "2026-12-01T16:42:05Z",
+    "user": {
+      "login": "pront"
+    }
+  },
+  {
+    "closed_at": null,
+    "created_at": "2026-12-01T16:00:43Z",
+    "id": 6724701122,
+    "issue_type": "Task",
+    "labels": [
+      {
+        "color": "C5A7D5",
+        "description": "A code change that does not add user value.",
+        "id": 2473344330675535720,
+        "name": "type:tech debt"
+      },
+      {
+        "color": "94A3B8",
+        "description": "Anything related to Vector's CI environment",
+        "id": 6526936644602743638,
+        "name": "domain:ci"
+      }
+    ],
+    "number": 27389,
+    "state": "open",
+    "title": "Upgrade cross-build images to Ubuntu 24.04 and retire the HTTP 618 retry helper",
+    "updated_at": "2026-12-01T16:00:59Z",
+    "user": {
+      "login": "pront"
+    }
+  },
+  {
+    "closed_at": null,
+    "created_at": "2026-12-01T17:23:17Z",
+    "draft": true,
+    "id": 5590839652,
+    "issue_type": null,
+    "labels": [
+      {
+        "color": "ededed",
+        "description": null,
+        "id": 8669811303745295141,
+        "name": "Bits AI"
+      }
+    ],
+    "number": 27390,
+    "pull_request": {},
+    "state": "open",
+    "title": "perf(config): build the ignored-field validator only for the component types in use",
+    "updated_at": "2026-12-01T17:23:19Z",
+    "user": {
+      "login": "armleth"
+    }
+  },
+  {
+    "closed_at": null,
+    "created_at": "2026-12-01T17:33:18Z",
+    "draft": false,
+    "id": 5591000811,
+    "issue_type": null,
+    "labels": [
+      {
+        "color": "94A3B8",
+        "description": "Anything related to Vector's CI environment",
+        "id": 6526936644602743638,
+        "name": "domain:ci"
+      },
+      {
+        "color": "4FC887",
+        "description": "Changes in this PR do not need user-facing explanations in the release changelog",
+        "id": 115157577543356499,
+        "name": "no-changelog"
+      }
+    ],
+    "number": 27391,
+    "pull_request": {},
+    "state": "open",
+    "title": "chore(ci): bump the actions group with 6 updates",
+    "updated_at": "2026-12-01T17:42:55Z",
+    "user": {
+      "login": "dependabot"
+    }
+  },
+  {
+    "closed_at": null,
+    "created_at": "2026-12-01T18:02:42Z",
+    "draft": false,
+    "id": 5591494596,
+    "issue_type": null,
+    "labels": [
+      {
+        "color": "0366d6",
+        "description": "Pull requests that update a dependency file",
+        "id": 9188659864033715330,
+        "name": "dependencies"
+      },
+      {
+        "color": "4FC887",
+        "description": "Changes in this PR do not need user-facing explanations in the release changelog",
+        "id": 115157577543356499,
+        "name": "no-changelog"
+      },
+      {
+        "color": "94A3B8",
+        "description": "",
+        "id": 2325732780039486140,
+        "name": "domain:website"
+      }
+    ],
+    "number": 27392,
+    "pull_request": {},
+    "state": "open",
+    "title": "chore(website deps): bump glob from 14.0.3 to 14.0.7 in /website",
+    "updated_at": "2026-12-01T18:03:26Z",
+    "user": {
+      "login": "dependabot"
+    }
+  },
+  {
+    "closed_at": null,
+    "created_at": "2026-12-01T18:03:29Z",
+    "draft": true,
+    "id": 5591508131,
+    "issue_type": null,
+    "labels": [
+      {
+        "color": "94A3B8",
+        "description": "Anything related to Vector's CI environment",
+        "id": 6526936644602743638,
+        "name": "domain:ci"
+      },
+      {
+        "color": "4FC887",
+        "description": "Changes in this PR do not need user-facing explanations in the release changelog",
+        "id": 115157577543356499,
+        "name": "no-changelog"
+      }
+    ],
+    "number": 27393,
+    "pull_request": {},
+    "state": "open",
+    "title": "chore(ci): move musl cross builds to Ubuntu 24.04",
+    "updated_at": "2026-12-01T18:03:42Z",
     "user": {
       "login": "pront"
     }

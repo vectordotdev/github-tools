@@ -2600,7 +2600,7 @@
     "author": {
       "login": "pront"
     },
-    "bodyText": "APT/YUM users: Vector’s package repositories will use a new signing key from November 30, 2026. Follow the migration instructions before then to continue installing and updating Vector. Existing installations will keep running.",
+    "bodyText": "If you install or update Vector through APT or YUM, follow the migration instructions to add the new signing key before December 8, 2026. The repositories will start using the new key on that date. Existing installations will continue to run.\nv0.61.0 is currently the latest version available through APT and YUM. If you need v0.63.0 before the switch, download it from the GitHub release.\nNote: The signing key change was originally scheduled for November 30, 2026.",
     "category": {
       "isAnswerable": false,
       "name": "Announcements"
@@ -2612,12 +2612,16 @@
     },
     "createdAt": "2026-11-16T20:25:37Z",
     "isAnswered": null,
-    "labels": [],
+    "labels": [
+      "domain:setup",
+      "meta:breaking change",
+      "platform:debian"
+    ],
     "locked": false,
     "number": 27220,
     "stateReason": null,
-    "title": "Upcoming APT/YUM signing key change — November 30",
-    "updatedAt": "2026-11-16T20:25:37Z",
+    "title": "Upcoming APT/YUM signing key change — December 8",
+    "updatedAt": "2026-11-30T20:15:52Z",
     "upvoteCount": 1,
     "url": "https://github.com/vectordotdev/vector/discussions/27220"
   },

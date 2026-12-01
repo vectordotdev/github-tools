@@ -1,9 +1,9 @@
 {
-  "collectedAt": "2026-11-30T18:20:10.589470+00:00",
+  "collectedAt": "2026-12-01T18:17:43.852031+00:00",
   "excludedAwaitingAuthorPrs": 0,
-  "excludedBotPrs": 0,
-  "excludedDrafts": 43,
-  "openPrs": 176,
+  "excludedBotPrs": 1,
+  "excludedDrafts": 44,
+  "openPrs": 178,
   "prs": [
     {
       "createdAt": "2023-06-19T08:44:17+00:00",
@@ -420,12 +420,6 @@
       "updatedAt": "2026-11-18T20:20:54+00:00"
     },
     {
-      "createdAt": "2026-11-17T23:37:53+00:00",
-      "number": 7030,
-      "title": "search: add counting download bytes by data type",
-      "updatedAt": "2026-11-30T17:14:18+00:00"
-    },
-    {
       "createdAt": "2026-11-18T20:07:07+00:00",
       "number": 7038,
       "title": "Per-source shard cap",
@@ -447,53 +441,41 @@
       "createdAt": "2026-11-23T14:59:46+00:00",
       "number": 7051,
       "title": "Build IndexingMode once per node and hide cooperative indexing inside it",
-      "updatedAt": "2026-11-24T17:03:52+00:00"
+      "updatedAt": "2026-11-30T18:23:57+00:00"
     },
     {
       "createdAt": "2026-11-26T13:08:39+00:00",
       "number": 7057,
       "title": "Merge ORed wildcard queries into a single RegexQuery",
-      "updatedAt": "2026-11-26T18:06:15+00:00"
+      "updatedAt": "2026-11-30T18:24:02+00:00"
     },
     {
       "createdAt": "2026-11-26T17:54:26+00:00",
       "number": 7058,
       "title": "Unify workspace dependency features, remove test-feature leaks, and drop legacy AWS SDK rustls stack",
-      "updatedAt": "2026-11-26T20:03:03+00:00"
+      "updatedAt": "2026-11-30T18:24:02+00:00"
     },
     {
       "createdAt": "2026-11-28T08:54:06+00:00",
       "number": 7064,
       "title": "Add a search result limit selector to the UI",
-      "updatedAt": "2026-11-28T09:45:02+00:00"
-    },
-    {
-      "createdAt": "2026-11-29T09:26:53+00:00",
-      "number": 7066,
-      "title": "Replace caching onion",
-      "updatedAt": "2026-11-30T16:19:44+00:00"
+      "updatedAt": "2026-11-30T18:24:08+00:00"
     },
     {
       "createdAt": "2026-11-29T22:14:58+00:00",
       "number": 7067,
       "title": "fix: clarify aggregation shape in Swagger schema",
-      "updatedAt": "2026-11-29T22:33:28+00:00"
+      "updatedAt": "2026-11-30T18:24:11+00:00"
     },
     {
       "createdAt": "2026-11-30T12:19:16+00:00",
       "number": 7070,
       "title": "stop double counting miss in partial request cache",
-      "updatedAt": "2026-11-30T12:46:31+00:00"
-    },
-    {
-      "createdAt": "2026-11-30T15:54:17+00:00",
-      "number": 7071,
-      "title": "Use tags and service name to derive Jaeger process ID (#4314)",
-      "updatedAt": "2026-11-30T18:10:10+00:00"
+      "updatedAt": "2026-11-30T18:24:14+00:00"
     }
   ],
   "repository": "quickwit-oss/quickwit",
-  "reviewedPrs": 52,
+  "reviewedPrs": 55,
   "schemaVersion": 1,
   "unknownPrs": 0
 }

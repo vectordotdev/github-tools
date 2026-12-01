@@ -1,9 +1,9 @@
 {
-  "collectedAt": "2026-11-30T18:17:38.831616+00:00",
-  "excludedAwaitingAuthorPrs": 273,
-  "excludedBotPrs": 12,
-  "excludedDrafts": 124,
-  "openPrs": 509,
+  "collectedAt": "2026-12-01T18:11:33.866826+00:00",
+  "excludedAwaitingAuthorPrs": 274,
+  "excludedBotPrs": 16,
+  "excludedDrafts": 128,
+  "openPrs": 516,
   "prs": [
     {
       "createdAt": "2025-09-17T05:12:14+00:00",
@@ -69,7 +69,7 @@
       "createdAt": "2026-09-05T21:35:11+00:00",
       "number": 26312,
       "title": "fix(disk buffer): record drop_newest discards from disk buffers",
-      "updatedAt": "2026-11-17T01:56:18+00:00"
+      "updatedAt": "2026-11-30T19:13:34+00:00"
     },
     {
       "createdAt": "2026-09-07T14:17:31+00:00",
@@ -114,12 +114,6 @@
       "updatedAt": "2026-11-13T13:13:06+00:00"
     },
     {
-      "createdAt": "2026-10-07T15:41:48+00:00",
-      "number": 26573,
-      "title": "fix(kubernetes_logs source): do not merge partial CRI log lines across streams",
-      "updatedAt": "2026-10-07T15:42:00+00:00"
-    },
-    {
       "createdAt": "2026-10-13T14:16:10+00:00",
       "number": 26647,
       "title": "fix(buffers): split oversized disk_v2 records instead of dropping all their events",
@@ -147,7 +141,7 @@
       "createdAt": "2026-10-18T09:47:20+00:00",
       "number": 26727,
       "title": "fix(amqp sink): bound pending publish requests",
-      "updatedAt": "2026-11-24T14:53:49+00:00"
+      "updatedAt": "2026-12-01T12:50:20+00:00"
     },
     {
       "createdAt": "2026-10-22T08:46:55+00:00",
@@ -178,12 +172,6 @@
       "number": 26930,
       "title": "fix(file): reuse fingerprinted file handles",
       "updatedAt": "2026-11-04T18:59:02+00:00"
-    },
-    {
-      "createdAt": "2026-10-29T15:09:27+00:00",
-      "number": 26946,
-      "title": "fix(buffers): retry transient EOF behind published disk progress",
-      "updatedAt": "2026-11-22T13:28:31+00:00"
     },
     {
       "createdAt": "2026-10-30T13:20:48+00:00",
@@ -249,7 +237,7 @@
       "createdAt": "2026-11-13T11:45:56+00:00",
       "number": 27163,
       "title": "fix(buffers): make disk buffer record reads cancel-safe",
-      "updatedAt": "2026-11-13T20:17:35+00:00"
+      "updatedAt": "2026-12-01T06:26:57+00:00"
     },
     {
       "createdAt": "2026-11-14T19:53:25+00:00",
@@ -261,7 +249,7 @@
       "createdAt": "2026-11-16T15:01:56+00:00",
       "number": 27215,
       "title": "fix(codecs): decompress gzip/zlib GELF frames on stream transports",
-      "updatedAt": "2026-11-27T21:40:17+00:00"
+      "updatedAt": "2026-12-01T16:49:30+00:00"
     },
     {
       "createdAt": "2026-11-16T18:18:05+00:00",
@@ -279,7 +267,7 @@
       "createdAt": "2026-11-18T08:20:02+00:00",
       "number": 27246,
       "title": "feat(socket): add receive_concurrency to UDP source",
-      "updatedAt": "2026-11-27T21:18:54+00:00"
+      "updatedAt": "2026-12-01T13:52:38+00:00"
     },
     {
       "createdAt": "2026-11-18T12:22:05+00:00",
@@ -298,12 +286,6 @@
       "number": 27266,
       "title": "feat(clickhouse sink): accept metric events",
       "updatedAt": "2026-11-24T00:25:22+00:00"
-    },
-    {
-      "createdAt": "2026-11-19T09:44:11+00:00",
-      "number": 27268,
-      "title": "enhancement(codecs): coerce numeric strings in GELF numeric fields in relaxed mode",
-      "updatedAt": "2026-11-30T16:46:12+00:00"
     },
     {
       "createdAt": "2026-11-20T00:15:05+00:00",
@@ -350,8 +332,8 @@
     {
       "createdAt": "2026-11-24T16:05:21+00:00",
       "number": 27313,
-      "title": "chore(internal_metrics source): make the capture loop reusable",
-      "updatedAt": "2026-11-24T17:50:36+00:00"
+      "title": "chore(datadog_metrics sink): name the internal metrics origin service",
+      "updatedAt": "2026-11-30T20:27:13+00:00"
     },
     {
       "createdAt": "2026-11-25T12:47:57+00:00",
@@ -372,22 +354,22 @@
       "updatedAt": "2026-11-30T16:29:52+00:00"
     },
     {
+      "createdAt": "2026-11-26T00:47:18+00:00",
+      "number": 27340,
+      "title": "fix(windows_event_log): checkpoint forwarded events by subscription",
+      "updatedAt": "2026-12-01T16:10:10+00:00"
+    },
+    {
       "createdAt": "2026-11-26T12:59:08+00:00",
       "number": 27341,
       "title": "fix(prometheus_exporter sink): hash a negative zero bound like zero",
       "updatedAt": "2026-11-26T13:02:16+00:00"
     },
     {
-      "createdAt": "2026-11-27T03:58:15+00:00",
-      "number": 27344,
-      "title": "enhancement(website): make content headings keyboard-focusable (#26581)",
-      "updatedAt": "2026-11-27T06:47:26+00:00"
-    },
-    {
       "createdAt": "2026-11-28T04:49:28+00:00",
       "number": 27349,
       "title": "refactor(logstash, aws_kinesis_firehose, docker_logs sources): use const for field names",
-      "updatedAt": "2026-11-28T04:52:41+00:00"
+      "updatedAt": "2026-11-30T20:39:07+00:00"
     },
     {
       "createdAt": "2026-11-28T11:21:50+00:00",
@@ -399,7 +381,7 @@
       "createdAt": "2026-11-28T19:29:22+00:00",
       "number": 27353,
       "title": "fix(gcp): respect proxy configuration for implicit credentials",
-      "updatedAt": "2026-11-28T20:57:08+00:00"
+      "updatedAt": "2026-12-01T16:34:11+00:00"
     },
     {
       "createdAt": "2026-11-28T23:52:14+00:00",
@@ -408,22 +390,28 @@
       "updatedAt": "2026-11-29T17:44:31+00:00"
     },
     {
-      "createdAt": "2026-11-29T21:44:45+00:00",
-      "number": 27357,
-      "title": "fix(cli): respect log format in `validate` subcommand",
-      "updatedAt": "2026-11-29T21:58:25+00:00"
-    },
-    {
       "createdAt": "2026-11-30T01:54:54+00:00",
       "number": 27358,
       "title": "enhancement(kubernetes_logs source): trim unused fields from cached pods",
       "updatedAt": "2026-11-30T02:51:00+00:00"
     },
     {
-      "createdAt": "2026-11-30T18:06:03+00:00",
-      "number": 27367,
-      "title": "fix(ci): avoid unnecessary tool builds in macOS tests",
-      "updatedAt": "2026-11-30T18:11:41+00:00"
+      "createdAt": "2026-11-30T21:07:21+00:00",
+      "number": 27373,
+      "title": "ci(playground): build and publish the VRL playground image",
+      "updatedAt": "2026-11-30T21:12:53+00:00"
+    },
+    {
+      "createdAt": "2026-11-30T21:42:05+00:00",
+      "number": 27375,
+      "title": "chore(agents): add make check-events to pre-push hook",
+      "updatedAt": "2026-11-30T21:44:16+00:00"
+    },
+    {
+      "createdAt": "2026-12-01T14:34:00+00:00",
+      "number": 27386,
+      "title": "fix(observability): Log TCP and UDP peer addresses",
+      "updatedAt": "2026-12-01T17:02:00+00:00"
     }
   ],
   "repository": "vectordotdev/vector",
