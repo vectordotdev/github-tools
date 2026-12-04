@@ -1,9 +1,9 @@
 {
-  "collectedAt": "2026-12-01T18:17:43.852031+00:00",
+  "collectedAt": "2026-12-04T16:07:51.584466+00:00",
   "excludedAwaitingAuthorPrs": 0,
-  "excludedBotPrs": 1,
-  "excludedDrafts": 44,
-  "openPrs": 178,
+  "excludedBotPrs": 8,
+  "excludedDrafts": 48,
+  "openPrs": 201,
   "prs": [
     {
       "createdAt": "2023-06-19T08:44:17+00:00",
@@ -252,12 +252,6 @@
       "updatedAt": "2026-10-22T22:46:38+00:00"
     },
     {
-      "createdAt": "2026-09-23T04:13:56+00:00",
-      "number": 6817,
-      "title": "fix(datetime): parse `e` as the ISO day-of-week, Monday is 1",
-      "updatedAt": "2026-11-04T18:13:06+00:00"
-    },
-    {
       "createdAt": "2026-09-23T12:10:03+00:00",
       "number": 6818,
       "title": "Track affinity and retries on search_split_search_outcome metric",
@@ -342,6 +336,12 @@
       "updatedAt": "2026-10-22T22:44:31+00:00"
     },
     {
+      "createdAt": "2026-10-17T05:29:33+00:00",
+      "number": 6908,
+      "title": "fix(rest-client): only send the commit mode with the last ingest batch",
+      "updatedAt": "2026-11-04T18:13:32+00:00"
+    },
+    {
       "createdAt": "2026-10-17T19:46:49+00:00",
       "number": 6909,
       "title": "feat: metastore recovery cli",
@@ -396,12 +396,6 @@
       "updatedAt": "2026-11-18T15:21:14+00:00"
     },
     {
-      "createdAt": "2026-11-05T17:50:56+00:00",
-      "number": 6992,
-      "title": "fix(storage): stop repeating the error source in Display",
-      "updatedAt": "2026-11-06T15:15:57+00:00"
-    },
-    {
       "createdAt": "2026-11-16T13:56:36+00:00",
       "number": 7017,
       "title": "feat(indexers): add vrl support for otel source input ",
@@ -417,13 +411,7 @@
       "createdAt": "2026-11-17T23:12:52+00:00",
       "number": 7028,
       "title": "Add step amount for shard downscaling",
-      "updatedAt": "2026-11-18T20:20:54+00:00"
-    },
-    {
-      "createdAt": "2026-11-18T20:07:07+00:00",
-      "number": 7038,
-      "title": "Per-source shard cap",
-      "updatedAt": "2026-11-18T20:09:44+00:00"
+      "updatedAt": "2026-12-01T20:45:39+00:00"
     },
     {
       "createdAt": "2026-11-19T03:31:14+00:00",
@@ -465,17 +453,71 @@
       "createdAt": "2026-11-29T22:14:58+00:00",
       "number": 7067,
       "title": "fix: clarify aggregation shape in Swagger schema",
-      "updatedAt": "2026-11-30T18:24:11+00:00"
+      "updatedAt": "2026-12-01T19:35:31+00:00"
     },
     {
       "createdAt": "2026-11-30T12:19:16+00:00",
       "number": 7070,
       "title": "stop double counting miss in partial request cache",
       "updatedAt": "2026-11-30T18:24:14+00:00"
+    },
+    {
+      "createdAt": "2026-12-02T12:51:51+00:00",
+      "number": 7098,
+      "title": "Use default CRC32C in StorageResolver::unconfigured and switch LocalStack to Floci",
+      "updatedAt": "2026-12-04T00:58:42+00:00"
+    },
+    {
+      "createdAt": "2026-12-02T19:53:45+00:00",
+      "number": 7103,
+      "title": "Batch persist subrequests to write once",
+      "updatedAt": "2026-12-02T19:57:48+00:00"
+    },
+    {
+      "createdAt": "2026-12-03T06:33:26+00:00",
+      "number": 7105,
+      "title": "docs: add AWS Lambda traces and logs tutorial",
+      "updatedAt": "2026-12-03T07:43:06+00:00"
+    },
+    {
+      "createdAt": "2026-12-03T06:33:28+00:00",
+      "number": 7106,
+      "title": "Docs: add multi-node quick start with Docker Compose",
+      "updatedAt": "2026-12-03T06:36:48+00:00"
+    },
+    {
+      "createdAt": "2026-12-03T10:25:00+00:00",
+      "number": 7107,
+      "title": "Prevent MergePipeline deadlock on graceful shutdown after child actor failure",
+      "updatedAt": "2026-12-03T10:29:28+00:00"
+    },
+    {
+      "createdAt": "2026-12-03T12:49:29+00:00",
+      "number": 7108,
+      "title": "feat(indexing): emit structured split_stats log on split upload",
+      "updatedAt": "2026-12-04T08:42:36+00:00"
+    },
+    {
+      "createdAt": "2026-12-03T16:56:27+00:00",
+      "number": 7111,
+      "title": "Warm up the fast field columns of a field with a single read",
+      "updatedAt": "2026-12-04T14:03:17+00:00"
+    },
+    {
+      "createdAt": "2026-12-03T19:08:19+00:00",
+      "number": 7112,
+      "title": "Track time to search",
+      "updatedAt": "2026-12-04T00:04:08+00:00"
+    },
+    {
+      "createdAt": "2026-12-03T20:56:18+00:00",
+      "number": 7113,
+      "title": "fix(indexing): cancel Uploader tasks on kill switch and bound upload duration",
+      "updatedAt": "2026-12-04T15:51:40+00:00"
     }
   ],
   "repository": "quickwit-oss/quickwit",
-  "reviewedPrs": 55,
+  "reviewedPrs": 60,
   "schemaVersion": 1,
   "unknownPrs": 0
 }
