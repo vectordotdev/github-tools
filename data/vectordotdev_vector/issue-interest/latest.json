@@ -1,5 +1,5 @@
 {
-  "collectedAt": "2026-12-01T18:10:42.107224+00:00",
+  "collectedAt": "2026-12-04T16:05:01.925030+00:00",
   "issues": [
     {
       "number": 33,
@@ -2085,7 +2085,7 @@
       "reactions": 31,
       "title": "Allowing Remap to manipulate Metric values",
       "unattributedComments": 0,
-      "uniqueCommenters": 6
+      "uniqueCommenters": 7
     },
     {
       "number": 5649,
@@ -2600,7 +2600,7 @@
     },
     {
       "number": 6873,
-      "reactions": 32,
+      "reactions": 33,
       "title": "New source: \"loki\"",
       "unattributedComments": 0,
       "uniqueCommenters": 13
@@ -9439,7 +9439,7 @@
     },
     {
       "number": 19218,
-      "reactions": 5,
+      "reactions": 6,
       "title": "Buffer improvement: make disk buffer flush interval configurable",
       "unattributedComments": 0,
       "uniqueCommenters": 1
@@ -11784,7 +11784,7 @@
     },
     {
       "number": 23017,
-      "reactions": 11,
+      "reactions": 12,
       "title": "Feature request - Generic gNMI source receiver",
       "unattributedComments": 0,
       "uniqueCommenters": 0
@@ -12246,7 +12246,7 @@
     },
     {
       "number": 23605,
-      "reactions": 4,
+      "reactions": 5,
       "title": "Events remain stuck in buffer, not flushed to Kafka sink when source finishes",
       "unattributedComments": 0,
       "uniqueCommenters": 0
@@ -13971,7 +13971,7 @@
       "reactions": 3,
       "title": "disk_v2 permanently drops and acknowledges all events in an oversized EventArray",
       "unattributedComments": 0,
-      "uniqueCommenters": 2
+      "uniqueCommenters": 3
     },
     {
       "number": 26228,
@@ -14087,7 +14087,7 @@
     },
     {
       "number": 26523,
-      "reactions": 7,
+      "reactions": 8,
       "title": "disk buffer: reader can be notified before the data file write completes, delaying the sink's send",
       "unattributedComments": 0,
       "uniqueCommenters": 5
@@ -14115,7 +14115,7 @@
     },
     {
       "number": 26562,
-      "reactions": 3,
+      "reactions": 4,
       "title": "kubernetes_logs: partial-line reassembly merges stdout and stderr because the merge key ignores the CRI stream",
       "unattributedComments": 0,
       "uniqueCommenters": 1
@@ -14132,7 +14132,7 @@
       "reactions": 0,
       "title": "postgres sink: a batch is dropped, not retried, when PostgreSQL ends the session (SQLSTATE 57P01/57P02)",
       "unattributedComments": 0,
-      "uniqueCommenters": 0
+      "uniqueCommenters": 1
     },
     {
       "number": 26581,
@@ -14157,7 +14157,7 @@
     },
     {
       "number": 26636,
-      "reactions": 0,
+      "reactions": 1,
       "title": "disk_v2 buffer reader stops advancing after \"Last written record was unable to be deserialized\"; buffer fills and blocks the source, with no further logs",
       "unattributedComments": 0,
       "uniqueCommenters": 0
@@ -14278,13 +14278,6 @@
       "number": 26899,
       "reactions": 1,
       "title": "Parquet codec: configurable row group size, sort order and bloom filters",
-      "unattributedComments": 0,
-      "uniqueCommenters": 0
-    },
-    {
-      "number": 26906,
-      "reactions": 0,
-      "title": "Memory leak in internal metrics when expire_metrics_secs is set",
       "unattributedComments": 0,
       "uniqueCommenters": 0
     },
@@ -14419,7 +14412,7 @@
       "reactions": 0,
       "title": "s3 sink hang?",
       "unattributedComments": 0,
-      "uniqueCommenters": 0
+      "uniqueCommenters": 2
     },
     {
       "number": 27108,
@@ -14591,7 +14584,7 @@
     },
     {
       "number": 27345,
-      "reactions": 0,
+      "reactions": 1,
       "title": "Support Binary columns in Parquet / Arrow batch encoding",
       "unattributedComments": 0,
       "uniqueCommenters": 0
@@ -14611,13 +14604,6 @@
       "uniqueCommenters": 0
     },
     {
-      "number": 27383,
-      "reactions": 0,
-      "title": "APT repo blocked at vector 0.61",
-      "unattributedComments": 0,
-      "uniqueCommenters": 0
-    },
-    {
       "number": 27384,
       "reactions": 0,
       "title": "CONCAT, ARRAY and etc., in MS REDUCE duplicate value if there is a dot in the field name.",
@@ -14625,9 +14611,37 @@
       "uniqueCommenters": 0
     },
     {
-      "number": 27389,
+      "number": 27405,
       "reactions": 0,
-      "title": "Upgrade cross-build images to Ubuntu 24.04 and retire the HTTP 618 retry helper",
+      "title": "Elasticsearch sink `dangerously_allow_unconfined_template_resolution` does not cover auto routed `data_stream.*` validation",
+      "unattributedComments": 0,
+      "uniqueCommenters": 0
+    },
+    {
+      "number": 27406,
+      "reactions": 0,
+      "title": "`character_delimited` / `newline_delimited` framing: `max_length` is not enforced until a delimiter arrives, so one TCP connection can grow memory without bound",
+      "unattributedComments": 0,
+      "uniqueCommenters": 0
+    },
+    {
+      "number": 27423,
+      "reactions": 0,
+      "title": "checkpoints of deleted files are never expired, and a reused inode resumes from the stale position",
+      "unattributedComments": 0,
+      "uniqueCommenters": 0
+    },
+    {
+      "number": 27424,
+      "reactions": 0,
+      "title": "feat(http_server source): reload TLS certificates when the certificate files change",
+      "unattributedComments": 0,
+      "uniqueCommenters": 1
+    },
+    {
+      "number": 27444,
+      "reactions": 0,
+      "title": "Add Collector-backed tests for the OTLP/gRPC sink",
       "unattributedComments": 0,
       "uniqueCommenters": 0
     }

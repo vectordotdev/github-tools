@@ -1,5 +1,5 @@
 {
-  "collectedAt": "2026-12-01T18:14:19.714019+00:00",
+  "collectedAt": "2026-12-04T16:04:28.758780+00:00",
   "issues": [
     {
       "number": 103,
@@ -4751,6 +4751,13 @@
       "number": 7080,
       "reactions": 0,
       "title": "Standalone compactor: a merge that panics hangs its pipeline (MergePackager never exits) and the planner retries it forever",
+      "unattributedComments": 0,
+      "uniqueCommenters": 0
+    },
+    {
+      "number": 7110,
+      "reactions": 0,
+      "title": "Uploader detached tasks leak global CONCURRENT_UPLOAD_PERMITS_* semaphores on stalled uploads and pipeline kills",
       "unattributedComments": 0,
       "uniqueCommenters": 0
     }

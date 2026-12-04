@@ -1,7 +1,7 @@
 {
-  "collectedAt": "2026-12-01T18:11:14.086875+00:00",
-  "excludedDrafts": 128,
-  "openPrs": 516,
+  "collectedAt": "2026-12-04T16:05:33.280032+00:00",
+  "excludedDrafts": 131,
+  "openPrs": 527,
   "prs": [
     {
       "linkedIssues": [],
@@ -1304,7 +1304,7 @@
       "title": "feat(new sink): new `gcp_bigquery` sink",
       "unattributedComments": 0,
       "uniqueCommenters": 4,
-      "updatedAt": "2026-11-30T23:34:39+00:00"
+      "updatedAt": "2026-12-04T14:24:51+00:00"
     },
     {
       "linkedIssues": [
@@ -1514,30 +1514,20 @@
         }
       ],
       "number": 24968,
-      "reactions": 3,
+      "reactions": 4,
       "title": "feat(gcp_stackdriver_logs sink): Support user-defined insertId",
       "unattributedComments": 0,
       "uniqueCommenters": 3,
-      "updatedAt": "2026-10-16T09:46:33+00:00"
+      "updatedAt": "2026-12-03T15:25:16+00:00"
     },
     {
-      "linkedIssues": [
-        {
-          "number": 23062,
-          "reactions": 31,
-          "repository": "vectordotdev/vector",
-          "state": "OPEN",
-          "title": "Support gRPC in the OTEL sink",
-          "unattributedComments": 0,
-          "uniqueCommenters": 2
-        }
-      ],
+      "linkedIssues": [],
       "number": 24972,
-      "reactions": 9,
+      "reactions": 10,
       "title": "feat(opentelemetry sink): add gRPC transport support",
       "unattributedComments": 1,
-      "uniqueCommenters": 5,
-      "updatedAt": "2026-11-19T21:08:16+00:00"
+      "uniqueCommenters": 6,
+      "updatedAt": "2026-12-04T15:42:48+00:00"
     },
     {
       "linkedIssues": [],
@@ -1783,15 +1773,6 @@
     },
     {
       "linkedIssues": [],
-      "number": 25153,
-      "reactions": 1,
-      "title": "feat(vrl): add native parse_ddtags function",
-      "unattributedComments": 0,
-      "uniqueCommenters": 5,
-      "updatedAt": "2026-11-19T21:12:02+00:00"
-    },
-    {
-      "linkedIssues": [],
       "number": 25168,
       "reactions": 0,
       "title": "chore(dev): lint yaml inside markdown",
@@ -1930,11 +1911,11 @@
         }
       ],
       "number": 25330,
-      "reactions": 2,
+      "reactions": 3,
       "title": "fix(topology): prevent source pump deadlock during sink config reload",
       "unattributedComments": 0,
       "uniqueCommenters": 2,
-      "updatedAt": "2026-11-19T21:14:42+00:00"
+      "updatedAt": "2026-12-02T21:40:06+00:00"
     },
     {
       "linkedIssues": [],
@@ -2046,7 +2027,7 @@
       "title": "enhancement(performance): udp & unix_datagram batch implementation",
       "unattributedComments": 0,
       "uniqueCommenters": 4,
-      "updatedAt": "2026-11-30T14:16:49+00:00"
+      "updatedAt": "2026-12-02T00:26:43+00:00"
     },
     {
       "linkedIssues": [],
@@ -2107,11 +2088,11 @@
     {
       "linkedIssues": [],
       "number": 25481,
-      "reactions": 2,
+      "reactions": 3,
       "title": "feat(kafka source): process messages in batch",
       "unattributedComments": 0,
       "uniqueCommenters": 2,
-      "updatedAt": "2026-11-19T21:15:54+00:00"
+      "updatedAt": "2026-12-03T17:32:05+00:00"
     },
     {
       "linkedIssues": [],
@@ -2389,11 +2370,11 @@
         }
       ],
       "number": 25656,
-      "reactions": 1,
+      "reactions": 3,
       "title": "feat(nats source): expose NATS message headers via headers_key",
       "unattributedComments": 0,
-      "uniqueCommenters": 0,
-      "updatedAt": "2026-11-19T21:23:59+00:00"
+      "uniqueCommenters": 2,
+      "updatedAt": "2026-12-03T23:56:48+00:00"
     },
     {
       "linkedIssues": [
@@ -2557,11 +2538,11 @@
         }
       ],
       "number": 25776,
-      "reactions": 1,
-      "title": "enchancement(internal_logs_source)!: decouple internal_logs log level from vector startup log level",
+      "reactions": 2,
+      "title": "enchancement(internal_logs_source): decouple internal_logs log level from vector startup log level",
       "unattributedComments": 0,
-      "uniqueCommenters": 2,
-      "updatedAt": "2026-12-01T14:14:19+00:00"
+      "uniqueCommenters": 3,
+      "updatedAt": "2026-12-02T14:50:25+00:00"
     },
     {
       "linkedIssues": [],
@@ -2818,11 +2799,11 @@
         }
       ],
       "number": 25960,
-      "reactions": 1,
+      "reactions": 2,
       "title": "feat(http_server source): add unix domain socket support",
       "unattributedComments": 1,
-      "uniqueCommenters": 2,
-      "updatedAt": "2026-12-01T04:27:44+00:00"
+      "uniqueCommenters": 3,
+      "updatedAt": "2026-12-03T13:03:39+00:00"
     },
     {
       "linkedIssues": [],
@@ -3099,7 +3080,7 @@
       "title": "enhancement(tls): add configurable minimum and maximum TLS versions",
       "unattributedComments": 0,
       "uniqueCommenters": 3,
-      "updatedAt": "2026-11-21T14:20:10+00:00"
+      "updatedAt": "2026-12-03T19:58:17+00:00"
     },
     {
       "linkedIssues": [],
@@ -3188,11 +3169,11 @@
         }
       ],
       "number": 26332,
-      "reactions": 3,
+      "reactions": 4,
       "title": "feat(file source): notify-based discovery + idle handle closing (#3567)",
       "unattributedComments": 0,
-      "uniqueCommenters": 2,
-      "updatedAt": "2026-11-19T21:37:18+00:00"
+      "uniqueCommenters": 3,
+      "updatedAt": "2026-12-04T10:36:02+00:00"
     },
     {
       "linkedIssues": [
@@ -3212,15 +3193,6 @@
       "unattributedComments": 0,
       "uniqueCommenters": 3,
       "updatedAt": "2026-11-19T21:44:24+00:00"
-    },
-    {
-      "linkedIssues": [],
-      "number": 26342,
-      "reactions": 2,
-      "title": "feat(azure_blob sink): make storage API version configurable",
-      "unattributedComments": 0,
-      "uniqueCommenters": 2,
-      "updatedAt": "2026-12-01T16:40:40+00:00"
     },
     {
       "linkedIssues": [],
@@ -3440,7 +3412,7 @@
       "linkedIssues": [
         {
           "number": 26562,
-          "reactions": 3,
+          "reactions": 4,
           "repository": "vectordotdev/vector",
           "state": "OPEN",
           "title": "kubernetes_logs: partial-line reassembly merges stdout and stderr because the merge key ignores the CRI stream",
@@ -3453,7 +3425,7 @@
       "title": "fix(kubernetes_logs source): merge partial events per stream",
       "unattributedComments": 0,
       "uniqueCommenters": 3,
-      "updatedAt": "2026-11-22T13:28:27+00:00"
+      "updatedAt": "2026-12-02T15:13:12+00:00"
     },
     {
       "linkedIssues": [],
@@ -3468,7 +3440,7 @@
       "linkedIssues": [
         {
           "number": 26562,
-          "reactions": 3,
+          "reactions": 4,
           "repository": "vectordotdev/vector",
           "state": "OPEN",
           "title": "kubernetes_logs: partial-line reassembly merges stdout and stderr because the merge key ignores the CRI stream",
@@ -3528,16 +3500,7 @@
       "title": "feat(aggregate transform): Add `set_interval_ms` option",
       "unattributedComments": 0,
       "uniqueCommenters": 4,
-      "updatedAt": "2026-11-30T21:27:11+00:00"
-    },
-    {
-      "linkedIssues": [],
-      "number": 26605,
-      "reactions": 2,
-      "title": "feat(codecs): convert native Vector logs to OTLP in otlp serializer",
-      "unattributedComments": 0,
-      "uniqueCommenters": 2,
-      "updatedAt": "2026-12-01T17:32:33+00:00"
+      "updatedAt": "2026-12-04T14:48:49+00:00"
     },
     {
       "linkedIssues": [
@@ -3585,7 +3548,7 @@
           "state": "OPEN",
           "title": "disk_v2 permanently drops and acknowledges all events in an oversized EventArray",
           "unattributedComments": 0,
-          "uniqueCommenters": 2
+          "uniqueCommenters": 3
         }
       ],
       "number": 26647,
@@ -3593,7 +3556,7 @@
       "title": "fix(buffers): split oversized disk_v2 records instead of dropping all their events",
       "unattributedComments": 0,
       "uniqueCommenters": 3,
-      "updatedAt": "2026-11-13T09:08:43+00:00"
+      "updatedAt": "2026-12-04T09:36:15+00:00"
     },
     {
       "linkedIssues": [
@@ -3631,7 +3594,7 @@
       "title": "enhancement(redis source): add `list.batch_size` to read multiple list entries per round trip",
       "unattributedComments": 0,
       "uniqueCommenters": 2,
-      "updatedAt": "2026-11-30T11:34:27+00:00"
+      "updatedAt": "2026-12-02T23:12:12+00:00"
     },
     {
       "linkedIssues": [],
@@ -3640,7 +3603,7 @@
       "title": "fix(reduce transform): apply merge strategies once for field names that need quoting",
       "unattributedComments": 0,
       "uniqueCommenters": 3,
-      "updatedAt": "2026-10-19T22:08:45+00:00"
+      "updatedAt": "2026-12-04T14:49:43+00:00"
     },
     {
       "linkedIssues": [],
@@ -3688,15 +3651,6 @@
       "updatedAt": "2026-10-20T04:56:10+00:00"
     },
     {
-      "linkedIssues": [],
-      "number": 26727,
-      "reactions": 4,
-      "title": "fix(amqp sink): bound pending publish requests",
-      "unattributedComments": 0,
-      "uniqueCommenters": 3,
-      "updatedAt": "2026-12-01T12:50:20+00:00"
-    },
-    {
       "linkedIssues": [
         {
           "number": 26737,
@@ -3709,11 +3663,11 @@
         }
       ],
       "number": 26738,
-      "reactions": 2,
+      "reactions": 3,
       "title": "fix(elasticsearch sink): bound pending requests during retries",
       "unattributedComments": 0,
       "uniqueCommenters": 3,
-      "updatedAt": "2026-11-28T15:01:50+00:00"
+      "updatedAt": "2026-12-03T08:56:53+00:00"
     },
     {
       "linkedIssues": [
@@ -3750,8 +3704,8 @@
       "reactions": 2,
       "title": "fix(websocket source): prevent unexpected pong timeouts when reconnecting",
       "unattributedComments": 0,
-      "uniqueCommenters": 2,
-      "updatedAt": "2026-11-26T04:52:45+00:00"
+      "uniqueCommenters": 3,
+      "updatedAt": "2026-12-03T17:24:52+00:00"
     },
     {
       "linkedIssues": [
@@ -3835,8 +3789,8 @@
       "reactions": 2,
       "title": "feat(websocket source): add replay on reconnect support",
       "unattributedComments": 0,
-      "uniqueCommenters": 2,
-      "updatedAt": "2026-11-26T10:00:26+00:00"
+      "uniqueCommenters": 3,
+      "updatedAt": "2026-12-04T15:37:55+00:00"
     },
     {
       "linkedIssues": [
@@ -3931,7 +3885,7 @@
       "title": "fix(sinks): report component_sent_bytes_total before compression",
       "unattributedComments": 0,
       "uniqueCommenters": 3,
-      "updatedAt": "2026-11-29T06:25:43+00:00"
+      "updatedAt": "2026-12-04T14:56:07+00:00"
     },
     {
       "linkedIssues": [],
@@ -3941,25 +3895,6 @@
       "unattributedComments": 0,
       "uniqueCommenters": 1,
       "updatedAt": "2026-10-29T06:29:00+00:00"
-    },
-    {
-      "linkedIssues": [
-        {
-          "number": 26906,
-          "reactions": 0,
-          "repository": "vectordotdev/vector",
-          "state": "OPEN",
-          "title": "Memory leak in internal metrics when expire_metrics_secs is set",
-          "unattributedComments": 0,
-          "uniqueCommenters": 0
-        }
-      ],
-      "number": 26907,
-      "reactions": 4,
-      "title": "fix(metrics): free expired metrics from the timeout cache",
-      "unattributedComments": 0,
-      "uniqueCommenters": 4,
-      "updatedAt": "2026-12-01T16:50:24+00:00"
     },
     {
       "linkedIssues": [],
@@ -4141,11 +4076,11 @@
         }
       ],
       "number": 26994,
-      "reactions": 2,
+      "reactions": 3,
       "title": "feat(source): File source zstd support",
       "unattributedComments": 0,
       "uniqueCommenters": 3,
-      "updatedAt": "2026-11-17T16:02:34+00:00"
+      "updatedAt": "2026-12-03T17:59:32+00:00"
     },
     {
       "linkedIssues": [],
@@ -4154,7 +4089,7 @@
       "title": "fix(file source): recognize a multi-byte delimiter split by EOF",
       "unattributedComments": 0,
       "uniqueCommenters": 3,
-      "updatedAt": "2026-11-19T19:39:51+00:00"
+      "updatedAt": "2026-12-02T14:06:12+00:00"
     },
     {
       "linkedIssues": [],
@@ -4241,15 +4176,6 @@
     },
     {
       "linkedIssues": [],
-      "number": 27062,
-      "reactions": 2,
-      "title": "chore(vdev): run e2e capture finalization in the harness",
-      "unattributedComments": 0,
-      "uniqueCommenters": 1,
-      "updatedAt": "2026-11-25T02:12:40+00:00"
-    },
-    {
-      "linkedIssues": [],
       "number": 27063,
       "reactions": 2,
       "title": "perf(fanout): Reuse send futures across batches",
@@ -4261,10 +4187,10 @@
       "linkedIssues": [],
       "number": 27067,
       "reactions": 2,
-      "title": " feat(reduce): add concurrency option to reduce groups across parallel tasks",
+      "title": "feat(reduce): add concurrency option to reduce groups across parallel tasks",
       "unattributedComments": 0,
       "uniqueCommenters": 1,
-      "updatedAt": "2026-12-01T15:56:01+00:00"
+      "updatedAt": "2026-12-04T15:52:28+00:00"
     },
     {
       "linkedIssues": [],
@@ -4310,7 +4236,7 @@
       "title": "fix(docker_logs): prevent duplicate final logs on reattachment",
       "unattributedComments": 0,
       "uniqueCommenters": 1,
-      "updatedAt": "2026-11-29T04:03:30+00:00"
+      "updatedAt": "2026-12-02T15:33:55+00:00"
     },
     {
       "linkedIssues": [
@@ -4375,7 +4301,7 @@
       "title": "enhancement(kubernetes_logs source): batch pod metadata insertion",
       "unattributedComments": 0,
       "uniqueCommenters": 1,
-      "updatedAt": "2026-11-22T18:08:58+00:00"
+      "updatedAt": "2026-12-02T15:35:39+00:00"
     },
     {
       "linkedIssues": [],
@@ -4487,7 +4413,7 @@
       "title": "fix(buffers): make disk buffer record reads cancel-safe",
       "unattributedComments": 0,
       "uniqueCommenters": 3,
-      "updatedAt": "2026-12-01T06:26:57+00:00"
+      "updatedAt": "2026-12-04T15:41:45+00:00"
     },
     {
       "linkedIssues": [],
@@ -4514,7 +4440,7 @@
       "title": "feat(codecs): convert native OTLP traces when typed-trace is enabled",
       "unattributedComments": 0,
       "uniqueCommenters": 1,
-      "updatedAt": "2026-11-23T21:15:05+00:00"
+      "updatedAt": "2026-12-04T15:39:12+00:00"
     },
     {
       "linkedIssues": [],
@@ -4523,7 +4449,7 @@
       "title": "chore(datadog): map Datadog traces onto the RFC 25329 typed event",
       "unattributedComments": 0,
       "uniqueCommenters": 1,
-      "updatedAt": "2026-11-25T00:53:19+00:00"
+      "updatedAt": "2026-12-02T15:38:01+00:00"
     },
     {
       "linkedIssues": [
@@ -4570,16 +4496,7 @@
       "title": "fix(codecs): decompress gzip/zlib GELF frames on stream transports",
       "unattributedComments": 0,
       "uniqueCommenters": 2,
-      "updatedAt": "2026-12-01T16:49:30+00:00"
-    },
-    {
-      "linkedIssues": [],
-      "number": 27217,
-      "reactions": 2,
-      "title": "chore(dev): compare full records in datadog trace e2e",
-      "unattributedComments": 0,
-      "uniqueCommenters": 1,
-      "updatedAt": "2026-11-26T15:40:42+00:00"
+      "updatedAt": "2026-12-04T15:15:22+00:00"
     },
     {
       "linkedIssues": [
@@ -4599,15 +4516,6 @@
       "unattributedComments": 0,
       "uniqueCommenters": 3,
       "updatedAt": "2026-11-20T15:54:20+00:00"
-    },
-    {
-      "linkedIssues": [],
-      "number": 27228,
-      "reactions": 3,
-      "title": "refactor(amqp, heroku_logs sources): use const field names",
-      "unattributedComments": 0,
-      "uniqueCommenters": 1,
-      "updatedAt": "2026-11-17T15:47:50+00:00"
     },
     {
       "linkedIssues": [
@@ -4635,7 +4543,7 @@
       "title": "feat(socket): add receive_concurrency to UDP source",
       "unattributedComments": 0,
       "uniqueCommenters": 1,
-      "updatedAt": "2026-12-01T13:52:38+00:00"
+      "updatedAt": "2026-12-02T16:50:55+00:00"
     },
     {
       "linkedIssues": [],
@@ -4682,7 +4590,7 @@
       "title": "fix(prometheus_remote_write sink): omit empty label names and values per Prometheus Remote-Write spec",
       "unattributedComments": 0,
       "uniqueCommenters": 2,
-      "updatedAt": "2026-11-28T17:19:19+00:00"
+      "updatedAt": "2026-12-02T15:27:04+00:00"
     },
     {
       "linkedIssues": [],
@@ -4719,7 +4627,7 @@
       "title": "chore(file source): add deterministic simulation testing harness and I/O seams",
       "unattributedComments": 0,
       "uniqueCommenters": 1,
-      "updatedAt": "2026-11-30T14:35:05+00:00"
+      "updatedAt": "2026-12-04T15:15:08+00:00"
     },
     {
       "linkedIssues": [
@@ -4878,7 +4786,7 @@
       "title": "feat(http sink): support OAuth 2.0 client credentials in auth",
       "unattributedComments": 0,
       "uniqueCommenters": 1,
-      "updatedAt": "2026-11-25T19:11:58+00:00"
+      "updatedAt": "2026-12-03T18:18:55+00:00"
     },
     {
       "linkedIssues": [],
@@ -4887,34 +4795,53 @@
       "title": "chore(datadog_metrics sink): name the internal metrics origin service",
       "unattributedComments": 0,
       "uniqueCommenters": 1,
-      "updatedAt": "2026-11-30T20:27:13+00:00"
-    },
-    {
-      "linkedIssues": [],
-      "number": 27314,
-      "reactions": 2,
-      "title": "fix(file source): handle short reads in FileWatcher::is_gzipped",
-      "unattributedComments": 0,
-      "uniqueCommenters": 1,
-      "updatedAt": "2026-11-26T15:39:51+00:00"
+      "updatedAt": "2026-12-01T18:50:33+00:00"
     },
     {
       "linkedIssues": [],
       "number": 27315,
-      "reactions": 1,
+      "reactions": 2,
       "title": "fix(file source): preserve findable state on transient fingerprinting errors",
       "unattributedComments": 0,
       "uniqueCommenters": 1,
-      "updatedAt": "2026-11-26T16:04:11+00:00"
+      "updatedAt": "2026-12-02T18:17:37+00:00"
+    },
+    {
+      "linkedIssues": [
+        {
+          "number": 16743,
+          "reactions": 0,
+          "repository": "vectordotdev/vector",
+          "state": "OPEN",
+          "title": "indefinitely logged warning for 1-line file too large for max_line_bytes",
+          "unattributedComments": 0,
+          "uniqueCommenters": 2
+        },
+        {
+          "number": 21084,
+          "reactions": 8,
+          "repository": "vectordotdev/vector",
+          "state": "OPEN",
+          "title": "File source: wrong offset if line is written without delimiter",
+          "unattributedComments": 0,
+          "uniqueCommenters": 1
+        }
+      ],
+      "number": 27316,
+      "reactions": 2,
+      "title": "fix(file source): preserve line start offset, multi-byte delimiter, and discard state across EOF",
+      "unattributedComments": 0,
+      "uniqueCommenters": 1,
+      "updatedAt": "2026-12-02T17:59:15+00:00"
     },
     {
       "linkedIssues": [],
-      "number": 27321,
-      "reactions": 1,
-      "title": "test(e2e): normalize chunk-inherited _dd.p.tid in datadog trace comparator",
+      "number": 27317,
+      "reactions": 2,
+      "title": "fix(file source): avoid remove_after deleting files with buffered partial lines or oversized discards",
       "unattributedComments": 0,
       "uniqueCommenters": 1,
-      "updatedAt": "2026-11-25T16:02:20+00:00"
+      "updatedAt": "2026-12-02T18:09:28+00:00"
     },
     {
       "linkedIssues": [
@@ -4980,7 +4907,7 @@
       "title": "Implement `threshold_field` in throttle transform",
       "unattributedComments": 0,
       "uniqueCommenters": 1,
-      "updatedAt": "2026-11-30T16:27:29+00:00"
+      "updatedAt": "2026-12-03T15:47:56+00:00"
     },
     {
       "linkedIssues": [
@@ -4999,7 +4926,7 @@
       "title": "Add effective pod CPU and memory requests to Kubernetes logs",
       "unattributedComments": 0,
       "uniqueCommenters": 1,
-      "updatedAt": "2026-11-30T16:29:52+00:00"
+      "updatedAt": "2026-12-03T19:32:12+00:00"
     },
     {
       "linkedIssues": [
@@ -5074,7 +5001,7 @@
       "title": "fix(observability): escape line breaks in text log fields",
       "unattributedComments": 0,
       "uniqueCommenters": 1,
-      "updatedAt": "2026-11-30T08:45:39+00:00"
+      "updatedAt": "2026-12-02T16:07:47+00:00"
     },
     {
       "linkedIssues": [],
@@ -5121,7 +5048,7 @@
       "title": "feat(aws_cloudwatch_logs sink): Implement log_group_class config for CloudWatch Logs sink (#24320).",
       "unattributedComments": 0,
       "uniqueCommenters": 2,
-      "updatedAt": "2026-11-30T20:52:59+00:00"
+      "updatedAt": "2026-12-04T11:06:48+00:00"
     },
     {
       "linkedIssues": [],
@@ -5149,7 +5076,7 @@
       "title": "fix(file source): validate glob patterns on build and extract shared file server helper",
       "unattributedComments": 0,
       "uniqueCommenters": 3,
-      "updatedAt": "2026-11-29T18:10:08+00:00"
+      "updatedAt": "2026-12-02T15:42:29+00:00"
     },
     {
       "linkedIssues": [
@@ -5196,25 +5123,7 @@
       "title": "enhancement(kubernetes_logs source): trim unused fields from cached pods",
       "unattributedComments": 0,
       "uniqueCommenters": 1,
-      "updatedAt": "2026-11-30T02:51:00+00:00"
-    },
-    {
-      "linkedIssues": [],
-      "number": 27366,
-      "reactions": 1,
-      "title": "chore(deps): bump the cargo-major group across 1 directory with 32 updates",
-      "unattributedComments": 0,
-      "uniqueCommenters": 1,
-      "updatedAt": "2026-12-01T18:01:15+00:00"
-    },
-    {
-      "linkedIssues": [],
-      "number": 27372,
-      "reactions": 2,
-      "title": "chore(codecs): avoid deprecated native JSON field construction",
-      "unattributedComments": 0,
-      "uniqueCommenters": 1,
-      "updatedAt": "2026-12-01T17:05:28+00:00"
+      "updatedAt": "2026-12-03T16:03:59+00:00"
     },
     {
       "linkedIssues": [],
@@ -5247,28 +5156,10 @@
       "linkedIssues": [],
       "number": 27380,
       "reactions": 2,
-      "title": "chore(website deps): bump the npm_and_yarn group in /website with 7 updates",
+      "title": "chore(website deps): bump the npm_and_yarn group across 1 directory with 7 updates",
       "unattributedComments": 0,
       "uniqueCommenters": 1,
-      "updatedAt": "2026-12-01T05:16:25+00:00"
-    },
-    {
-      "linkedIssues": [],
-      "number": 27386,
-      "reactions": 2,
-      "title": "fix(observability): Log TCP and UDP peer addresses",
-      "unattributedComments": 0,
-      "uniqueCommenters": 1,
-      "updatedAt": "2026-12-01T17:02:00+00:00"
-    },
-    {
-      "linkedIssues": [],
-      "number": 27387,
-      "reactions": 2,
-      "title": "feat(releasing): add performance changelog category",
-      "unattributedComments": 0,
-      "uniqueCommenters": 1,
-      "updatedAt": "2026-12-01T16:44:31+00:00"
+      "updatedAt": "2026-12-03T02:24:47+00:00"
     },
     {
       "linkedIssues": [],
@@ -5281,12 +5172,252 @@
     },
     {
       "linkedIssues": [],
-      "number": 27392,
-      "reactions": 2,
-      "title": "chore(website deps): bump glob from 14.0.3 to 14.0.7 in /website",
+      "number": 27394,
+      "reactions": 1,
+      "title": "chore(deps): bump the cargo-major group across 1 directory with 33 updates",
+      "unattributedComments": 0,
+      "uniqueCommenters": 2,
+      "updatedAt": "2026-12-03T23:07:13+00:00"
+    },
+    {
+      "linkedIssues": [],
+      "number": 27397,
+      "reactions": 3,
+      "title": "feat(mqtt sink): add opt-in proxy support",
       "unattributedComments": 0,
       "uniqueCommenters": 1,
-      "updatedAt": "2026-12-01T18:06:08+00:00"
+      "updatedAt": "2026-12-01T22:43:13+00:00"
+    },
+    {
+      "linkedIssues": [
+        {
+          "number": 19699,
+          "reactions": 3,
+          "repository": "vectordotdev/vector",
+          "state": "OPEN",
+          "title": "Length-delimited framing actually emitting big-endian length, not little-endian",
+          "unattributedComments": 0,
+          "uniqueCommenters": 0
+        }
+      ],
+      "number": 27398,
+      "reactions": 3,
+      "title": "docs(codecs): fix endianness description for length_delimited framing",
+      "unattributedComments": 0,
+      "uniqueCommenters": 1,
+      "updatedAt": "2026-12-01T20:52:26+00:00"
+    },
+    {
+      "linkedIssues": [],
+      "number": 27403,
+      "reactions": 3,
+      "title": "feat(vector source): allow serving a reloadable TLS acceptor",
+      "unattributedComments": 0,
+      "uniqueCommenters": 3,
+      "updatedAt": "2026-12-04T07:02:25+00:00"
+    },
+    {
+      "linkedIssues": [],
+      "number": 27404,
+      "reactions": 3,
+      "title": "fix(grpc sources): close aged connections with an HTTP/2 GOAWAY",
+      "unattributedComments": 0,
+      "uniqueCommenters": 4,
+      "updatedAt": "2026-12-04T10:09:45+00:00"
+    },
+    {
+      "linkedIssues": [
+        {
+          "number": 22946,
+          "reactions": 10,
+          "repository": "vectordotdev/vector",
+          "state": "OPEN",
+          "title": "Event stuck in buffer and remains unprocessed",
+          "unattributedComments": 0,
+          "uniqueCommenters": 5
+        }
+      ],
+      "number": 27407,
+      "reactions": 3,
+      "title": "fix(buffers): flush disk buffer writes before notifying the reader",
+      "unattributedComments": 0,
+      "uniqueCommenters": 1,
+      "updatedAt": "2026-12-02T13:43:41+00:00"
+    },
+    {
+      "linkedIssues": [],
+      "number": 27408,
+      "reactions": 2,
+      "title": "docs(website): inline 2026 guides, group VRL perf",
+      "unattributedComments": 0,
+      "uniqueCommenters": 2,
+      "updatedAt": "2026-12-03T20:50:48+00:00"
+    },
+    {
+      "linkedIssues": [
+        {
+          "number": 26228,
+          "reactions": 0,
+          "repository": "vectordotdev/vector",
+          "state": "OPEN",
+          "title": "prometheus_remote_write source: skip_nan_values does not cover histogram/summary counts, stale-marker NaN still 400s the whole request",
+          "unattributedComments": 0,
+          "uniqueCommenters": 0
+        }
+      ],
+      "number": 27421,
+      "reactions": 2,
+      "title": "fix(prometheus_remote_write source): skip series with NaN counts when skip_nan_values is on",
+      "unattributedComments": 0,
+      "uniqueCommenters": 1,
+      "updatedAt": "2026-12-02T21:13:22+00:00"
+    },
+    {
+      "linkedIssues": [],
+      "number": 27426,
+      "reactions": 2,
+      "title": "enhancement(observability)!: Extend internal histogram buckets with 5 additional buckets",
+      "unattributedComments": 0,
+      "uniqueCommenters": 1,
+      "updatedAt": "2026-12-03T21:34:59+00:00"
+    },
+    {
+      "linkedIssues": [
+        {
+          "number": 27424,
+          "reactions": 0,
+          "repository": "vectordotdev/vector",
+          "state": "OPEN",
+          "title": "feat(http_server source): reload TLS certificates when the certificate files change",
+          "unattributedComments": 0,
+          "uniqueCommenters": 1
+        }
+      ],
+      "number": 27427,
+      "reactions": 3,
+      "title": "feat(http_server): Reload http_server TLS certificates when files change",
+      "unattributedComments": 0,
+      "uniqueCommenters": 3,
+      "updatedAt": "2026-12-03T18:04:49+00:00"
+    },
+    {
+      "linkedIssues": [
+        {
+          "number": 27384,
+          "reactions": 0,
+          "repository": "vectordotdev/vector",
+          "state": "OPEN",
+          "title": "CONCAT, ARRAY and etc., in MS REDUCE duplicate value if there is a dot in the field name.",
+          "unattributedComments": 0,
+          "uniqueCommenters": 0
+        }
+      ],
+      "number": 27428,
+      "reactions": 3,
+      "title": "fix(reduce transform): apply merge strategy once for fields with dots",
+      "unattributedComments": 0,
+      "uniqueCommenters": 1,
+      "updatedAt": "2026-12-03T15:36:20+00:00"
+    },
+    {
+      "linkedIssues": [],
+      "number": 27434,
+      "reactions": 2,
+      "title": "fix(remap transform): don't panic when a rejected metric edit fails the program",
+      "unattributedComments": 0,
+      "uniqueCommenters": 1,
+      "updatedAt": "2026-12-03T21:25:04+00:00"
+    },
+    {
+      "linkedIssues": [],
+      "number": 27435,
+      "reactions": 2,
+      "title": "fix(topology): Apply fanout control messages while transforms are idle",
+      "unattributedComments": 0,
+      "uniqueCommenters": 1,
+      "updatedAt": "2026-12-03T23:21:23+00:00"
+    },
+    {
+      "linkedIssues": [],
+      "number": 27436,
+      "reactions": 2,
+      "title": "fix(buffers): Wait for data file writes before waking the disk reader",
+      "unattributedComments": 0,
+      "uniqueCommenters": 1,
+      "updatedAt": "2026-12-03T23:25:44+00:00"
+    },
+    {
+      "linkedIssues": [
+        {
+          "number": 27423,
+          "reactions": 0,
+          "repository": "vectordotdev/vector",
+          "state": "OPEN",
+          "title": "checkpoints of deleted files are never expired, and a reused inode resumes from the stale position",
+          "unattributedComments": 0,
+          "uniqueCommenters": 0
+        }
+      ],
+      "number": 27437,
+      "reactions": 2,
+      "title": "fix(file source): don't resume from another file's checkpoint after inode reuse",
+      "unattributedComments": 0,
+      "uniqueCommenters": 2,
+      "updatedAt": "2026-12-04T04:50:01+00:00"
+    },
+    {
+      "linkedIssues": [],
+      "number": 27438,
+      "reactions": 3,
+      "title": "fix(reduce transform): reject invalid group_by paths",
+      "unattributedComments": 0,
+      "uniqueCommenters": 1,
+      "updatedAt": "2026-12-04T02:39:44+00:00"
+    },
+    {
+      "linkedIssues": [],
+      "number": 27439,
+      "reactions": 2,
+      "title": "fix(observability): reuse per-thread allocation stats storage after thread exit",
+      "unattributedComments": 0,
+      "uniqueCommenters": 3,
+      "updatedAt": "2026-12-04T06:50:47+00:00"
+    },
+    {
+      "linkedIssues": [],
+      "number": 27440,
+      "reactions": 3,
+      "title": "enhancement(websocket): add custom headers support for websocket source and sink",
+      "unattributedComments": 0,
+      "uniqueCommenters": 1,
+      "updatedAt": "2026-12-04T15:17:32+00:00"
+    },
+    {
+      "linkedIssues": [],
+      "number": 27441,
+      "reactions": 2,
+      "title": "test(e2e): check datadog trace relay against rfc target and known gaps",
+      "unattributedComments": 0,
+      "uniqueCommenters": 1,
+      "updatedAt": "2026-12-04T12:46:48+00:00"
+    },
+    {
+      "linkedIssues": [],
+      "number": 27443,
+      "reactions": 2,
+      "title": "perf(tls): share one system root certificate store across TLS connectors",
+      "unattributedComments": 0,
+      "uniqueCommenters": 1,
+      "updatedAt": "2026-12-04T16:04:39+00:00"
+    },
+    {
+      "linkedIssues": [],
+      "number": 27446,
+      "reactions": 2,
+      "title": "chore(ci): label website changes as external docs and website",
+      "unattributedComments": 0,
+      "uniqueCommenters": 2,
+      "updatedAt": "2026-12-04T16:02:24+00:00"
     }
   ],
   "repository": "vectordotdev/vector",
