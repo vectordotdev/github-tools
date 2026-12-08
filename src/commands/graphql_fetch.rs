@@ -66,71 +66,8 @@ pub(super) fn request_authenticated(
     query: &str,
     variables: Value,
 ) -> Result<Value> {
-    request_checked(client, config, query, variables, false)
-}
-
-/// Account lookups may return NOT_FOUND for deleted users or bot identities.
-/// All other GraphQL/transport failures remain fatal.
-pub(super) fn request_accounts(client: &Client, config: &Config, query: &str) -> Result<Value> {
-    request_checked(client, config, query, json!({}), true)
-}
-
-fn decode_response(value: Value, allow_missing_accounts: bool) -> Result<Value> {
-    if let Some(errors) = value.get("errors") {
-        ensure!(
-            allow_missing_accounts,
-            "GraphQL response contains errors: {errors}"
-        );
-        let errors = errors
-            .as_array()
-            .filter(|e| !e.is_empty())
-            .context("Invalid GraphQL errors")?;
-        for error in errors {
-            let path = error["path"]
-                .as_array()
-                .context("Missing account error path")?;
-            let alias = path
-                .first()
-                .and_then(Value::as_str)
-                .context("Missing account alias")?;
-            ensure!(
-                error["type"] == "NOT_FOUND"
-                    && path.len() == 1
-                    && alias.starts_with('a')
-                    && alias[1..].parse::<usize>().is_ok()
-                    && value["data"].get(alias).is_some_and(Value::is_null),
-                "GraphQL account lookup failed: {error}"
-            );
-        }
-    }
-    ensure!(value["data"].is_object(), "Missing GraphQL data");
-    Ok(value["data"].clone())
-}
-
-fn request_checked(
-    client: &Client,
-    config: &Config,
-    query: &str,
-    variables: Value,
-    allow_missing_accounts: bool,
-) -> Result<Value> {
     if !config.github_token.is_empty() {
-        if !allow_missing_accounts {
-            return request(client, config, query, variables);
-        }
-        let response = client
-            .post(GRAPHQL_URL)
-            .bearer_auth(&config.github_token)
-            .header("User-Agent", "github-tools")
-            .timeout(Duration::from_secs(60))
-            .json(&json!({"query":query,"variables":variables}))
-            .send()?;
-        ensure!(
-            response.status().is_success(),
-            "GitHub account lookup HTTP error: {}",
-            response.status()
-        );
-        return decode_response(response.json()?, true);
+        return request(client, config, query, variables);
     }
     // Reuse gh authentication without extracting its token.
     let executable = if cfg!(target_os = "macos") && Path::new("/opt/homebrew/bin/gh").exists() {
@@ -138,14 +75,13 @@ fn request_checked(
     } else {
         "gh"
     };
-    request_gh(Command::new(executable), query, variables, allow_missing_accounts)
+    request_gh(Command::new(executable), query, variables)
 }
 
 fn request_gh(
     mut command: Command,
     query: &str,
     variables: Value,
-    allow_missing_accounts: bool,
 ) -> Result<Value> {
     let mut child = command
         .args(["api", "graphql", "--hostname", "github.com", "--input", "-"])
@@ -163,18 +99,11 @@ fn request_gh(
         )?);
     let output = child.wait_with_output()?;
     written?;
-    ensure!(
-        output.status.success() || allow_missing_accounts && !output.stdout.is_empty(),
-        "GitHub request failed: {}",
-        String::from_utf8_lossy(&output.stderr)
-    );
-    let value: Value = serde_json::from_slice(&output.stdout)?;
-    ensure!(
-        output.status.success() || value.get("errors").is_some(),
-        "GitHub request failed: {}",
-        String::from_utf8_lossy(&output.stderr)
-    );
-    decode_response(value, allow_missing_accounts)
+    ensure!(output.status.success(), "GitHub request failed: {}", String::from_utf8_lossy(&output.stderr));
+    let mut value: Value = serde_json::from_slice(&output.stdout)?;
+    ensure!(value.get("errors").is_none(), "GraphQL response contains errors: {}", value["errors"]);
+    ensure!(value["data"].is_object(), "Missing GraphQL data");
+    Ok(value["data"].take())
 }
 
 pub(super) fn connection(mut data: Value, path: &[&str]) -> Result<Value> {
@@ -494,7 +423,7 @@ mod tests {
         let query = "query($after: String) { viewer { login } }";
         let variables = json!({"after":"cursor-with-\"quotes\"\nand-newline"});
         assert_eq!(
-            request_gh(fixture(r#"{"data":{"viewer":{"login":"example"}}}"#, 0), query, variables.clone(), false).unwrap(),
+            request_gh(fixture(r#"{"data":{"viewer":{"login":"example"}}}"#, 0), query, variables.clone()).unwrap(),
             json!({"viewer":{"login":"example"}})
         );
         let saved: Value = serde_json::from_slice(&std::fs::read(&path).unwrap()).unwrap();
@@ -504,21 +433,7 @@ mod tests {
             (r#"{"data":{"viewer":null},"errors":[{"type":"FORBIDDEN"}]}"#, 0),
             ("malformed-json", 0),
         ] {
-            assert!(request_gh(fixture(response, code), query, json!({}), false).is_err());
-        }
-    }
-
-    #[test]
-    fn missing_account_lookups_are_unknown_but_partial_and_transport_errors_still_fail() {
-        let missing = json!({"data":{"a0":null},"errors":[{"type":"NOT_FOUND","path":["a0"]}]});
-        assert!(decode_response(missing.clone(), true).unwrap()["a0"].is_null());
-        assert!(decode_response(missing, false).is_err());
-        for error in [
-            json!({"type":"RATE_LIMITED","path":["a0"]}),
-            json!({"type":"NOT_FOUND","path":["repository"]}),
-            json!({"type":"FORBIDDEN","path":["a0"]}),
-        ] {
-            assert!(decode_response(json!({"data":{"a0":null},"errors":[error]}), true).is_err());
+            assert!(request_gh(fixture(response, code), query, json!({})).is_err());
         }
     }
 

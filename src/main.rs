@@ -24,7 +24,7 @@ struct Cli {
 
 #[derive(Subcommand)]
 enum Command {
-    /// Save compact backlog history from local Git snapshots (no network credentials needed)
+    /// Record current open backlog totals from GitHub
     SaveBacklogHistory {
         #[arg(long)]
         repo: String,
@@ -104,8 +104,10 @@ enum Command {
     FetchAll {
         #[arg(long, help = "Repository, e.g. vectordotdev/vector")]
         repo: String,
-        #[arg(long, help = "Only fetch items updated since this date (ISO, YYYY-MM, or relative: 3m, 1y, 30d)")]
+        #[arg(long, help = "Fetch updates from this date or the earlier published checkpoint")]
         since: Option<String>,
+        #[arg(long, conflicts_with = "since", help = "Resume each source from its published collection with a one-day overlap")]
+        resume: bool,
     },
     /// Build DB + summaries for a repository
     GenerateAll {
@@ -372,8 +374,7 @@ fn main() -> Result<()> {
         }
         Command::FetchIssues { repo, env_file, since } => {
             let config = Config::load_with_optional_token(&Repo::parse(&repo)?, env_file.as_deref())?;
-            fetch_issues::run(&config, since.as_deref())?;
-            save_backlog_history::run(&config)
+            fetch_issues::run(&config, since.as_deref())
         }
         Command::FetchPrInterest { repo, env_file } => {
             let config = Config::load_with_optional_token(&Repo::parse(&repo)?, env_file.as_deref())?;
@@ -385,8 +386,7 @@ fn main() -> Result<()> {
         }
         Command::FetchDiscussions { repo, env_file, since } => {
             let config = Config::load_with_optional_token(&Repo::parse(&repo)?, env_file.as_deref())?;
-            fetch_discussions::run(&config, since.as_deref())?;
-            save_backlog_history::run(&config)
+            fetch_discussions::run(&config, since.as_deref())
         }
         Command::BuildDb { input, repo, env_file } => {
             let config = Config::load(&Repo::parse(&repo)?, env_file.as_deref())?;
@@ -397,7 +397,8 @@ fn main() -> Result<()> {
             fetch_automated_review_stats::run(&config, bot_login.as_deref(), since.as_deref(), full_refresh)
         }
         Command::Compact { dir } => compact::run(&dir),
-        Command::FetchAll { repo, since } => workflows::fetch_all(&repo, since.as_deref()),
+        Command::FetchAll { repo, resume: true, .. } => workflows::resume_weekly(&repo),
+        Command::FetchAll { repo, since, .. } => workflows::fetch_all(&repo, since.as_deref()),
         Command::GenerateAll { repo, start } => workflows::generate_all(&repo, start.as_deref()),
         Command::GenerateCharts { repo, input_dir, output_dir, start } => {
             generate_charts::run(&input_dir, &repo, &output_dir, start.as_deref())

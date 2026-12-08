@@ -7,13 +7,9 @@ use crate::config::Config;
 use anyhow::{Context, Result, ensure};
 use chrono::{DateTime, Utc};
 use reqwest::blocking::Client;
-use serde::Serialize;
+use serde::{Deserialize, Serialize};
 use serde_json::{Value, json};
-use std::{
-    collections::{BTreeMap, HashMap, HashSet},
-    path::Path,
-    process::Command,
-};
+use std::{collections::HashSet, path::Path};
 
 const ACCESS: &str = r#"query($owner:String!,$name:String!,$after:String){repository(owner:$owner,name:$name){
   collaborators(first:100,after:$after,affiliation:ALL){edges{permission node{id login}} pageInfo{hasNextPage endCursor}}
@@ -22,7 +18,7 @@ const PRS: &str = r#"query($owner:String!,$name:String!,$after:String){repositor
   pullRequests(first:100,after:$after,states:OPEN){nodes{id number isDraft author{__typename login}} pageInfo{hasNextPage endCursor}}
 }}"#;
 
-#[derive(Clone, Debug, Default, Serialize, PartialEq)]
+#[derive(Clone, Debug, Default, Deserialize, Serialize, PartialEq)]
 #[serde(rename_all = "camelCase")]
 struct Counts {
     team: usize,
@@ -30,15 +26,17 @@ struct Counts {
     bots: usize,
     unknown: usize,
 }
-#[derive(Serialize)]
+#[derive(Deserialize, Serialize)]
 #[serde(rename_all = "camelCase")]
 struct Point {
     date: String,
+    #[serde(default)]
+    classified_at: Option<String>,
     source_revision: Option<String>,
     counts: Option<Counts>,
     reason: Option<String>,
 }
-#[derive(Serialize)]
+#[derive(Deserialize, Serialize)]
 #[serde(rename_all = "camelCase")]
 struct Snapshot {
     schema_version: u8,
@@ -46,17 +44,6 @@ struct Snapshot {
     classified_at: String,
     points: Vec<Point>,
 }
-#[derive(Clone, Debug)]
-struct Saved {
-    date: String,
-    revision: String,
-    authors: Option<Vec<Value>>,
-}
-struct SavedYear {
-    authors: Vec<Value>,
-    numbers: Vec<u64>,
-}
-
 fn variables(config: &Config, after: Option<&str>) -> Value {
     json!({"owner": config.org, "name": config.repo, "after": after})
 }
@@ -108,110 +95,7 @@ fn count(authors: &[Value], team: &HashSet<String>) -> Result<Counts> {
     Ok(counts)
 }
 
-fn git(args: &[&str]) -> Result<Vec<u8>> {
-    let output = Command::new("git").args(args).output()?;
-    ensure!(
-        output.status.success(),
-        "Could not read saved history: {}",
-        String::from_utf8_lossy(&output.stderr)
-    );
-    Ok(output.stdout)
-}
-fn saved_authors(value: &Value) -> Result<Vec<Value>> {
-    let mut authors = Vec::new();
-    let mut numbers = HashSet::new();
-    for row in value.as_array().context("Invalid saved year")? {
-        let number = row["number"]
-            .as_u64()
-            .filter(|n| *n > 0)
-            .context("Invalid saved number")?;
-        ensure!(numbers.insert(number), "Duplicate saved number");
-        ensure!(
-            [Some("open"), Some("closed")].contains(&row["state"].as_str()),
-            "Invalid saved state"
-        );
-        if row["state"] != "open" || row.get("pull_request").is_none() {
-            continue;
-        }
-        if row["draft"]
-            .as_bool()
-            .context("Missing saved draft status")?
-        {
-            continue;
-        }
-        authors.push(row.get("user").cloned().unwrap_or(Value::Null));
-    }
-    Ok(authors)
-}
-fn history(path: &str, config: &Config) -> Result<Vec<Saved>> {
-    let revisions = super::save_backlog_history::issue_revisions(config)?;
-    let mut cache: HashMap<String, Option<SavedYear>> = HashMap::new();
-    let mut days = BTreeMap::new();
-    for (sha, date) in revisions {
-        let at = DateTime::parse_from_rfc3339(&date)?
-            .with_timezone(&Utc)
-            .to_rfc3339();
-        if days
-            .get(&at[..10])
-            .is_some_and(|saved: &Saved| saved.date >= at)
-        {
-            continue;
-        }
-        let tree = String::from_utf8(git(&["ls-tree", "-r", &sha, "--", path])?)?;
-        let mut all = Vec::new();
-        let mut complete = false;
-        let mut numbers = HashSet::new();
-        for entry in tree.lines() {
-            let (meta, file) = entry.split_once('\t').context("Invalid saved tree")?;
-            if !file.ends_with(".json") {
-                continue;
-            }
-            let blob = meta.split_whitespace().nth(2).context("Missing blob ID")?;
-            if !cache.contains_key(blob) {
-                let value: Value = serde_json::from_slice(&git(&["cat-file", "blob", blob])?)?;
-                // Invalid/incomplete saves remain gaps, never partial smaller totals.
-                let parsed = saved_authors(&value).ok().map(|authors| {
-                    let numbers = value
-                        .as_array()
-                        .unwrap()
-                        .iter()
-                        .map(|row| row["number"].as_u64().unwrap())
-                        .collect();
-                    SavedYear { authors, numbers }
-                });
-                cache.insert(blob.to_owned(), parsed);
-            }
-            let Some(year) = &cache[blob] else {
-                all.clear();
-                complete = false;
-                break;
-            };
-            // Year partitions must not duplicate records, including closed records.
-            if year.numbers.iter().any(|number| !numbers.insert(*number)) {
-                all.clear();
-                complete = false;
-                break;
-            }
-            all.extend(year.authors.iter().cloned());
-            complete = true;
-        }
-        days.insert(
-            at[..10].to_owned(),
-            Saved {
-                date: at,
-                revision: sha.to_owned(),
-                authors: complete.then_some(all),
-            },
-        );
-    }
-    Ok(days.into_values().collect())
-}
-
-fn collect(
-    config: &Config,
-    saved: &[Saved],
-    mut fetch: impl FnMut(&str, Value) -> Result<Value>,
-) -> Result<Snapshot> {
+fn collect(config: &Config, mut fetch: impl FnMut(&str, Value) -> Result<Value>) -> Result<Counts> {
     // A permission/pagination failure aborts before any output is replaced.
     let team = access(config, &mut fetch)?;
     let prs = graphql_fetch::paginate(
@@ -225,141 +109,66 @@ fn collect(
         },
         Ok,
     )?;
-    let mut current = Vec::new();
-    let mut actors = HashMap::new();
+    let mut authors = Vec::new();
     for pr in prs {
-        let author = graphql_fetch::required(&pr, "author")?.clone();
-        if let Some(login) = author["login"].as_str() {
-            actors.insert(login.to_lowercase(), author.clone());
-        }
         if !pr["isDraft"].as_bool().context("Invalid draft status")? {
-            current.push(author);
+            authors.push(graphql_fetch::required(&pr, "author")?.clone());
         }
     }
-    // Old saves only contain logins. Resolve their account types rather than
-    // guessing that every historical login represents a human.
-    let logins = saved
-        .iter()
-        .filter_map(|s| s.authors.as_ref())
-        .flatten()
-        .filter_map(|a| a["login"].as_str())
-        .map(str::to_lowercase)
-        .filter(|login| !actors.contains_key(login))
-        .collect::<std::collections::BTreeSet<_>>();
-    let logins = logins.into_iter().collect::<Vec<_>>();
-    for batch in logins.chunks(30) {
-        let fields = batch
-            .iter()
-            .enumerate()
-            .map(|(i, login)| {
-                Ok(format!(
-                    "a{i}:repositoryOwner(login:{}){{__typename login}}",
-                    serde_json::to_string(login)?
-                ))
-            })
-            .collect::<Result<Vec<_>>>()?
-            .join(" ");
-        let result = fetch(&format!("query{{{fields}}}"), json!({}))?;
-        for (i, login) in batch.iter().enumerate() {
-            let value = result
-                .get(format!("a{i}"))
-                .context("Missing historical account lookup")?
-                .clone();
-            // A bot login can also name an organization, such as dependabot.
-            // Neither owner lookup replaces the known bot identity in saved PRs.
-            let value = if (value.is_null() || value["__typename"] == "Organization")
-                && (login.ends_with("[bot]")
-                    || [
-                        "dependabot",
-                        "dependabot-preview",
-                        "renovate",
-                        "github-actions",
-                    ]
-                    .contains(&login.as_str()))
-            {
-                json!({"__typename":"Bot","login":login})
-            } else {
-                value
-            };
-            actors.insert(login.clone(), value);
-        }
-    }
-    let classified_at = Utc::now().to_rfc3339();
-    let mut points = Vec::new();
-    for saved in saved {
-        let counts = saved
-            .authors
-            .as_ref()
-            .map(|authors| {
-                let resolved = authors
-                    .iter()
-                    .map(|a| {
-                        a["login"]
-                            .as_str()
-                            .and_then(|l| actors.get(&l.to_lowercase()))
-                            .cloned()
-                            .unwrap_or(Value::Null)
-                    })
-                    .collect::<Vec<_>>();
-                count(&resolved, &team)
-            })
-            .transpose()?;
-        points.push(Point {
-            date: saved.date.clone(),
-            source_revision: Some(saved.revision.clone()),
-            reason: counts
-                .is_none()
-                .then(|| "Incomplete saved PR snapshot".to_owned()),
-            counts,
+    count(&authors, &team)
+}
+
+fn record(directory: &Path, repository: &str, at: DateTime<Utc>, counts: Counts) -> Result<()> {
+    let date = at.to_rfc3339();
+    snapshots::update_latest(directory, |prior: Option<Snapshot>| {
+        let mut snapshot = prior.unwrap_or_else(|| Snapshot {
+            schema_version: 2,
+            repository: repository.to_owned(),
+            classified_at: date.clone(),
+            points: Vec::new(),
         });
-    }
-    // The live scan supersedes the older saved point on the same UTC day.
-    points.retain(|p| p.date[..10] != classified_at[..10]);
-    points.push(Point {
-        date: classified_at.clone(),
-        source_revision: None,
-        counts: Some(count(&current, &team)?),
-        reason: None,
-    });
-    Ok(Snapshot {
-        schema_version: 1,
-        repository: format!("{}/{}", config.org, config.repo),
-        classified_at,
-        points,
+        ensure!(
+            snapshot.repository == repository && matches!(snapshot.schema_version, 1 | 2),
+            "Unexpected contributor history"
+        );
+        if snapshot.schema_version == 1 {
+            // Every point in the legacy export used this one permission check.
+            for point in &mut snapshot.points {
+                point.classified_at = Some(snapshot.classified_at.clone());
+            }
+        }
+        snapshots::upsert_day(
+            &mut snapshot.points,
+            Point {
+                date: date.clone(),
+                classified_at: Some(date),
+                source_revision: None,
+                counts: Some(counts),
+                reason: None,
+            },
+            |p| &p.date,
+            |p| p.counts.is_some(),
+        )?;
+        snapshot.classified_at = at.max(snapshot.classified_at.parse()?).to_rfc3339();
+        snapshot.schema_version = 2;
+        Ok(snapshot)
     })
 }
 
 pub fn run(config: &Config) -> Result<()> {
-    let root = Path::new("data").join(format!("{}_{}", config.org, config.repo));
-    let saved = history(
-        root.join("issues").to_str().context("Invalid data path")?,
-        config,
-    )?;
     let client = Client::new();
-    let snapshot = collect(config, &saved, |q, v| {
-        if q.starts_with("query{") {
-            graphql_fetch::request_accounts(&client, config, q)
-        } else {
-            graphql_fetch::request_authenticated(&client, config, q, v)
-        }
+    let counts = collect(config, |q, v| {
+        graphql_fetch::request_authenticated(&client, config, q, v)
     })?;
-    let directory = root.join("pr-contributors");
-    snapshots::save_latest(&directory, &snapshot)?;
-    let counts = snapshot
-        .points
-        .last()
-        .and_then(|p| p.counts.as_ref())
-        .context("Missing current counts")?;
-    println!(
-        "{}: {} team, {} community, {} bots, {} unknown; {} saved dates",
-        snapshot.repository,
-        counts.team,
-        counts.community,
-        counts.bots,
-        counts.unknown,
-        snapshot.points.len()
-    );
-    Ok(())
+    let directory = Path::new("data")
+        .join(format!("{}_{}", config.org, config.repo))
+        .join("pr-contributors");
+    record(
+        &directory,
+        &format!("{}/{}", config.org, config.repo),
+        Utc::now(),
+        counts,
+    )
 }
 
 #[cfg(test)]
@@ -394,33 +203,9 @@ mod tests {
         );
     }
     #[test]
-    fn saved_counts_exclude_closed_issues_and_drafts_and_reject_incomplete_saves() {
-        let rows = json!([
-            {"number":1,"state":"open","user":{"login":"issue"}},
-            {"number":2,"state":"closed","pull_request":{},"draft":false},
-            {"number":3,"state":"open","pull_request":{},"draft":true},
-            {"number":4,"state":"open","pull_request":{},"draft":false,"user":{"login":"visitor"}}
-        ]);
-        assert_eq!(
-            saved_authors(&rows).unwrap(),
-            vec![json!({"login":"visitor"})]
-        );
-        let mut broken = rows.clone();
-        broken[3].as_object_mut().unwrap().remove("draft");
-        assert!(saved_authors(&broken).is_err());
-        broken = rows.clone();
-        broken[3]["number"] = json!(1);
-        assert!(saved_authors(&broken).is_err());
-    }
-    #[test]
-    fn follows_access_and_pr_pages_and_preserves_gaps() {
-        let saved = vec![Saved {
-            date: "2026-01-01T00:00:00Z".to_owned(),
-            revision: "a".repeat(40),
-            authors: None,
-        }];
+    fn follows_access_and_pr_pages() {
         let mut calls = 0;
-        let result=collect(&config(),&saved,|q,v| {
+        let result=collect(&config(),|q,v| {
             calls+=1;
             if q.contains("collaborators") {
                 let (login,permission,next)=if v["after"].is_null(){("writer","WRITE",Some("next"))}else{("reader","READ",None)};
@@ -431,15 +216,13 @@ mod tests {
             }
         }).unwrap();
         assert_eq!(calls, 4);
-        assert!(result.points[0].counts.is_none());
         assert_eq!(
-            result.points[1].counts,
-            Some(Counts {
+            result,
+            Counts {
                 team: 1,
                 community: 1,
-                bots: 0,
-                unknown: 0
-            })
+                ..Counts::default()
+            }
         );
         let output = sorted_json(&result).unwrap();
         assert!(!output.contains("writer"));
@@ -457,69 +240,31 @@ mod tests {
     }
 
     #[test]
-    fn historical_bot_identity_survives_a_same_named_organization_lookup() {
-        let saved = vec![Saved {
-            date: "2026-01-01T00:00:00Z".to_owned(),
-            revision: "a".repeat(40),
-            authors: Some(vec![
-                json!({"login":"dependabot"}),
-                json!({"login":"example-org"}),
-                Value::Null,
-            ]),
-        }];
-        let result = collect(&config(), &saved, |q, _| {
-            if q.contains("collaborators") {
-                Ok(json!({"repository":{"collaborators":{"edges":[],"pageInfo":{"hasNextPage":false,"endCursor":null}}}}))
-            } else if q.contains("pullRequests") {
-                Ok(json!({"repository":{"pullRequests":page(vec![],None)}}))
-            } else {
-                assert!(q.contains("repositoryOwner(login:\"dependabot\")"));
-                Ok(json!({
-                    "a0":{"__typename":"Organization","login":"dependabot"},
-                    "a1":{"__typename":"Organization","login":"example-org"}
-                }))
-            }
-        }).unwrap();
-        assert_eq!(
-            result.points[0].counts,
-            Some(Counts { team: 0, community: 0, bots: 1, unknown: 2 })
-        );
-    }
-
-    #[test]
-    fn resolves_old_account_types_and_applies_current_access_without_filling_missing_authors() {
-        let saved = vec![Saved {
-            date: "2026-01-01T00:00:00Z".to_owned(),
-            revision: "a".repeat(40),
-            authors: Some(vec![
-                json!({"login":"writer"}),
-                json!({"login":"ghost"}),
-                json!({"login":"dependabot[bot]"}),
-                Value::Null,
-            ]),
-        }];
-        let result = collect(&config(), &saved, |q, _| {
-            if q.contains("collaborators") {
-                Ok(json!({"repository":{"collaborators":{"edges":[{"node":{"id":"1","login":"writer"},"permission":"MAINTAIN"}],"pageInfo":{"hasNextPage":false,"endCursor":null}}}}))
-            } else if q.contains("pullRequests") {
-                Ok(json!({"repository":{"pullRequests":page(vec![],None)}}))
-            } else {
-                assert!(q.contains("repositoryOwner"));
-                Ok(json!({"a0":null,"a1":null,"a2":human("Writer")}))
-            }
-        }).unwrap();
-        assert_eq!(
-            result.points[0].counts,
-            Some(Counts {
-                team: 1,
-                community: 0,
-                bots: 1,
-                unknown: 2
-            })
-        );
-        assert_eq!(
-            result.points.last().unwrap().counts,
-            Some(Counts::default())
-        );
+    fn later_permissions_do_not_reclassify_a_previous_date() {
+        use graphql_fetch::test_support::TempDir;
+        let dir = TempDir::new();
+        let path = dir.path().join("latest.json");
+        let at = "2020-12-04T10:00:00Z";
+        let previous = json!({"schemaVersion":1,"repository":"o/r","classifiedAt":at,"points":[
+            {"date":"2020-11-27T12:00:00Z","reason":null,"sourceRevision":"a".repeat(40),"counts":{"team":2,"community":0,"bots":0,"unknown":0}},
+            {"date":at,"reason":null,"sourceRevision":null,"counts":{"team":2,"community":0,"bots":0,"unknown":0}}]});
+        std::fs::write(&path, previous.to_string()).unwrap();
+        for (date, team) in [("2020-12-18T10:00:00Z", 5), ("2020-12-18T11:00:00Z", 4)] {
+            record(
+                dir.path(),
+                "o/r",
+                date.parse().unwrap(),
+                Counts {
+                    team,
+                    ..Counts::default()
+                },
+            )
+            .unwrap();
+        }
+        let updated: Snapshot = serde_json::from_slice(&std::fs::read(path).unwrap()).unwrap();
+        assert_eq!(updated.points.len(), 3);
+        assert_eq!(updated.points[0].classified_at.as_deref(), Some(at));
+        assert_eq!(updated.points[1].counts.as_ref().unwrap().team, 2);
+        assert_eq!(updated.points[2].counts.as_ref().unwrap().team, 4);
     }
 }

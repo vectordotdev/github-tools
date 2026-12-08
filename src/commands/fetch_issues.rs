@@ -127,13 +127,15 @@ pub fn run(config: &Config, since: Option<&str>) -> Result<()> {
 }
 
 pub fn run_with_client(client: &Client, config: &Config, since: Option<&str>) -> Result<()> {
-    let out_dir = Path::new("data")
-        .join(format!("{}_{}", config.org, config.repo))
-        .join("issues");
-    run_with_request(config, since, &out_dir, |query, variables| {
-        graphql_fetch::request_authenticated(client, config, query, variables)
-    })?;
-    super::save_backlog_history::record_collection(config, "issues", since)
+    collect_with_client(client, config, since, false)
+}
+
+pub(super) fn collect_with_client(client: &Client, config: &Config, since: Option<&str>, resume: bool) -> Result<()> {
+    super::collection_metadata::collect(config, "issues", since, resume, |since, directory| {
+        run_with_request(config, since, directory, |query, variables| {
+            graphql_fetch::request_authenticated(client, config, query, variables)
+        })
+    })
 }
 
 fn run_with_request(
@@ -297,7 +299,7 @@ fn write_year_bucketed(
         // Merge: existing items keyed by number; fresh fetch wins for duplicates.
         let mut by_number: std::collections::HashMap<u64, Value> = if path.exists() {
             let json = fs::read_to_string(&path)?;
-            let existing: Vec<Value> = serde_json::from_str(&json).unwrap_or_default();
+            let existing: Vec<Value> = serde_json::from_str(&json).with_context(|| format!("Invalid saved partition {}", path.display()))?;
             existing
                 .into_iter()
                 .filter_map(|v| v["number"].as_u64().map(|n| (n, v)))
