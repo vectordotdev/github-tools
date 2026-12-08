@@ -20,15 +20,21 @@ fn dockerhub_vector_dev_repo() -> String {
 
 /// Fetches issues and discussions for a single repo.
 pub fn fetch_all(repo_str: &str, since: Option<&str>) -> Result<()> {
-    let repo = Repo::parse(repo_str)?;
-    let config = Config::for_repo(&repo);
-    fetch_all_with_config(&config, since)
+    let config = Config::for_repo(&Repo::parse(repo_str)?);
+    fetch_all_with_config(&config, since, false)
 }
 
-fn fetch_all_with_config(config: &Config, since: Option<&str>) -> Result<()> {
+pub fn resume_weekly(repo_str: &str) -> Result<()> {
+    let repo = Repo::parse(repo_str)?;
+    let config = Config::for_repo(&repo);
+    fetch_all_with_config(&config, None, true)
+}
+
+fn fetch_all_with_config(config: &Config, since: Option<&str>, resume: bool) -> Result<()> {
     let client = Client::new();
-    fetch_issues::run_with_client(&client, config, since)?;
-    fetch_discussions::run_with_client(&client, config, since)?;
+    let resume = resume || since.is_some();
+    fetch_issues::collect_with_client(&client, config, since, resume)?;
+    fetch_discussions::collect_with_client(&client, config, since, resume)?;
     save_backlog_history::run(config)?;
     fetch_issue_interest::run(config)?;
     fetch_pr_interest::run(config)?;
@@ -41,7 +47,7 @@ fn fetch_all_with_config(config: &Config, since: Option<&str>) -> Result<()> {
 pub fn sync_metrics(config: &Config, options: push_metrics::MetricsOptions<'_>) -> Result<()> {
     println!("=== Fetching {}/{} ===", config.org, config.repo);
     println!("Fetching a complete temporary snapshot; data will not be committed or pushed.");
-    fetch_all_with_config(config, None)?;
+    fetch_all_with_config(config, None, false)?;
 
     println!("\n=== Rebuilding local database ===");
     build_repo_db(config)?;

@@ -84,7 +84,7 @@ Fetch:
   fetch-pr-interest     Snapshot PR interest including linked closing issues
   fetch-first-review  Snapshot open PRs awaiting a first human review
   fetch-pr-contributors  Snapshot Team & Community PR backlog
-  save-backlog-history  Export compact Outstanding history from local Git
+  save-backlog-history  Record current Outstanding counts from GitHub
   fetch-labels       Fetch all labels for a repository
 
 Pipeline:
@@ -169,7 +169,7 @@ planned item; renaming requires permission to edit repository labels.
 
 ```shell
 for repo in vectordotdev/vector vectordotdev/vrl quickwit-oss/quickwit quickwit-oss/tantivy; do
-  github-tools fetch-all --repo "$repo"
+  github-tools fetch-all --repo "$repo" --resume
 done
 ```
 
@@ -178,7 +178,9 @@ Fetches merge directly into the committed snapshot layout:
 - Issues/PRs: `data/{owner}_{repo}/issues/{year}.json`
 - Discussions: `data/{owner}_{repo}/discussions/{year}.json`
 
-Use `--since 30d` (or another ISO/relative value) for an incremental refresh. Fresh records replace matching record numbers, while older snapshot data is retained.
+Start from an up-to-date published checkout. Weekly `fetch-all --resume` reads the issue/PR and discussion checkpoints separately from the common ancestor of the checkout and `origin/main`. Each source starts one day before its last covered scan. A skipped week therefore widens the next fetch. A missing checkpoint or a year-file set that differs from its published checkpoint triggers a full scan. `fetch-all --since 30d` also covers any earlier checkpoint. With neither flag, `fetch-all` does a full scan.
+
+The standalone fetch commands honor their explicit cutoff. A narrow manual scan can refresh individual records while leaving the continuous-coverage checkpoint at its earlier date. Successful detailed collections record their scan start, completion, coverage checkpoint and the exact Git blob IDs for their saved year files. Publish the metadata and its year files together. Fresh records replace matching numbers while older records are retained.
 All saved JSON uses alphabetical object keys, including nested objects, so response key order cannot create diffs. Array order is unchanged.
 
 Issue/PR and discussion fetches reject HTTP or GraphQL failures, malformed API records, and invalid or repeated pagination cursors. Each command completes its requested pages, including all issue/PR label pages, before writing its snapshots. Issues use the API’s `since` filter. PRs and discussions traverse every page in creation order and apply the timestamp cutoff locally; the API’s update ordering does not consistently match its exposed timestamps. `fetch-all` still runs and saves its collectors sequentially.
@@ -442,52 +444,15 @@ counts; drafts are excluded. Access and pagination failures preserve the prior
 file. Authentication uses `GITHUB_TOKEN` or existing `gh` credentials and must
 permit reading the target repository's collaborators.
 
-The collector also counts open, non-draft PRs at up to 100 real path-affecting
-Git revisions of the saved issue/PR year files, retaining the latest save per UTC
-day. **Current permissions are applied to every saved date**; these are not
-historical employment or permission records. Account types missing from old
-snapshots are resolved from GitHub; unresolved identities stay unknown.
-Incomplete draft states or duplicate records produce explicit gaps, not partial
-counts. The collection adds a current live point and saves only aggregate counts,
-source revisions and dates, never the collaborator roster or individual access.
-A full local Git history supplies the complete available context; a shallow
-checkout can only include its available revisions.
+Each successful collection records a dated observation using the permissions checked that day. The observation date is also the permission-check date. Later runs retain earlier days’ counts. Missing weeks stay empty and a successful same-day rerun replaces that day's observation.
 
-`fetch-all` refreshes this snapshot regardless of its `--since` option. The command
-does not change permissions, PRs, or repository settings.
+### Outstanding history
 
-### Compact Outstanding history
+`save-backlog-history --repo owner/name` records three counts from GitHub in `data/owner_name/backlog-history/latest.json`. It reads the open issue count, paginates open PRs to exclude drafts, and counts open unanswered discussions in Q&A. The open PR total includes bots and awaiting-author work. The command uses an explicit token or existing `gh` authentication.
 
-`save-backlog-history --repo owner/name` writes
-`data/owner_name/backlog-history/latest.json` without GitHub credentials. It
-materializes Issues, non-draft PRs (including bots and awaiting-author work), and
-open unanswered Q&A counts from up to 100 source revisions per collection.
-A full Git checkout is required. All year partitions are included; malformed
-records, duplicates, or missing draft/answer state remain explicit gaps. Zero is
-preserved. The exporter finishes all reads before atomically replacing the file.
-Uncommitted raw changes without matching collection metadata are rejected.
+`fetch-all` runs this collector once. Individual issue and discussion refreshes update their own year files and collection metadata. Current backlog counts have their own observation times and can differ from the retained year files, for example when an old open record disappears from GitHub.
 
-Historical dates have `dateBasis: saved`: they identify when a state was saved,
-not when GitHub was fully collected. Semantically identical JSON is ignored, so
-key sorting or whitespace cannot create a fresh observation. The latest point
-per UTC day is retained, including unavailable totals. Real changes with equal
-totals remain separate observations. No daily points or past states are inferred
-from creation/closure dates.
-
-Successful issue/PR and discussion fetches now write aggregate-only collection
-metadata in `collection-metadata/`: completion time, full/incremental coverage,
-and a fingerprint of the saved year contents. Only a matching fingerprint can
-supply `dateBasis: collected`. A full scan still uses the existing upsert rules;
-records no longer visible in GitHub may remain in the saved files. An incremental
-scan is not proof that every older record was refreshed. Old dates are never
-retroactively promoted to collection dates. Standalone fetch commands and
-`fetch-all` refresh the rollup after saving their source data. A failed collector
-does not update its metadata or the rollup.
-
-The contributor collector shares the same historical observation selection,
-removing formatting-only dates on its next successful refresh. Its current
-permission classification and live PR point retain their existing definitions.
-The compact history adds no author list or per-person access data.
+History begins with the first v2 measurement. Each point contains its collection timestamp, total and any unavailable reason. Each series keeps one observation per UTC day. A failed series records an unavailable result and makes the command exit unsuccessfully. Successful siblings survive retries, including a measured zero. A missed run leaves a gap. The next successful run adds observations on its actual dates.
 
 ### PR interest snapshots
 

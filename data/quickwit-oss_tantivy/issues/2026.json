@@ -1004,6 +1004,22 @@
     }
   },
   {
+    "closed_at": "2026-03-24T01:02:30Z",
+    "created_at": "2026-03-18T04:09:54Z",
+    "draft": false,
+    "id": 3412732372,
+    "issue_type": null,
+    "labels": [],
+    "number": 2854,
+    "pull_request": {},
+    "state": "closed",
+    "title": "fix: deduplicate doc counts in term aggregation for multi-valued fields",
+    "updated_at": "2026-03-24T01:02:30Z",
+    "user": {
+      "login": "nuri-yoo"
+    }
+  },
+  {
     "closed_at": "2026-03-26T12:26:15Z",
     "created_at": "2026-03-18T12:19:51Z",
     "id": 4094773064,
@@ -1466,6 +1482,22 @@
     "updated_at": "2026-04-07T08:33:19Z",
     "user": {
       "login": "fulmicoton-dd"
+    }
+  },
+  {
+    "closed_at": "2026-04-04T17:49:05Z",
+    "created_at": "2026-04-03T18:25:10Z",
+    "draft": false,
+    "id": 3487134700,
+    "issue_type": null,
+    "labels": [],
+    "number": 2881,
+    "pull_request": {},
+    "state": "closed",
+    "title": "Use BinaryHeap for score-based top-K collection",
+    "updated_at": "2026-05-29T23:43:02Z",
+    "user": {
+      "login": "nuri-yoo"
     }
   },
   {
@@ -5040,7 +5072,7 @@
     "title": "fix(query-grammar): handle set_field(None) on Exists without panic",
     "updated_at": "2026-11-23T13:16:11Z",
     "user": {
-      "login": "puretechteam"
+      "login": "luciertanner"
     }
   },
   {
@@ -7628,7 +7660,7 @@
     }
   },
   {
-    "closed_at": null,
+    "closed_at": "2026-12-06T06:29:07Z",
     "created_at": "2026-10-28T15:49:52Z",
     "draft": false,
     "id": 5053437920,
@@ -7636,15 +7668,15 @@
     "labels": [],
     "number": 3224,
     "pull_request": {},
-    "state": "open",
+    "state": "closed",
     "title": "Choose Boolean unions by estimated match density",
-    "updated_at": "2026-11-04T06:57:16Z",
+    "updated_at": "2026-12-06T06:29:07Z",
     "user": {
       "login": "PSeitz"
     }
   },
   {
-    "closed_at": null,
+    "closed_at": "2026-12-07T15:27:54Z",
     "created_at": "2026-10-29T15:56:32Z",
     "draft": false,
     "id": 5071315197,
@@ -7652,9 +7684,9 @@
     "labels": [],
     "number": 3225,
     "pull_request": {},
-    "state": "open",
+    "state": "closed",
     "title": "Memoize jitexpr value sources per input term ord",
-    "updated_at": "2026-12-04T15:59:05Z",
+    "updated_at": "2026-12-07T15:27:57Z",
     "user": {
       "login": "Mallets"
     }
@@ -7686,7 +7718,7 @@
     "pull_request": {},
     "state": "open",
     "title": "Skip docs missing a required input in jitexpr value sources",
-    "updated_at": "2026-11-30T13:26:03Z",
+    "updated_at": "2026-12-07T15:27:56Z",
     "user": {
       "login": "Mallets"
     }
@@ -8495,7 +8527,7 @@
     "pull_request": {},
     "state": "open",
     "title": "Sync directory after writing `meta.json` in `save_metas`",
-    "updated_at": "2026-11-21T12:26:32Z",
+    "updated_at": "2026-12-05T21:50:17Z",
     "user": {
       "login": "hcrosse"
     }
@@ -8961,8 +8993,8 @@
     "number": 3304,
     "pull_request": {},
     "state": "open",
-    "title": "Decode posting blocks directly into bitset windows",
-    "updated_at": "2026-12-01T03:45:56Z",
+    "title": "Faster Unions: Density optimizations",
+    "updated_at": "2026-12-07T15:31:28Z",
     "user": {
       "login": "PSeitz"
     }
@@ -9200,7 +9232,7 @@
     "pull_request": {},
     "state": "open",
     "title": "Add FileSlice::covering_slice",
-    "updated_at": "2026-12-03T16:56:50Z",
+    "updated_at": "2026-12-07T20:07:11Z",
     "user": {
       "login": "fulmicoton"
     }
@@ -9279,6 +9311,182 @@
     "updated_at": "2026-12-04T09:59:28Z",
     "user": {
       "login": "stuartcrobinson"
+    }
+  },
+  {
+    "closed_at": null,
+    "created_at": "2026-12-04T20:28:33Z",
+    "draft": false,
+    "id": 5653841766,
+    "issue_type": null,
+    "labels": [],
+    "number": 3325,
+    "pull_request": {},
+    "state": "open",
+    "title": "Fetch documents block by block in the async doc store API",
+    "updated_at": "2026-12-04T20:57:56Z",
+    "user": {
+      "login": "rdettai-sk"
+    }
+  },
+  {
+    "closed_at": null,
+    "created_at": "2026-12-05T19:21:23Z",
+    "draft": true,
+    "id": 5666824407,
+    "issue_type": null,
+    "labels": [],
+    "number": 3326,
+    "pull_request": {},
+    "state": "open",
+    "title": "perf(sstable): release shortened boundary key capacity",
+    "updated_at": "2026-12-05T19:21:23Z",
+    "user": {
+      "login": "NginxL"
+    }
+  },
+  {
+    "closed_at": null,
+    "created_at": "2026-12-06T03:01:13Z",
+    "draft": false,
+    "id": 5670848964,
+    "issue_type": null,
+    "labels": [],
+    "number": 3327,
+    "pull_request": {},
+    "state": "open",
+    "title": "Merge: remap whole posting blocks for stacked segments without deletes",
+    "updated_at": "2026-12-06T03:04:35Z",
+    "user": {
+      "login": "schenksj"
+    }
+  },
+  {
+    "closed_at": null,
+    "created_at": "2026-12-06T03:01:17Z",
+    "draft": false,
+    "id": 5670849460,
+    "issue_type": null,
+    "labels": [],
+    "number": 3328,
+    "pull_request": {},
+    "state": "open",
+    "title": "bitpacker: keep the get_range bit cursor in u64",
+    "updated_at": "2026-12-06T03:03:39Z",
+    "user": {
+      "login": "schenksj"
+    }
+  },
+  {
+    "closed_at": null,
+    "created_at": "2026-12-06T03:01:21Z",
+    "draft": false,
+    "id": 5670850072,
+    "issue_type": null,
+    "labels": [],
+    "number": 3329,
+    "pull_request": {},
+    "state": "open",
+    "title": "SimpleTokenizer: memoize char::is_alphanumeric for the BMP",
+    "updated_at": "2026-12-06T03:03:56Z",
+    "user": {
+      "login": "schenksj"
+    }
+  },
+  {
+    "closed_at": null,
+    "created_at": "2026-12-06T03:01:24Z",
+    "draft": false,
+    "id": 5670850399,
+    "issue_type": null,
+    "labels": [],
+    "number": 3330,
+    "pull_request": {},
+    "state": "open",
+    "title": "Merge: build the merged doc id map once per merge, not per field",
+    "updated_at": "2026-12-06T03:04:21Z",
+    "user": {
+      "login": "schenksj"
+    }
+  },
+  {
+    "closed_at": null,
+    "created_at": "2026-12-06T03:01:27Z",
+    "draft": false,
+    "id": 5670850784,
+    "issue_type": null,
+    "labels": [],
+    "number": 3331,
+    "pull_request": {},
+    "state": "open",
+    "title": "columnar: block-wise u64 column encoding",
+    "updated_at": "2026-12-06T03:09:08Z",
+    "user": {
+      "login": "schenksj"
+    }
+  },
+  {
+    "closed_at": null,
+    "created_at": "2026-12-06T03:01:29Z",
+    "draft": false,
+    "id": 5670851081,
+    "issue_type": null,
+    "labels": [],
+    "number": 3332,
+    "pull_request": {},
+    "state": "open",
+    "title": "Merge: block path for fields with positions",
+    "updated_at": "2026-12-06T03:06:42Z",
+    "user": {
+      "login": "schenksj"
+    }
+  },
+  {
+    "closed_at": null,
+    "created_at": "2026-12-07T02:18:23Z",
+    "draft": true,
+    "id": 5683428558,
+    "issue_type": null,
+    "labels": [],
+    "number": 3333,
+    "pull_request": {},
+    "state": "open",
+    "title": "SSTable trigram index",
+    "updated_at": "2026-12-07T02:29:51Z",
+    "user": {
+      "login": "PSeitz"
+    }
+  },
+  {
+    "closed_at": null,
+    "created_at": "2026-12-07T10:28:00Z",
+    "draft": true,
+    "id": 5689504443,
+    "issue_type": null,
+    "labels": [],
+    "number": 3334,
+    "pull_request": {},
+    "state": "open",
+    "title": "jitexpr: parse string expressions as f64 in numeric aggregations",
+    "updated_at": "2026-12-07T16:33:24Z",
+    "user": {
+      "login": "Mallets"
+    }
+  },
+  {
+    "closed_at": "2026-12-07T14:59:07Z",
+    "created_at": "2026-12-07T13:28:22Z",
+    "draft": true,
+    "id": 5692385052,
+    "issue_type": null,
+    "labels": [],
+    "number": 3335,
+    "pull_request": {},
+    "state": "closed",
+    "title": "jitexpr: support mid-expression Str -> F64 coercion for string functions",
+    "updated_at": "2026-12-07T14:59:07Z",
+    "user": {
+      "login": "Mallets"
     }
   }
 ]

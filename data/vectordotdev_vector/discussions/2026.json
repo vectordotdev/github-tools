@@ -465,7 +465,7 @@
     "isAnswered": true,
     "labels": [
       "domain:buffers",
-      "domain:observability",
+      "domain:internal-observability",
       "sink:clickhouse"
     ],
     "locked": false,
@@ -908,7 +908,6 @@
     "createdAt": "2026-03-18T05:34:21Z",
     "isAnswered": false,
     "labels": [
-      "domain:durability",
       "needs:more info",
       "platform:kubernetes",
       "provider:aws",
@@ -2501,8 +2500,8 @@
     "createdAt": "2026-10-27T13:17:37Z",
     "isAnswered": true,
     "labels": [
+      "domain:internal-observability",
       "domain:metrics",
-      "domain:observability",
       "source:internal_metrics"
     ],
     "locked": false,

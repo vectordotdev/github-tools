@@ -18,6 +18,7 @@ mod graphql_fetch;
 mod github_actor;
 mod interest;
 mod snapshots;
+mod collection_metadata;
 pub mod generate_summaries;
 pub mod purge;
 pub mod push_metrics;
