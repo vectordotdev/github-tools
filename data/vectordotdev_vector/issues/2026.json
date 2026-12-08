@@ -28799,41 +28799,6 @@
     }
   },
   {
-    "closed_at": "2026-09-16T19:39:01Z",
-    "created_at": "2026-05-19T14:36:16Z",
-    "draft": false,
-    "id": 3709651260,
-    "issue_type": null,
-    "labels": [
-      {
-        "color": "85BFAF",
-        "description": "Anything `internal_metrics` source related",
-        "id": 5016304788044877220,
-        "name": "source:internal_metrics"
-      },
-      {
-        "color": "94A3B8",
-        "description": "Anything related to Vector's enrichment tables",
-        "id": 3363819464078889820,
-        "name": "domain:enrichment_tables"
-      },
-      {
-        "color": "C5A7D5",
-        "description": "A bug fix",
-        "id": 4342356432556481912,
-        "name": "type:bug"
-      }
-    ],
-    "number": 25459,
-    "pull_request": {},
-    "state": "closed",
-    "title": "fix(metrics): rename memory enrichment counters",
-    "updated_at": "2026-09-16T19:39:10Z",
-    "user": {
-      "login": "nanookclaw"
-    }
-  },
-  {
     "closed_at": null,
     "created_at": "2026-05-19T15:10:49Z",
     "draft": false,
@@ -29462,6 +29427,12 @@
         "name": "meta:awaiting author"
       },
       {
+        "color": "94A3B8",
+        "description": "",
+        "id": 2325732780039486140,
+        "name": "domain:website"
+      },
+      {
         "color": "605f58",
         "description": "The documentation team reviews PRs only after a PR is approved by the COSE team.",
         "id": 6102271970520709555,
@@ -29472,7 +29443,7 @@
     "pull_request": {},
     "state": "open",
     "title": "feat(kafka source): process messages in batch",
-    "updated_at": "2026-12-04T19:31:05Z",
+    "updated_at": "2026-12-08T09:27:46Z",
     "user": {
       "login": "esensar"
     }
@@ -53290,29 +53261,6 @@
     }
   },
   {
-    "closed_at": null,
-    "created_at": "2026-09-08T01:24:48Z",
-    "draft": false,
-    "id": 4469154592,
-    "issue_type": null,
-    "labels": [
-      {
-        "color": "94A3B8",
-        "description": "Anything related to Vector's sources",
-        "id": 2021938762883471635,
-        "name": "domain:sources"
-      }
-    ],
-    "number": 26318,
-    "pull_request": {},
-    "state": "open",
-    "title": "fix(prometheus_remote_write source): skip NaN histogram and summary counts",
-    "updated_at": "2026-11-13T03:12:27Z",
-    "user": {
-      "login": "DeviousCardi"
-    }
-  },
-  {
     "closed_at": "2026-09-11T20:28:41Z",
     "created_at": "2026-09-08T04:24:49Z",
     "draft": false,
@@ -53693,7 +53641,7 @@
     "pull_request": {},
     "state": "open",
     "title": "feat(file source): notify-based discovery + idle handle closing (#3567)",
-    "updated_at": "2026-12-07T21:18:45Z",
+    "updated_at": "2026-12-08T10:04:51Z",
     "user": {
       "login": "Smelentyev"
     }
@@ -62540,7 +62488,7 @@
     "pull_request": {},
     "state": "open",
     "title": "fix(buffers): split oversized disk_v2 records instead of dropping all their events",
-    "updated_at": "2026-12-07T14:09:04Z",
+    "updated_at": "2026-12-08T13:34:22Z",
     "user": {
       "login": "Y--"
     }
@@ -65169,13 +65117,19 @@
         "description": "Pull requests that are awaiting their author.",
         "id": 1951021668007277535,
         "name": "meta:awaiting author"
+      },
+      {
+        "color": "94A3B8",
+        "description": "",
+        "id": 2325732780039486140,
+        "name": "domain:website"
       }
     ],
     "number": 26738,
     "pull_request": {},
     "state": "open",
     "title": "fix(elasticsearch sink): bound pending requests during retries",
-    "updated_at": "2026-12-03T08:56:53Z",
+    "updated_at": "2026-12-08T10:14:37Z",
     "user": {
       "login": "Volevanius"
     }
@@ -70473,29 +70427,6 @@
   },
   {
     "closed_at": null,
-    "created_at": "2026-10-29T04:10:11Z",
-    "draft": false,
-    "id": 5062000717,
-    "issue_type": null,
-    "labels": [
-      {
-        "color": "94A3B8",
-        "description": "Anything related to Vector's sinks",
-        "id": 6524463192304363030,
-        "name": "domain:sinks"
-      }
-    ],
-    "number": 26935,
-    "pull_request": {},
-    "state": "open",
-    "title": "fix(gcp_chronicle_unstructured): retry transient errors",
-    "updated_at": "2026-11-14T03:08:35Z",
-    "user": {
-      "login": "DeviousCardi"
-    }
-  },
-  {
-    "closed_at": null,
     "created_at": "2026-10-29T06:51:34Z",
     "id": 6094560250,
     "issue_type": "Bug",
@@ -71014,41 +70945,6 @@
     "updated_at": "2026-11-02T14:32:36Z",
     "user": {
       "login": "cmetz100"
-    }
-  },
-  {
-    "closed_at": null,
-    "created_at": "2026-10-29T18:18:44Z",
-    "draft": false,
-    "id": 5073326440,
-    "issue_type": null,
-    "labels": [
-      {
-        "color": "94A3B8",
-        "description": "Anything related to Vector's sinks",
-        "id": 6524463192304363030,
-        "name": "domain:sinks"
-      },
-      {
-        "color": "94A3B8",
-        "description": "Anything related to Vector's external, public documentation",
-        "id": 5210716293491119031,
-        "name": "domain:external docs"
-      },
-      {
-        "color": "605f58",
-        "description": "The documentation team reviews PRs only after a PR is approved by the COSE team.",
-        "id": 6102271970520709555,
-        "name": "docs review on hold"
-      }
-    ],
-    "number": 26957,
-    "pull_request": {},
-    "state": "open",
-    "title": "fix(webhdfs sink): retry transient write failures via Tower middleware (#26938)",
-    "updated_at": "2026-10-31T21:49:00Z",
-    "user": {
-      "login": "HelioXDev"
     }
   },
   {
@@ -75520,7 +75416,7 @@
     "pull_request": {},
     "state": "open",
     "title": "fix(sources): keep idle TCP connections from starving busy connections",
-    "updated_at": "2026-12-07T19:26:48Z",
+    "updated_at": "2026-12-08T07:38:27Z",
     "user": {
       "login": "JonSnow1807"
     }
@@ -79162,7 +79058,7 @@
     "pull_request": {},
     "state": "open",
     "title": "feat(socket): add receive_concurrency to UDP source",
-    "updated_at": "2026-12-07T19:46:09Z",
+    "updated_at": "2026-12-08T07:37:58Z",
     "user": {
       "login": "yackushevas"
     }
@@ -84863,7 +84759,7 @@
     "pull_request": {},
     "state": "open",
     "title": "fix(grpc sources): close aged connections with an HTTP/2 GOAWAY",
-    "updated_at": "2026-12-07T17:53:07Z",
+    "updated_at": "2026-12-08T11:03:11Z",
     "user": {
       "login": "nicholasklem"
     }
@@ -85891,7 +85787,7 @@
     "pull_request": {},
     "state": "open",
     "title": "fix(topology): Apply fanout control messages while transforms are idle",
-    "updated_at": "2026-12-07T20:33:51Z",
+    "updated_at": "2026-12-08T14:10:33Z",
     "user": {
       "login": "bruceg"
     }
@@ -86143,7 +86039,7 @@
     "pull_request": {},
     "state": "open",
     "title": "test(e2e): check datadog trace relay against rfc target and known gaps",
-    "updated_at": "2026-12-07T23:45:37Z",
+    "updated_at": "2026-12-08T10:37:30Z",
     "user": {
       "login": "tessneau"
     }
@@ -87092,7 +86988,7 @@
     "pull_request": {},
     "state": "open",
     "title": "feat(gcp_secops_logs sink): add Chronicle API ingestion",
-    "updated_at": "2026-12-05T16:05:36Z",
+    "updated_at": "2026-12-08T05:14:44Z",
     "user": {
       "login": "ryboe"
     }
@@ -87250,7 +87146,7 @@
     "pull_request": {},
     "state": "open",
     "title": "Logstash sink",
-    "updated_at": "2026-12-07T18:04:12Z",
+    "updated_at": "2026-12-08T07:14:16Z",
     "user": {
       "login": "lukas-valenta"
     }
@@ -87691,6 +87587,142 @@
     "updated_at": "2026-12-07T23:15:15Z",
     "user": {
       "login": "dependabot"
+    }
+  },
+  {
+    "closed_at": null,
+    "created_at": "2026-12-08T01:33:52Z",
+    "id": 6860213228,
+    "issue_type": "Enhancement",
+    "labels": [
+      {
+        "color": "94A3B8",
+        "description": "Anything related to Vector's networking",
+        "id": 7280804221978411925,
+        "name": "domain:networking"
+      },
+      {
+        "color": "94A3B8",
+        "description": "Anything related to Vector's trace events",
+        "id": 8438374436545425338,
+        "name": "domain:traces"
+      },
+      {
+        "color": "8FB5DE",
+        "description": "Anything `opentelemetry` sink related",
+        "id": 2424438130306630529,
+        "name": "sink:opentelemetry"
+      }
+    ],
+    "number": 27474,
+    "state": "open",
+    "title": "Support OTLP/gRPC trace export in the OpenTelemetry sink",
+    "updated_at": "2026-12-08T01:34:11Z",
+    "user": {
+      "login": "pront"
+    }
+  },
+  {
+    "closed_at": null,
+    "created_at": "2026-12-08T06:35:54Z",
+    "draft": false,
+    "id": 5707122313,
+    "issue_type": null,
+    "labels": [
+      {
+        "color": "94A3B8",
+        "description": "Anything related to Vector's performance",
+        "id": 7501419672228520413,
+        "name": "domain:performance"
+      },
+      {
+        "color": "A5B4E3",
+        "description": "Anything related to Vector's JSON encoding/decoding",
+        "id": 1759373018116436666,
+        "name": "codec:json"
+      }
+    ],
+    "number": 27475,
+    "pull_request": {},
+    "state": "open",
+    "title": "perf(codecs): decode JSON directly into VRL values",
+    "updated_at": "2026-12-08T06:39:16Z",
+    "user": {
+      "login": "Yubinghan1"
+    }
+  },
+  {
+    "closed_at": null,
+    "created_at": "2026-12-08T07:45:25Z",
+    "draft": false,
+    "id": 5708081354,
+    "issue_type": null,
+    "labels": [
+      {
+        "color": "94A3B8",
+        "description": "Anything related to security",
+        "id": 7500145560451755196,
+        "name": "domain:security"
+      },
+      {
+        "color": "94A3B8",
+        "description": "Anything related to Vector's dependencies, including build, test and CI tool versions",
+        "id": 7735142015044067771,
+        "name": "domain:deps"
+      },
+      {
+        "color": "ededed",
+        "description": null,
+        "id": 8669811303745295141,
+        "name": "Bits AI"
+      }
+    ],
+    "number": 27476,
+    "pull_request": {},
+    "state": "open",
+    "title": "fix(deps): resolve cargo deny findings for serde_json, serde_json",
+    "updated_at": "2026-12-08T07:48:31Z",
+    "user": {
+      "login": "JinchengCao"
+    }
+  },
+  {
+    "closed_at": null,
+    "created_at": "2026-12-08T14:22:23Z",
+    "id": 6873094031,
+    "issue_type": null,
+    "labels": [
+      {
+        "color": "94A3B8",
+        "description": "Anything related to monitoring/observing Vector",
+        "id": 8902634565218545672,
+        "name": "domain:internal-observability"
+      },
+      {
+        "color": "94A3B8",
+        "description": "Anything related to Vector's metrics events",
+        "id": 3968334348399022300,
+        "name": "domain:metrics"
+      },
+      {
+        "color": "85BFAF",
+        "description": "Anything `kubernetes_logs` source related",
+        "id": 8380833141092437707,
+        "name": "source:kubernetes_logs"
+      },
+      {
+        "color": "D3A6BF",
+        "description": "Anything `kubernetes` platform related",
+        "id": 5891925229468674031,
+        "name": "platform:kubernetes"
+      }
+    ],
+    "number": 27477,
+    "state": "open",
+    "title": "kubernetes_logs: CRI parser match failures discard events without incrementing discarded-events counter",
+    "updated_at": "2026-12-08T14:22:35Z",
+    "user": {
+      "login": "suhasagg"
     }
   }
 ]

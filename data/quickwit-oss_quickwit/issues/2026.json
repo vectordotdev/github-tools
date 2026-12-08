@@ -19012,70 +19012,6 @@
   },
   {
     "closed_at": null,
-    "created_at": "2026-09-08T03:37:02Z",
-    "draft": false,
-    "id": 4469931124,
-    "issue_type": null,
-    "labels": [
-      {
-        "color": "d73a4a",
-        "description": "Fixes something that is broken",
-        "id": 1744160974891855577,
-        "name": "type:bug"
-      },
-      {
-        "color": "c5def5",
-        "description": "Root and leaf search, caches, sorting, pagination, Lambda offload",
-        "id": 2433098826676246568,
-        "name": "area:search"
-      },
-      {
-        "color": "c5def5",
-        "description": "Query language, ES query DSL, aggregations",
-        "id": 6561393434152843714,
-        "name": "area:query"
-      }
-    ],
-    "number": 6778,
-    "pull_request": {},
-    "state": "open",
-    "title": "do not prune intermediate aggregation results at the root",
-    "updated_at": "2026-11-13T02:08:39Z",
-    "user": {
-      "login": "DeviousCardi"
-    }
-  },
-  {
-    "closed_at": null,
-    "created_at": "2026-09-08T04:30:08Z",
-    "draft": false,
-    "id": 4470265877,
-    "issue_type": null,
-    "labels": [
-      {
-        "color": "c5def5",
-        "description": "S3, GCS, Azure and local storage",
-        "id": 1907476925564528387,
-        "name": "area:storage"
-      },
-      {
-        "color": "d4c5f9",
-        "description": "Speed, memory or cost is the point. Added on top of the code areas",
-        "id": 798951655199625886,
-        "name": "area:performance"
-      }
-    ],
-    "number": 6779,
-    "pull_request": {},
-    "state": "open",
-    "title": "reduce the multipart part size on the opendal backends",
-    "updated_at": "2026-11-19T21:21:26Z",
-    "user": {
-      "login": "DeviousCardi"
-    }
-  },
-  {
-    "closed_at": null,
     "created_at": "2026-09-08T13:39:36Z",
     "draft": true,
     "id": 4474845340,
@@ -19164,123 +19100,6 @@
     "updated_at": "2026-09-24T17:58:55Z",
     "user": {
       "login": "dayaffe"
-    }
-  },
-  {
-    "closed_at": null,
-    "created_at": "2026-09-08T19:51:07Z",
-    "id": 5391232702,
-    "issue_type": "Bug",
-    "labels": [
-      {
-        "color": "c5def5",
-        "description": "OTLP ingest, otel indexes, Jaeger",
-        "id": 5461867101297585673,
-        "name": "area:otel"
-      }
-    ],
-    "number": 6783,
-    "state": "open",
-    "title": "OTLP log record with an int64 body is accepted, discarded, and reported as fully successful",
-    "updated_at": "2026-10-22T22:43:16Z",
-    "user": {
-      "login": "DeviousCardi"
-    }
-  },
-  {
-    "closed_at": null,
-    "created_at": "2026-09-08T19:51:09Z",
-    "id": 5391232988,
-    "issue_type": "Bug",
-    "labels": [
-      {
-        "color": "c5def5",
-        "description": "OTLP ingest, otel indexes, Jaeger",
-        "id": 5461867101297585673,
-        "name": "area:otel"
-      }
-    ],
-    "number": 6784,
-    "state": "open",
-    "title": "An empty OTLP export is answered 500",
-    "updated_at": "2026-10-22T22:43:18Z",
-    "user": {
-      "login": "DeviousCardi"
-    }
-  },
-  {
-    "closed_at": null,
-    "created_at": "2026-09-08T19:51:10Z",
-    "id": 5391233218,
-    "issue_type": "Bug",
-    "labels": [
-      {
-        "color": "c5def5",
-        "description": "_elastic endpoints and ES client compatibility",
-        "id": 6493268398281695590,
-        "name": "area:elasticsearch-api"
-      },
-      {
-        "color": "c5def5",
-        "description": "Root and leaf search, caches, sorting, pagination, Lambda offload",
-        "id": 2433098826676246568,
-        "name": "area:search"
-      }
-    ],
-    "number": 6785,
-    "state": "open",
-    "title": "Elasticsearch API: the `missing` sort option is ignored",
-    "updated_at": "2026-10-22T22:43:21Z",
-    "user": {
-      "login": "DeviousCardi"
-    }
-  },
-  {
-    "closed_at": null,
-    "created_at": "2026-09-08T20:17:25Z",
-    "id": 5391481605,
-    "issue_type": "Bug",
-    "labels": [
-      {
-        "color": "c5def5",
-        "description": "OTLP ingest, otel indexes, Jaeger",
-        "id": 5461867101297585673,
-        "name": "area:otel"
-      }
-    ],
-    "number": 6786,
-    "state": "open",
-    "title": "OTLP record with `time_unix_nano: 0` is rejected with an empty `error_message`, and the response is JSON for a protobuf request",
-    "updated_at": "2026-10-22T22:43:23Z",
-    "user": {
-      "login": "DeviousCardi"
-    }
-  },
-  {
-    "closed_at": null,
-    "created_at": "2026-09-08T20:17:27Z",
-    "id": 5391481821,
-    "issue_type": "Bug",
-    "labels": [
-      {
-        "color": "c5def5",
-        "description": "_elastic endpoints and ES client compatibility",
-        "id": 6493268398281695590,
-        "name": "area:elasticsearch-api"
-      },
-      {
-        "color": "c5def5",
-        "description": "Index schema, field types, tokenizers, date formats",
-        "id": 8259985754685014489,
-        "name": "area:doc-mapping"
-      }
-    ],
-    "number": 6787,
-    "state": "open",
-    "title": "Elasticsearch API: a term query on a string field matches only the exact value, and no `.keyword` subfield exists",
-    "updated_at": "2026-10-22T22:43:25Z",
-    "user": {
-      "login": "DeviousCardi"
     }
   },
   {
@@ -25899,93 +25718,6 @@
   },
   {
     "closed_at": null,
-    "created_at": "2026-11-14T08:13:18Z",
-    "draft": false,
-    "id": 5309109194,
-    "issue_type": null,
-    "labels": [
-      {
-        "color": "c5def5",
-        "description": "OTLP ingest, otel indexes, Jaeger",
-        "id": 5461867101297585673,
-        "name": "area:otel"
-      },
-      {
-        "color": "d73a4a",
-        "description": "Fixes something that is broken",
-        "id": 1744160974891855577,
-        "name": "type:bug"
-      }
-    ],
-    "number": 7014,
-    "pull_request": {},
-    "state": "open",
-    "title": "fix(jaeger): derive process IDs from service name and tags",
-    "updated_at": "2026-11-15T02:54:17Z",
-    "user": {
-      "login": "DeviousCardi"
-    }
-  },
-  {
-    "closed_at": "2026-11-14T14:21:57Z",
-    "created_at": "2026-11-14T08:18:57Z",
-    "draft": false,
-    "id": 5309158686,
-    "issue_type": null,
-    "labels": [
-      {
-        "color": "0075ca",
-        "description": "Documentation only",
-        "id": 4264803440413478105,
-        "name": "type:docs"
-      },
-      {
-        "color": "c5def5",
-        "description": "Membership, node lifecycle, shutdown, decommissioning",
-        "id": 2184966194316538547,
-        "name": "area:cluster"
-      }
-    ],
-    "number": 7015,
-    "pull_request": {},
-    "state": "closed",
-    "title": "docs: add a multi-node Docker Compose tutorial",
-    "updated_at": "2026-11-14T14:21:57Z",
-    "user": {
-      "login": "DeviousCardi"
-    }
-  },
-  {
-    "closed_at": "2026-11-14T14:21:58Z",
-    "created_at": "2026-11-14T08:24:59Z",
-    "draft": false,
-    "id": 5309207798,
-    "issue_type": null,
-    "labels": [
-      {
-        "color": "c5def5",
-        "description": "_elastic endpoints and ES client compatibility",
-        "id": 6493268398281695590,
-        "name": "area:elasticsearch-api"
-      },
-      {
-        "color": "0075ca",
-        "description": "Documentation only",
-        "id": 4264803440413478105,
-        "name": "type:docs"
-      }
-    ],
-    "number": 7016,
-    "pull_request": {},
-    "state": "closed",
-    "title": "docs(openapi): document the Elasticsearch-compatible endpoints",
-    "updated_at": "2026-11-14T14:21:59Z",
-    "user": {
-      "login": "DeviousCardi"
-    }
-  },
-  {
-    "closed_at": null,
     "created_at": "2026-11-16T13:56:36Z",
     "draft": false,
     "id": 5338317342,
@@ -27551,35 +27283,6 @@
     }
   },
   {
-    "closed_at": null,
-    "created_at": "2026-11-30T15:54:17Z",
-    "draft": false,
-    "id": 5568740282,
-    "issue_type": null,
-    "labels": [
-      {
-        "color": "c5def5",
-        "description": "OTLP ingest, otel indexes, Jaeger",
-        "id": 5461867101297585673,
-        "name": "area:otel"
-      },
-      {
-        "color": "d73a4a",
-        "description": "Fixes something that is broken",
-        "id": 1744160974891855577,
-        "name": "type:bug"
-      }
-    ],
-    "number": 7071,
-    "pull_request": {},
-    "state": "open",
-    "title": "Use tags and service name to derive Jaeger process ID (#4314)",
-    "updated_at": "2026-11-30T18:10:10Z",
-    "user": {
-      "login": "pethapixels-create"
-    }
-  },
-  {
     "closed_at": "2026-12-01T21:15:55Z",
     "created_at": "2026-11-30T20:28:35Z",
     "draft": false,
@@ -27930,7 +27633,7 @@
     "pull_request": {},
     "state": "open",
     "title": "build(deps): bump bytestring from 1.5.1 to 1.6.1 in /quickwit",
-    "updated_at": "2026-12-06T18:00:13Z",
+    "updated_at": "2026-12-08T10:51:03Z",
     "user": {
       "login": "dependabot"
     }
@@ -27959,7 +27662,7 @@
     "pull_request": {},
     "state": "open",
     "title": "build(deps): bump reqsign-google from 3.2.0 to 4.0.0 in /quickwit",
-    "updated_at": "2026-12-06T17:59:38Z",
+    "updated_at": "2026-12-08T10:51:38Z",
     "user": {
       "login": "dependabot"
     }
@@ -28046,7 +27749,7 @@
     "pull_request": {},
     "state": "open",
     "title": "build(deps): bump vrl from 0.38.0 to 0.40.0 in /quickwit",
-    "updated_at": "2026-12-06T18:01:09Z",
+    "updated_at": "2026-12-08T10:54:47Z",
     "user": {
       "login": "dependabot"
     }
@@ -28267,7 +27970,7 @@
     }
   },
   {
-    "closed_at": null,
+    "closed_at": "2026-12-08T01:52:46Z",
     "created_at": "2026-12-02T02:39:24Z",
     "draft": false,
     "id": 5598717006,
@@ -28300,9 +28003,9 @@
     ],
     "number": 7097,
     "pull_request": {},
-    "state": "open",
+    "state": "closed",
     "title": "Avoid nested lookups on predicate cache hits",
-    "updated_at": "2026-12-07T16:52:02Z",
+    "updated_at": "2026-12-08T01:52:48Z",
     "user": {
       "login": "PSeitz"
     }
@@ -28400,7 +28103,7 @@
     }
   },
   {
-    "closed_at": null,
+    "closed_at": "2026-12-08T10:09:09Z",
     "created_at": "2026-12-02T18:06:13Z",
     "draft": false,
     "id": 5612106214,
@@ -28421,9 +28124,9 @@
     ],
     "number": 7101,
     "pull_request": {},
-    "state": "open",
+    "state": "closed",
     "title": "Time out AWS SDK attempts after 10 minutes",
-    "updated_at": "2026-12-07T20:55:11Z",
+    "updated_at": "2026-12-08T10:09:10Z",
     "user": {
       "login": "loutPhilipps"
     }
@@ -28574,35 +28277,6 @@
   },
   {
     "closed_at": null,
-    "created_at": "2026-12-03T10:25:00Z",
-    "draft": false,
-    "id": 5624580384,
-    "issue_type": null,
-    "labels": [
-      {
-        "color": "d73a4a",
-        "description": "Fixes something that is broken",
-        "id": 1744160974891855577,
-        "name": "type:bug"
-      },
-      {
-        "color": "c5def5",
-        "description": "Indexing and merge pipelines, compactor",
-        "id": 5746514523672509643,
-        "name": "area:indexing"
-      }
-    ],
-    "number": 7107,
-    "pull_request": {},
-    "state": "open",
-    "title": "Prevent MergePipeline deadlock on graceful shutdown after child actor failure",
-    "updated_at": "2026-12-03T10:29:28Z",
-    "user": {
-      "login": "theluckystrike"
-    }
-  },
-  {
-    "closed_at": null,
     "created_at": "2026-12-03T12:49:29Z",
     "draft": false,
     "id": 5626823878,
@@ -28705,7 +28379,7 @@
     }
   },
   {
-    "closed_at": null,
+    "closed_at": "2026-12-08T10:44:22Z",
     "created_at": "2026-12-03T16:56:27Z",
     "draft": false,
     "id": 5631051072,
@@ -28732,9 +28406,9 @@
     ],
     "number": 7111,
     "pull_request": {},
-    "state": "open",
+    "state": "closed",
     "title": "Warm up the fast field columns of a field with a single read",
-    "updated_at": "2026-12-07T20:06:30Z",
+    "updated_at": "2026-12-08T10:44:24Z",
     "user": {
       "login": "fulmicoton"
     }
@@ -28870,15 +28544,34 @@
   {
     "closed_at": null,
     "created_at": "2026-12-04T08:38:20Z",
-    "draft": true,
+    "draft": false,
     "id": 5643193019,
     "issue_type": null,
-    "labels": [],
+    "labels": [
+      {
+        "color": "a2eeef",
+        "description": "An improvement to something that exists, or its deprecation or removal",
+        "id": 7469650383003461888,
+        "name": "type:enhancement"
+      },
+      {
+        "color": "c5def5",
+        "description": "Root and leaf search, caches, sorting, pagination, Lambda offload",
+        "id": 2433098826676246568,
+        "name": "area:search"
+      },
+      {
+        "color": "c5def5",
+        "description": "Quickwit's own metrics, logs and traces",
+        "id": 6990182148964070640,
+        "name": "area:instrumentation"
+      }
+    ],
     "number": 7116,
     "pull_request": {},
     "state": "open",
     "title": "Skip creating SearcherContext on non-searcher nodes",
-    "updated_at": "2026-12-07T16:29:02Z",
+    "updated_at": "2026-12-08T02:50:44Z",
     "user": {
       "login": "PSeitz"
     }
@@ -28993,7 +28686,7 @@
     "pull_request": {},
     "state": "open",
     "title": "Cap number of pipelines in the cluster to num_cpus",
-    "updated_at": "2026-12-04T19:49:08Z",
+    "updated_at": "2026-12-08T14:20:38Z",
     "user": {
       "login": "nadav-govari"
     }
@@ -29225,9 +28918,36 @@
     "pull_request": {},
     "state": "open",
     "title": "Time out GCS write attempts after 10 minutes",
-    "updated_at": "2026-12-07T15:45:38Z",
+    "updated_at": "2026-12-08T08:52:09Z",
     "user": {
       "login": "loutPhilipps"
+    }
+  },
+  {
+    "closed_at": null,
+    "created_at": "2026-12-08T12:10:12Z",
+    "id": 6870424584,
+    "issue_type": "Task",
+    "labels": [
+      {
+        "color": "c5def5",
+        "description": "_elastic endpoints and ES client compatibility",
+        "id": 6493268398281695590,
+        "name": "area:elasticsearch-api"
+      },
+      {
+        "color": "fbca04",
+        "description": "The bot labeled it and no maintainer has confirmed yet",
+        "id": 6665141372089049609,
+        "name": "needs-triage"
+      }
+    ],
+    "number": 7130,
+    "state": "open",
+    "title": "[Documentation topic] Elasticsearch comparison table",
+    "updated_at": "2026-12-08T12:10:25Z",
+    "user": {
+      "login": "andersfylling"
     }
   }
 ]
