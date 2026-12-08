@@ -5610,22 +5610,6 @@
     }
   },
   {
-    "closed_at": null,
-    "created_at": "2026-09-15T16:32:47Z",
-    "draft": false,
-    "id": 4539301687,
-    "issue_type": null,
-    "labels": [],
-    "number": 3105,
-    "pull_request": {},
-    "state": "open",
-    "title": "Fix IndexWriter::commit_opstamp() never updating after a successful commit (#2666)",
-    "updated_at": "2026-11-19T21:21:47Z",
-    "user": {
-      "login": "DeviousCardi"
-    }
-  },
-  {
     "closed_at": "2026-09-23T12:21:09Z",
     "created_at": "2026-09-16T11:29:21Z",
     "draft": false,
@@ -8385,7 +8369,7 @@
     "pull_request": {},
     "state": "open",
     "title": "Expose document ID mappings to segment plugins",
-    "updated_at": "2026-11-18T08:13:25Z",
+    "updated_at": "2026-12-08T11:42:50Z",
     "user": {
       "login": "bingdongni"
     }
@@ -8775,7 +8759,7 @@
     "pull_request": {},
     "state": "open",
     "title": "Optimize SSTable lookups with lazy TermInfo decoding",
-    "updated_at": "2026-11-28T15:25:43Z",
+    "updated_at": "2026-12-08T09:39:29Z",
     "user": {
       "login": "PSeitz"
     }
@@ -9222,7 +9206,7 @@
     }
   },
   {
-    "closed_at": null,
+    "closed_at": "2026-12-08T09:55:04Z",
     "created_at": "2026-12-03T16:54:52Z",
     "draft": false,
     "id": 5631025157,
@@ -9230,9 +9214,9 @@
     "labels": [],
     "number": 3319,
     "pull_request": {},
-    "state": "open",
+    "state": "closed",
     "title": "Add FileSlice::covering_slice",
-    "updated_at": "2026-12-07T20:07:11Z",
+    "updated_at": "2026-12-08T09:55:06Z",
     "user": {
       "login": "fulmicoton"
     }
@@ -9468,7 +9452,7 @@
     "pull_request": {},
     "state": "open",
     "title": "jitexpr: parse string expressions as f64 in numeric aggregations",
-    "updated_at": "2026-12-07T16:33:24Z",
+    "updated_at": "2026-12-08T13:14:48Z",
     "user": {
       "login": "Mallets"
     }
@@ -9485,6 +9469,38 @@
     "state": "closed",
     "title": "jitexpr: support mid-expression Str -> F64 coercion for string functions",
     "updated_at": "2026-12-07T14:59:07Z",
+    "user": {
+      "login": "Mallets"
+    }
+  },
+  {
+    "closed_at": null,
+    "created_at": "2026-12-08T06:39:45Z",
+    "draft": true,
+    "id": 5707172103,
+    "issue_type": null,
+    "labels": [],
+    "number": 3336,
+    "pull_request": {},
+    "state": "open",
+    "title": "Optimize BitUnpacker::get_range with SIMD and specialized bit-width unpacking",
+    "updated_at": "2026-12-08T10:24:03Z",
+    "user": {
+      "login": "PSeitz"
+    }
+  },
+  {
+    "closed_at": null,
+    "created_at": "2026-12-08T09:27:41Z",
+    "draft": true,
+    "id": 5709630360,
+    "issue_type": null,
+    "labels": [],
+    "number": 3337,
+    "pull_request": {},
+    "state": "open",
+    "title": "jitexpr: add ephyra property-based tests and fix 7 compiler bugs",
+    "updated_at": "2026-12-08T12:36:01Z",
     "user": {
       "login": "Mallets"
     }
