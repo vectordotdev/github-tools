@@ -30,9 +30,6 @@ struct Counts {
 #[serde(rename_all = "camelCase")]
 struct Point {
     date: String,
-    #[serde(default)]
-    classified_at: Option<String>,
-    source_revision: Option<String>,
     counts: Option<Counts>,
     reason: Option<String>,
 }
@@ -128,21 +125,13 @@ fn record(directory: &Path, repository: &str, at: DateTime<Utc>, counts: Counts)
             points: Vec::new(),
         });
         ensure!(
-            snapshot.repository == repository && matches!(snapshot.schema_version, 1 | 2),
+            snapshot.repository == repository && snapshot.schema_version == 2,
             "Unexpected contributor history"
         );
-        if snapshot.schema_version == 1 {
-            // Every point in the legacy export used this one permission check.
-            for point in &mut snapshot.points {
-                point.classified_at = Some(snapshot.classified_at.clone());
-            }
-        }
         snapshots::upsert_day(
             &mut snapshot.points,
             Point {
-                date: date.clone(),
-                classified_at: Some(date),
-                source_revision: None,
+                date,
                 counts: Some(counts),
                 reason: None,
             },
@@ -150,7 +139,6 @@ fn record(directory: &Path, repository: &str, at: DateTime<Utc>, counts: Counts)
             |p| p.counts.is_some(),
         )?;
         snapshot.classified_at = at.max(snapshot.classified_at.parse()?).to_rfc3339();
-        snapshot.schema_version = 2;
         Ok(snapshot)
     })
 }
@@ -245,10 +233,16 @@ mod tests {
         let dir = TempDir::new();
         let path = dir.path().join("latest.json");
         let at = "2020-12-04T10:00:00Z";
-        let previous = json!({"schemaVersion":1,"repository":"o/r","classifiedAt":at,"points":[
-            {"date":"2020-11-27T12:00:00Z","reason":null,"sourceRevision":"a".repeat(40),"counts":{"team":2,"community":0,"bots":0,"unknown":0}},
-            {"date":at,"reason":null,"sourceRevision":null,"counts":{"team":2,"community":0,"bots":0,"unknown":0}}]});
-        std::fs::write(&path, previous.to_string()).unwrap();
+        record(
+            dir.path(),
+            "o/r",
+            at.parse().unwrap(),
+            Counts {
+                team: 2,
+                ..Counts::default()
+            },
+        )
+        .unwrap();
         for (date, team) in [("2020-12-18T10:00:00Z", 5), ("2020-12-18T11:00:00Z", 4)] {
             record(
                 dir.path(),
@@ -262,9 +256,12 @@ mod tests {
             .unwrap();
         }
         let updated: Snapshot = serde_json::from_slice(&std::fs::read(path).unwrap()).unwrap();
-        assert_eq!(updated.points.len(), 3);
-        assert_eq!(updated.points[0].classified_at.as_deref(), Some(at));
-        assert_eq!(updated.points[1].counts.as_ref().unwrap().team, 2);
-        assert_eq!(updated.points[2].counts.as_ref().unwrap().team, 4);
+        assert_eq!(updated.points.len(), 2);
+        assert_eq!(
+            updated.points[0].date.parse::<DateTime<Utc>>().unwrap(),
+            at.parse::<DateTime<Utc>>().unwrap()
+        );
+        assert_eq!(updated.points[0].counts.as_ref().unwrap().team, 2);
+        assert_eq!(updated.points[1].counts.as_ref().unwrap().team, 4);
     }
 }

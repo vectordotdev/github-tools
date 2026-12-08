@@ -18,9 +18,6 @@ const KINDS: [&str; 3] = ["issues", "prs", "discussions"];
 #[serde(rename_all = "camelCase")]
 struct Point {
     date: String,
-    date_basis: String,
-    coverage: Option<String>,
-    source_revision: Option<String>,
     total: Option<u64>,
     reason: Option<String>,
 }
@@ -122,7 +119,7 @@ fn record(directory: &Path, repository: &str, points: Vec<(&str, Point)>) -> Res
                 .collect(),
         });
         ensure!(
-            matches!(snapshot.schema_version, 1 | 2) && snapshot.repository == repository,
+            snapshot.schema_version == 2 && snapshot.repository == repository,
             "Unexpected backlog history"
         );
         ensure!(
@@ -140,7 +137,6 @@ fn record(directory: &Path, repository: &str, points: Vec<(&str, Point)>) -> Res
                 |p| p.total.is_some(),
             )?;
         }
-        snapshot.schema_version = 2;
         snapshot.generated_at = now
             .max(snapshot.generated_at.parse::<DateTime<Utc>>()?)
             .to_rfc3339();
@@ -169,9 +165,6 @@ pub fn run(config: &Config) -> Result<()> {
                 kind,
                 Point {
                     date: Utc::now().to_rfc3339(),
-                    date_basis: "observed".into(),
-                    coverage: Some("full".into()),
-                    source_revision: None,
                     total,
                     reason: total
                         .is_none()
@@ -218,9 +211,6 @@ mod tests {
     fn point(day: &str, total: Option<u64>) -> Point {
         Point {
             date: format!("2020-12-{day}:00:00Z"),
-            date_basis: "observed".into(),
-            coverage: Some("full".into()),
-            source_revision: None,
             total,
             reason: total.is_none().then(|| "Unavailable".into()),
         }
@@ -229,8 +219,8 @@ mod tests {
     fn gap_and_retries_preserve_published_history_and_successful_series() {
         let dir = TempDir::new();
         let path = dir.path().join("latest.json");
-        let old = json!({"date":"2020-12-04T12:00:00Z","dateBasis":"saved","coverage":null,"sourceRevision":"a".repeat(40),"total":7,"reason":null});
-        std::fs::write(&path, json!({"schemaVersion":1,"repository":"o/r","generatedAt":"2020-12-04T12:00:01Z","series":{"issues":[old],"prs":[],"discussions":[]}}).to_string()).unwrap();
+        let old = json!({"date":"2020-12-04T12:00:00Z","total":7,"reason":null});
+        std::fs::write(&path, json!({"schemaVersion":2,"repository":"o/r","generatedAt":"2020-12-04T12:00:01Z","series":{"issues":[old],"prs":[],"discussions":[]}}).to_string()).unwrap();
         for (hour, issue, pr) in [
             ("18T10", Some(0), None),
             ("18T11", None, Some(5)),

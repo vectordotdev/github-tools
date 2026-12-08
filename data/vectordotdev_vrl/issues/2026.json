@@ -7862,7 +7862,7 @@
     "pull_request": {},
     "state": "open",
     "title": "chore(compiler): perf speedup through type-state sharing",
-    "updated_at": "2026-11-25T16:44:59Z",
+    "updated_at": "2026-12-07T14:25:08Z",
     "user": {
       "login": "klondikedragon"
     }
@@ -11224,19 +11224,12 @@
     "draft": false,
     "id": 5099810907,
     "issue_type": null,
-    "labels": [
-      {
-        "color": "BDC3CD",
-        "description": "Pull requests that are awaiting their author.",
-        "id": 7173230675418129594,
-        "name": "meta:awaiting author"
-      }
-    ],
+    "labels": [],
     "number": 2032,
     "pull_request": {},
     "state": "open",
-    "title": "enhancement(compiler): cache structurally-constant object literals",
-    "updated_at": "2026-12-04T14:36:42Z",
+    "title": "perf(compiler): cache structurally-constant object literals",
+    "updated_at": "2026-12-07T14:39:21Z",
     "user": {
       "login": "yackushevas"
     }
@@ -12321,19 +12314,12 @@
     "draft": false,
     "id": 5446020186,
     "issue_type": null,
-    "labels": [
-      {
-        "color": "BDC3CD",
-        "description": "Pull requests that are awaiting their author.",
-        "id": 7173230675418129594,
-        "name": "meta:awaiting author"
-      }
-    ],
+    "labels": [],
     "number": 2077,
     "pull_request": {},
     "state": "open",
     "title": "perf(stdlib): avoid full-payload clones and owned path construction in `get`",
-    "updated_at": "2026-12-03T21:58:08Z",
+    "updated_at": "2026-12-05T14:41:15Z",
     "user": {
       "login": "jimmystewpot"
     }
@@ -12527,7 +12513,7 @@
     "pull_request": {},
     "state": "open",
     "title": "enhancement(value): avoid a temporary Vec when building an ObjectMap from an array",
-    "updated_at": "2026-11-25T20:05:42Z",
+    "updated_at": "2026-12-07T14:11:31Z",
     "user": {
       "login": "JinchengCao"
     }
@@ -12915,6 +12901,205 @@
     "updated_at": "2026-12-04T16:01:48Z",
     "user": {
       "login": "pront"
+    }
+  },
+  {
+    "closed_at": "2026-12-04T20:52:40Z",
+    "created_at": "2026-12-04T20:39:56Z",
+    "draft": false,
+    "id": 5654008891,
+    "issue_type": null,
+    "labels": [
+      {
+        "color": "4FC887",
+        "description": "Changes in this PR do not need user-facing explanations in the release changelog",
+        "id": 405647549714097197,
+        "name": "no-changelog"
+      }
+    ],
+    "number": 2103,
+    "pull_request": {},
+    "state": "closed",
+    "title": "chore: Enable clippy::redundant_clone lint",
+    "updated_at": "2026-12-04T20:52:42Z",
+    "user": {
+      "login": "thomasqueirozb"
+    }
+  },
+  {
+    "closed_at": null,
+    "created_at": "2026-12-04T21:13:51Z",
+    "draft": true,
+    "id": 5654481103,
+    "issue_type": null,
+    "labels": [
+      {
+        "color": "BDC3CD",
+        "description": "Pull requests that are awaiting their author.",
+        "id": 7173230675418129594,
+        "name": "meta:awaiting author"
+      }
+    ],
+    "number": 2104,
+    "pull_request": {},
+    "state": "open",
+    "title": "fix(compiler): widen one-sided bindings with null in LocalEnv::merge",
+    "updated_at": "2026-12-07T19:41:43Z",
+    "user": {
+      "login": "thomasqueirozb"
+    }
+  },
+  {
+    "closed_at": null,
+    "created_at": "2026-12-04T21:13:51Z",
+    "draft": true,
+    "id": 5654481167,
+    "issue_type": null,
+    "labels": [
+      {
+        "color": "BDC3CD",
+        "description": "Pull requests that are awaiting their author.",
+        "id": 7173230675418129594,
+        "name": "meta:awaiting author"
+      }
+    ],
+    "number": 2105,
+    "pull_request": {},
+    "state": "open",
+    "title": "fix(compiler): update local TypeState when calling del on local variables",
+    "updated_at": "2026-12-07T19:41:42Z",
+    "user": {
+      "login": "thomasqueirozb"
+    }
+  },
+  {
+    "closed_at": null,
+    "created_at": "2026-12-07T08:33:18Z",
+    "draft": false,
+    "id": 5687736294,
+    "issue_type": null,
+    "labels": [],
+    "number": 2106,
+    "pull_request": {},
+    "state": "open",
+    "title": "fix(stdlib): return the all-zero mask for a /0 subnet in ip_subnet",
+    "updated_at": "2026-12-07T14:15:32Z",
+    "user": {
+      "login": "arpitjain099"
+    }
+  },
+  {
+    "closed_at": null,
+    "created_at": "2026-12-07T19:36:51Z",
+    "id": 6854570329,
+    "issue_type": "Bug",
+    "labels": [
+      {
+        "color": "B8C88D",
+        "description": "Changes to the compiler",
+        "id": 8770318842022581189,
+        "name": "vrl:compiler"
+      },
+      {
+        "color": "B8C88D",
+        "description": "Changes to the type system",
+        "id": 4415283568476322878,
+        "name": "vrl:typedef"
+      }
+    ],
+    "number": 2107,
+    "state": "open",
+    "title": "Short-circuit operators (`||`, `&&`, `??`) merge RHS local assignments unconditionally into `TypeState`",
+    "updated_at": "2026-12-07T19:41:45Z",
+    "user": {
+      "login": "thomasqueirozb"
+    }
+  },
+  {
+    "closed_at": null,
+    "created_at": "2026-12-07T19:36:52Z",
+    "id": 6854570764,
+    "issue_type": "Bug",
+    "labels": [
+      {
+        "color": "B8C88D",
+        "description": "Changes to the compiler",
+        "id": 8770318842022581189,
+        "name": "vrl:compiler"
+      },
+      {
+        "color": "B8C88D",
+        "description": "Changes to the standard library",
+        "id": 8863369235281820815,
+        "name": "vrl:stdlib"
+      },
+      {
+        "color": "B8C88D",
+        "description": "Changes to the type system",
+        "id": 4415283568476322878,
+        "name": "vrl:typedef"
+      }
+    ],
+    "number": 2108,
+    "state": "open",
+    "title": "`del()` on a local variable does not update `TypeState`",
+    "updated_at": "2026-12-07T19:41:44Z",
+    "user": {
+      "login": "thomasqueirozb"
+    }
+  },
+  {
+    "closed_at": null,
+    "created_at": "2026-12-07T19:36:52Z",
+    "id": 6854570832,
+    "issue_type": "Bug",
+    "labels": [
+      {
+        "color": "B8C88D",
+        "description": "Changes to the compiler",
+        "id": 8770318842022581189,
+        "name": "vrl:compiler"
+      },
+      {
+        "color": "B8C88D",
+        "description": "Changes to the type system",
+        "id": 4415283568476322878,
+        "name": "vrl:typedef"
+      }
+    ],
+    "number": 2109,
+    "state": "open",
+    "title": "Closure mutations do not update caller `TypeState`",
+    "updated_at": "2026-12-07T19:36:54Z",
+    "user": {
+      "login": "thomasqueirozb"
+    }
+  },
+  {
+    "closed_at": null,
+    "created_at": "2026-12-07T19:36:52Z",
+    "id": 6854570831,
+    "issue_type": "Bug",
+    "labels": [
+      {
+        "color": "B8C88D",
+        "description": "Changes to the compiler",
+        "id": 8770318842022581189,
+        "name": "vrl:compiler"
+      },
+      {
+        "color": "B8C88D",
+        "description": "Changes to the type system",
+        "id": 4415283568476322878,
+        "name": "vrl:typedef"
+      }
+    ],
+    "number": 2110,
+    "state": "open",
+    "title": "Dynamic float arithmetic returns `ValueError::NanFloat` at runtime despite compiling as infallible",
+    "updated_at": "2026-12-07T19:37:28Z",
+    "user": {
+      "login": "thomasqueirozb"
     }
   }
 ]

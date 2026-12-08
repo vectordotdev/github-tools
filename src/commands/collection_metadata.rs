@@ -20,8 +20,7 @@ struct Collection {
     coverage: String,
     // Start of the last scan that covered the interval since the prior checkpoint.
     covered_through: Option<DateTime<Utc>>,
-    started_at: Option<DateTime<Utc>>,
-    #[serde(default)]
+    started_at: DateTime<Utc>,
     year_blobs: BTreeMap<String, String>,
 }
 
@@ -37,25 +36,15 @@ fn metadata_path(config: &Config, kind: &str) -> PathBuf {
 
 fn watermark(meta: &Collection, repo: &str, now: DateTime<Utc>) -> Result<Option<DateTime<Utc>>> {
     ensure!(
-        meta.repository == repo
+        meta.schema_version == 2
+            && meta.repository == repo
+            && meta.started_at <= meta.collected_at
             && meta.collected_at <= now
+            && meta.covered_through.is_none_or(|at| at <= meta.started_at)
             && matches!(meta.coverage.as_str(), "full" | "incremental"),
-        "Invalid collection checkpoint"
+        "Invalid v2 collection checkpoint"
     );
-    match meta.schema_version {
-        // Legacy incremental metadata records completion, but does not record
-        // the cutoff. A single full scan establishes continuous coverage.
-        1 => Ok((meta.coverage == "full").then_some(meta.collected_at)),
-        2 => {
-            ensure!(
-                meta.covered_through
-                    .is_none_or(|at| at <= meta.collected_at),
-                "Checkpoint exceeds collection time"
-            );
-            Ok(meta.covered_through)
-        }
-        version => anyhow::bail!("Unsupported collection schema {version}"),
-    }
+    Ok(meta.covered_through)
 }
 
 // Read the published baseline, never a timestamp left by a partial local run.
@@ -81,10 +70,7 @@ fn published(config: &Config, kind: &str) -> Result<Option<DateTime<Utc>>> {
         &format!("{}/{}", config.org, config.repo),
         Utc::now(),
     )?;
-    if meta.schema_version == 2
-        && through.is_some()
-        && meta.year_blobs != year_blobs(&root(config).join(kind))?
-    {
+    if through.is_some() && meta.year_blobs != year_blobs(&root(config).join(kind))? {
         return Ok(None);
     }
     Ok(through)
@@ -136,7 +122,7 @@ pub(super) fn collect(
             schema_version: 2,
             repository: format!("{}/{}", config.org, config.repo),
             collected_at: Utc::now(),
-            started_at: Some(started),
+            started_at: started,
             coverage: if effective.is_some() {
                 "incremental"
             } else {
@@ -207,38 +193,22 @@ mod tests {
         format!("2026-12-{day:02}T12:00:00Z").parse().unwrap()
     }
     #[test]
-    fn an_incremental_legacy_export_needs_a_full_initial_baseline() {
-        let mut meta = serde_json::json!({"schemaVersion":1,"repository":"o/r","coverage":"incremental","collectedAt":at(4)});
-        assert_eq!(
-            watermark(
-                &serde_json::from_value(meta.clone()).unwrap(),
-                "o/r",
-                at(18)
-            )
-            .unwrap(),
-            None
-        );
-        meta["coverage"] = serde_json::json!("full");
-        assert_eq!(
-            watermark(
-                &serde_json::from_value(meta.clone()).unwrap(),
-                "o/r",
-                at(18)
-            )
-            .unwrap(),
-            Some(at(4))
-        );
-        meta["schemaVersion"] = serde_json::json!(2);
-        meta["coveredThrough"] = serde_json::json!(at(3));
-        assert_eq!(
-            watermark(
-                &serde_json::from_value(meta.clone()).unwrap(),
-                "o/r",
-                at(18)
-            )
-            .unwrap(),
-            Some(at(3))
-        );
+    fn only_v2_metadata_with_consistent_scan_dates_can_advance_coverage() {
+        let mut meta = Collection {
+            schema_version: 2,
+            repository: "o/r".into(),
+            started_at: at(4),
+            collected_at: at(5),
+            coverage: "incremental".into(),
+            covered_through: Some(at(3)),
+            year_blobs: BTreeMap::new(),
+        };
+        assert_eq!(watermark(&meta, "o/r", at(18)).unwrap(), Some(at(3)));
+        meta.schema_version = 1;
+        assert!(watermark(&meta, "o/r", at(18)).is_err());
+        meta.schema_version = 2;
+        meta.covered_through = Some(at(5));
+        assert!(watermark(&meta, "o/r", at(18)).is_err());
     }
     #[test]
     fn missed_weeks_resume_each_source_with_overlap_and_preserve_wider_requests() {

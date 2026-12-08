@@ -178,7 +178,7 @@ Fetches merge directly into the committed snapshot layout:
 - Issues/PRs: `data/{owner}_{repo}/issues/{year}.json`
 - Discussions: `data/{owner}_{repo}/discussions/{year}.json`
 
-Start from an up-to-date published checkout. Weekly `fetch-all --resume` reads the issue/PR and discussion checkpoints separately from the common ancestor of the checkout and `origin/main`. Each source starts one day before its last covered scan. A skipped week therefore widens the next fetch. Missing checkpoints, a working year-file set that differs from its v2 checkpoint, and legacy incremental checkpoints trigger a full scan. `fetch-all --since 30d` also covers any earlier checkpoint. With neither flag, `fetch-all` does a full scan.
+Start from an up-to-date published checkout. Weekly `fetch-all --resume` reads the issue/PR and discussion checkpoints separately from the common ancestor of the checkout and `origin/main`. Each source starts one day before its last covered scan. A skipped week therefore widens the next fetch. A missing checkpoint or a year-file set that differs from its published checkpoint triggers a full scan. `fetch-all --since 30d` also covers any earlier checkpoint. With neither flag, `fetch-all` does a full scan.
 
 The standalone fetch commands honor their explicit cutoff. A narrow manual scan can refresh individual records while leaving the continuous-coverage checkpoint at its earlier date. Successful detailed collections record their scan start, completion, coverage checkpoint and the exact Git blob IDs for their saved year files. Publish the metadata and its year files together. Fresh records replace matching numbers while older records are retained.
 All saved JSON uses alphabetical object keys, including nested objects, so response key order cannot create diffs. Array order is unchanged.
@@ -444,7 +444,7 @@ counts; drafts are excluded. Access and pagination failures preserve the prior
 file. Authentication uses `GITHUB_TOKEN` or existing `gh` credentials and must
 permit reading the target repository's collaborators.
 
-Each successful collection records a dated observation using the permissions checked that day. Existing dates retain their counts and permission-check dates. On the first update of an older export, its original classification date applies to its legacy points. Missing weeks stay empty and a successful same-day rerun replaces that day's observation.
+Each successful collection records a dated observation using the permissions checked that day. The observation date is also the permission-check date. Later runs retain earlier days’ counts. Missing weeks stay empty and a successful same-day rerun replaces that day's observation.
 
 ### Outstanding history
 
@@ -452,7 +452,7 @@ Each successful collection records a dated observation using the permissions che
 
 `fetch-all` runs this collector once. Individual issue and discussion refreshes update their own year files and collection metadata. Current backlog counts have their own observation times and can differ from the retained year files, for example when an old open record disappears from GitHub.
 
-The first run preserves the published series and their legacy date provenance. New points use `dateBasis: observed`. Each series keeps one observation per UTC day. A failed series records an unavailable result and makes the command exit unsuccessfully. Successful siblings survive retries, including a measured zero. A missed run leaves a gap. The next successful run adds observations on its actual dates.
+History begins with the first v2 measurement. Each point contains its collection timestamp, total and any unavailable reason. Each series keeps one observation per UTC day. A failed series records an unavailable result and makes the command exit unsuccessfully. Successful siblings survive retries, including a measured zero. A missed run leaves a gap. The next successful run adds observations on its actual dates.
 
 ### PR interest snapshots
 
