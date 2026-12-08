@@ -173,14 +173,14 @@ for repo in vectordotdev/vector vectordotdev/vrl quickwit-oss/quickwit quickwit-
 done
 ```
 
-Fetches merge directly into the committed snapshot layout:
+The collectors save one file per creation year in the repository.
 
 - Issues/PRs: `data/{owner}_{repo}/issues/{year}.json`
 - Discussions: `data/{owner}_{repo}/discussions/{year}.json`
 
 Start from an up-to-date published checkout. Weekly `fetch-all --resume` reads the issue/PR and discussion checkpoints separately from the common ancestor of the checkout and `origin/main`. Each source starts one day before its last covered scan. A skipped week therefore widens the next fetch. A missing checkpoint or a year-file set that differs from its published checkpoint triggers a full scan. `fetch-all --since 30d` also covers any earlier checkpoint. With neither flag, `fetch-all` does a full scan.
 
-The standalone fetch commands honor their explicit cutoff. A narrow manual scan can refresh individual records while leaving the continuous-coverage checkpoint at its earlier date. Successful detailed collections record their scan start, completion, coverage checkpoint and the exact Git blob IDs for their saved year files. Publish the metadata and its year files together. Fresh records replace matching numbers while older records are retained.
+The standalone fetch commands honor their explicit cutoff. Incremental scans update matching numbers and retain other saved records. A narrow manual scan can refresh individual records while leaving the continuous-coverage checkpoint at its earlier date. A successful full scan rebuilds the year files from the issues, PRs or discussions GitHub returned. Rows and entire years absent from that scan drop out. Successful detailed collections record their scan start, completion, coverage checkpoint and the exact Git blob IDs for their saved year files. Publish the metadata and its year files together.
 All saved JSON uses alphabetical object keys, including nested objects, so response key order cannot create diffs. Array order is unchanged.
 
 Issue/PR and discussion fetches reject HTTP or GraphQL failures, malformed API records, and invalid or repeated pagination cursors. Each command completes its requested pages, including all issue/PR label pages, before writing its snapshots. Issues use the API’s `since` filter. PRs and discussions traverse every page in creation order and apply the timestamp cutoff locally; the API’s update ordering does not consistently match its exposed timestamps. `fetch-all` still runs and saves its collectors sequentially.

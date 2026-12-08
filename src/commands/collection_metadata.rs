@@ -115,7 +115,11 @@ pub(super) fn collect(
         Some(at) => println!("Collecting {kind} updates since {at}"),
         None => println!("Collecting full {kind} history"),
     }
-    fetch(effective.map(|at| at.to_rfc3339()).as_deref(), &directory)?;
+    let blobs = collect_year_files(
+        &directory,
+        effective.map(|at| at.to_rfc3339()).as_deref(),
+        fetch,
+    )?;
     snapshots::save(
         &metadata_path(config, kind),
         &Collection {
@@ -130,7 +134,7 @@ pub(super) fn collect(
             }
             .into(),
             covered_through: next_watermark(previous, effective, started),
-            year_blobs: year_blobs(&directory)?,
+            year_blobs: blobs,
         },
     )
     .context("Saving collection checkpoint")
@@ -148,39 +152,76 @@ fn next_watermark(
     }
 }
 
-fn year_blobs(directory: &Path) -> Result<BTreeMap<String, String>> {
-    if !directory.exists() {
-        return Ok(BTreeMap::new());
+fn collect_year_files(
+    directory: &Path,
+    since: Option<&str>,
+    fetch: impl FnOnce(Option<&str>, &Path) -> Result<()>,
+) -> Result<BTreeMap<String, String>> {
+    if since.is_some() {
+        fetch(since, directory)?;
+        return year_blobs(directory);
     }
+
+    // Start full scans empty. Keep the published files in place until every page
+    // succeeds and the replacement partitions have been written and hashed.
+    fs::create_dir_all(directory)?;
+    let staged = tempfile::tempdir_in(directory)?;
+    fetch(None, staged.path())?;
+    let blobs = year_blobs(staged.path())?;
+    let previous = year_files(directory)?;
+    for name in blobs.keys() {
+        fs::rename(staged.path().join(name), directory.join(name))?;
+    }
+    for name in previous {
+        if !blobs.contains_key(&name) {
+            fs::remove_file(directory.join(name))?;
+        }
+    }
+    Ok(blobs)
+}
+
+fn year_files(directory: &Path) -> Result<Vec<String>> {
     let mut files = Vec::new();
-    for entry in fs::read_dir(directory)? {
-        let path = entry?.path();
-        if path
-            .file_name()
-            .and_then(|n| n.to_str())
-            .and_then(|n| n.strip_suffix(".json"))
-            .is_some_and(|n| n.len() == 4 && n.bytes().all(|c| c.is_ascii_digit()))
+    let entries = match fs::read_dir(directory) {
+        Ok(entries) => entries,
+        Err(error) if error.kind() == std::io::ErrorKind::NotFound => return Ok(files),
+        Err(error) => return Err(error.into()),
+    };
+    for entry in entries {
+        let entry = entry?;
+        let name = entry.file_name();
+        if let Some(name) = name.to_str()
+            && name
+                .strip_suffix(".json")
+                .is_some_and(|year| year.len() == 4 && year.bytes().all(|c| c.is_ascii_digit()))
         {
-            files.push(path);
+            ensure!(
+                entry.file_type()?.is_file(),
+                "Expected a year file at {}",
+                entry.path().display()
+            );
+            files.push(name.to_owned());
         }
     }
     files.sort();
+    Ok(files)
+}
+
+fn year_blobs(directory: &Path) -> Result<BTreeMap<String, String>> {
+    let files = year_files(directory)?;
     let mut year_blobs = BTreeMap::new();
     if !files.is_empty() {
         let hashes = Command::new("git")
             .args(["hash-object", "--no-filters", "--"])
-            .args(&files)
+            .args(files.iter().map(|name| directory.join(name)))
             .output()?;
         ensure!(hashes.status.success(), "Could not hash saved year files");
         let hashes = std::str::from_utf8(&hashes.stdout)?
             .lines()
             .collect::<Vec<_>>();
         ensure!(hashes.len() == files.len(), "Incomplete saved file hashes");
-        for (path, hash) in files.iter().zip(hashes) {
-            year_blobs.insert(
-                path.file_name().unwrap().to_str().unwrap().to_owned(),
-                hash.to_owned(),
-            );
+        for (name, hash) in files.into_iter().zip(hashes) {
+            year_blobs.insert(name, hash.to_owned());
         }
     }
     Ok(year_blobs)
@@ -192,6 +233,66 @@ mod tests {
     fn at(day: u32) -> DateTime<Utc> {
         format!("2026-12-{day:02}T12:00:00Z").parse().unwrap()
     }
+
+    #[test]
+    fn full_scans_replace_rows_and_years_while_incremental_scans_keep_history() {
+        for cutoff in [None, Some("2026-12-01")] {
+            let dir = tempfile::tempdir().unwrap();
+            let saved = dir.path();
+            fs::write(saved.join("2024.json"), "[1]").unwrap();
+            fs::write(saved.join("2026.json"), "[2]").unwrap();
+            fs::write(saved.join("notes.json"), "keep").unwrap();
+
+            let blobs = collect_year_files(saved, cutoff, |since, output| {
+                assert_eq!(since, cutoff);
+                let path = output.join("2026.json");
+                let mut rows = if path.exists() {
+                    serde_json::from_slice::<Vec<u32>>(&fs::read(&path)?)?
+                } else {
+                    Vec::new()
+                };
+                rows.push(3);
+                fs::write(path, serde_json::to_vec(&rows)?)?;
+                Ok(())
+            })
+            .unwrap();
+
+            let incremental = cutoff.is_some();
+            assert_eq!(
+                fs::read_to_string(saved.join("2026.json")).unwrap(),
+                if incremental { "[2,3]" } else { "[3]" }
+            );
+            assert_eq!(saved.join("2024.json").exists(), incremental);
+            assert_eq!(
+                fs::read_to_string(saved.join("notes.json")).unwrap(),
+                "keep"
+            );
+            assert_eq!(blobs, year_blobs(saved).unwrap());
+            assert_eq!(blobs.len(), if incremental { 2 } else { 1 });
+        }
+    }
+
+    #[test]
+    fn failed_full_scan_keeps_previous_files_and_successful_empty_retry_clears_them() {
+        let dir = tempfile::tempdir().unwrap();
+        let saved = dir.path();
+        fs::write(saved.join("2020.json"), "[1]").unwrap();
+        let before = year_blobs(saved).unwrap();
+        let failed = collect_year_files(saved, None, |_, output| {
+            fs::write(output.join("2021.json"), "[2]")?;
+            anyhow::bail!("incomplete collection")
+        });
+        assert!(failed.is_err());
+        assert_eq!(year_blobs(saved).unwrap(), before);
+
+        assert!(
+            collect_year_files(saved, None, |_, _| Ok(()))
+                .unwrap()
+                .is_empty()
+        );
+        assert!(year_files(saved).unwrap().is_empty());
+    }
+
     #[test]
     fn only_v2_metadata_with_consistent_scan_dates_can_advance_coverage() {
         let mut meta = Collection {
