@@ -322,15 +322,6 @@ enum PurgeDockerHubTarget {
         #[arg(long, help = "Skip confirmation prompt")]
         yes: bool,
     },
-    /// Purge old vector-dev images from Docker Hub
-    VectorDev {
-        #[arg(long, default_value = "30")]
-        older_than: u32,
-        #[arg(long)]
-        dry_run: bool,
-        #[arg(long, help = "Skip confirmation prompt")]
-        yes: bool,
-    },
 }
 
 #[derive(Subcommand)]
@@ -529,21 +520,6 @@ fn main() -> Result<()> {
                                 dry_run,
                                 yes,
                                 |t| t.starts_with("nightly"),
-                            )
-                        }
-                        PurgeDockerHubTarget::VectorDev { older_than, dry_run, yes } => {
-                            let dh_repo = std::env::var("DOCKERHUB_VECTOR_DEV_REPO")
-                                .unwrap_or_else(|_| "timberio/vector-dev".to_string());
-                            purge::purge_dockerhub_images(
-                                &client,
-                                &dh_repo,
-                                &docker_username,
-                                &docker_password,
-                                Path::new("out/purge/vector_dev_dockerhub.jsonl"),
-                                older_than,
-                                dry_run,
-                                yes,
-                                |_| true,
                             )
                         }
                     }
