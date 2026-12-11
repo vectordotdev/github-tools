@@ -1,9 +1,9 @@
 {
-  "collectedAt": "2026-12-04T16:05:54.726660+00:00",
-  "excludedAwaitingAuthorPrs": 274,
-  "excludedBotPrs": 15,
-  "excludedDrafts": 131,
-  "openPrs": 526,
+  "collectedAt": "2026-12-11T15:09:47.108935+00:00",
+  "excludedAwaitingAuthorPrs": 280,
+  "excludedBotPrs": 23,
+  "excludedDrafts": 137,
+  "openPrs": 548,
   "prs": [
     {
       "createdAt": "2025-09-17T05:12:14+00:00",
@@ -40,12 +40,6 @@
       "number": 25724,
       "title": "enhancement(redis source): add pchannel pattern subscribe support",
       "updatedAt": "2026-11-27T19:35:40+00:00"
-    },
-    {
-      "createdAt": "2026-07-06T11:51:22+00:00",
-      "number": 25751,
-      "title": "feat(kafka source, kafka sink): support AWS MSK IAM auth via SASL/OAUTHBEARER",
-      "updatedAt": "2026-11-26T14:37:20+00:00"
     },
     {
       "createdAt": "2026-07-12T04:59:53+00:00",
@@ -108,12 +102,6 @@
       "updatedAt": "2026-11-13T13:13:06+00:00"
     },
     {
-      "createdAt": "2026-10-13T14:16:10+00:00",
-      "number": 26647,
-      "title": "fix(buffers): split oversized disk_v2 records instead of dropping all their events",
-      "updatedAt": "2026-12-04T09:36:15+00:00"
-    },
-    {
       "createdAt": "2026-10-15T12:51:16+00:00",
       "number": 26693,
       "title": "enhancement(redis source): add `list.batch_size` to read multiple list entries per round trip",
@@ -124,12 +112,6 @@
       "number": 26726,
       "title": "fix(postgres): retry batch on session termination and connection exceptions",
       "updatedAt": "2026-10-20T04:56:10+00:00"
-    },
-    {
-      "createdAt": "2026-10-22T08:46:55+00:00",
-      "number": 26797,
-      "title": "fix(kubernetes_logs source): annotate init and sidecar containers with container metadata",
-      "updatedAt": "2026-10-22T08:53:08+00:00"
     },
     {
       "createdAt": "2026-10-22T17:17:47+00:00",
@@ -156,16 +138,16 @@
       "updatedAt": "2026-10-29T06:29:00+00:00"
     },
     {
+      "createdAt": "2026-10-28T10:07:51+00:00",
+      "number": 26920,
+      "title": "enhancement(aws_sqs source): Adaptive polling concurrency (#13322)",
+      "updatedAt": "2026-12-08T15:15:38+00:00"
+    },
+    {
       "createdAt": "2026-10-28T19:19:02+00:00",
       "number": 26930,
       "title": "fix(file): reuse fingerprinted file handles",
       "updatedAt": "2026-11-04T18:59:02+00:00"
-    },
-    {
-      "createdAt": "2026-10-30T13:20:48+00:00",
-      "number": 26965,
-      "title": "enhancement(sinks): add a zstd window_log compression option",
-      "updatedAt": "2026-11-12T19:44:19+00:00"
     },
     {
       "createdAt": "2026-10-31T07:30:51+00:00",
@@ -198,12 +180,6 @@
       "updatedAt": "2026-11-08T03:35:36+00:00"
     },
     {
-      "createdAt": "2026-11-09T20:11:28+00:00",
-      "number": 27109,
-      "title": "feat(new sink): add OpsiMate sink",
-      "updatedAt": "2026-11-18T13:18:38+00:00"
-    },
-    {
       "createdAt": "2026-11-12T13:31:05+00:00",
       "number": 27145,
       "title": "fix(kafka sink): send no key when key_field is null",
@@ -220,6 +196,12 @@
       "number": 27244,
       "title": "fix(prometheus_remote_write): stop retaining histogram sample history",
       "updatedAt": "2026-11-18T02:51:11+00:00"
+    },
+    {
+      "createdAt": "2026-11-18T08:20:02+00:00",
+      "number": 27246,
+      "title": "feat(socket): add receive_concurrency to UDP source",
+      "updatedAt": "2026-12-08T07:37:58+00:00"
     },
     {
       "createdAt": "2026-11-18T12:22:05+00:00",
@@ -282,28 +264,22 @@
       "updatedAt": "2026-11-24T09:57:32+00:00"
     },
     {
-      "createdAt": "2026-11-23T23:42:16+00:00",
-      "number": 27306,
-      "title": "feat(http sink): support OAuth 2.0 client credentials in auth",
-      "updatedAt": "2026-12-03T18:18:55+00:00"
+      "createdAt": "2026-11-24T16:48:10+00:00",
+      "number": 27316,
+      "title": "fix(file source): preserve line start offset, multi-byte delimiter, and discard state across EOF",
+      "updatedAt": "2026-12-05T15:37:55+00:00"
     },
     {
-      "createdAt": "2026-11-24T16:05:21+00:00",
-      "number": 27313,
-      "title": "chore(datadog_metrics sink): name the internal metrics origin service",
-      "updatedAt": "2026-12-01T18:50:33+00:00"
+      "createdAt": "2026-11-24T16:51:30+00:00",
+      "number": 27317,
+      "title": "fix(file source): avoid remove_after deleting files with buffered partial lines or oversized discards",
+      "updatedAt": "2026-12-07T17:37:05+00:00"
     },
     {
       "createdAt": "2026-11-25T12:47:57+00:00",
       "number": 27330,
       "title": "fix(codec/otlp): map NaN metric values to NO_RECORDED_VALUE instead of erroring",
       "updatedAt": "2026-11-25T14:28:46+00:00"
-    },
-    {
-      "createdAt": "2026-11-26T00:47:18+00:00",
-      "number": 27340,
-      "title": "fix(windows_event_log): checkpoint forwarded events by subscription",
-      "updatedAt": "2026-12-01T16:10:10+00:00"
     },
     {
       "createdAt": "2026-11-26T12:59:08+00:00",
@@ -322,24 +298,6 @@
       "number": 27350,
       "title": "fix(docker_logs source): resume from the last log after a transient stream error",
       "updatedAt": "2026-11-28T16:44:56+00:00"
-    },
-    {
-      "createdAt": "2026-11-28T19:29:22+00:00",
-      "number": 27353,
-      "title": "fix(gcp): respect proxy configuration for implicit credentials",
-      "updatedAt": "2026-12-01T16:34:11+00:00"
-    },
-    {
-      "createdAt": "2026-11-28T23:23:04+00:00",
-      "number": 27355,
-      "title": "fix(file source): validate glob patterns on build and extract shared file server helper",
-      "updatedAt": "2026-12-02T15:42:29+00:00"
-    },
-    {
-      "createdAt": "2026-11-28T23:52:14+00:00",
-      "number": 27356,
-      "title": "feat(new source): add kubernetes_audit_logs source",
-      "updatedAt": "2026-11-29T17:44:31+00:00"
     },
     {
       "createdAt": "2026-11-30T21:07:21+00:00",
@@ -366,24 +324,6 @@
       "updatedAt": "2026-12-01T20:52:26+00:00"
     },
     {
-      "createdAt": "2026-12-02T06:52:00+00:00",
-      "number": 27403,
-      "title": "feat(vector source): allow serving a reloadable TLS acceptor",
-      "updatedAt": "2026-12-04T07:02:25+00:00"
-    },
-    {
-      "createdAt": "2026-12-02T08:28:42+00:00",
-      "number": 27404,
-      "title": "fix(grpc sources): close aged connections with an HTTP/2 GOAWAY",
-      "updatedAt": "2026-12-04T10:09:45+00:00"
-    },
-    {
-      "createdAt": "2026-12-02T13:01:51+00:00",
-      "number": 27407,
-      "title": "fix(buffers): flush disk buffer writes before notifying the reader",
-      "updatedAt": "2026-12-02T13:43:41+00:00"
-    },
-    {
       "createdAt": "2026-12-02T20:24:51+00:00",
       "number": 27421,
       "title": "fix(prometheus_remote_write source): skip series with NaN counts when skip_nan_values is on",
@@ -396,62 +336,122 @@
       "updatedAt": "2026-12-03T15:36:20+00:00"
     },
     {
-      "createdAt": "2026-12-03T19:34:53+00:00",
-      "number": 27434,
-      "title": "fix(remap transform): don't panic when a rejected metric edit fails the program",
-      "updatedAt": "2026-12-03T21:25:04+00:00"
-    },
-    {
-      "createdAt": "2026-12-03T23:17:17+00:00",
-      "number": 27435,
-      "title": "fix(topology): Apply fanout control messages while transforms are idle",
-      "updatedAt": "2026-12-03T23:21:23+00:00"
-    },
-    {
-      "createdAt": "2026-12-03T23:21:52+00:00",
-      "number": 27436,
-      "title": "fix(buffers): Wait for data file writes before waking the disk reader",
-      "updatedAt": "2026-12-03T23:25:44+00:00"
-    },
-    {
       "createdAt": "2026-12-04T00:43:08+00:00",
       "number": 27437,
       "title": "fix(file source): don't resume from another file's checkpoint after inode reuse",
-      "updatedAt": "2026-12-04T04:50:01+00:00"
+      "updatedAt": "2026-12-09T02:13:18+00:00"
     },
     {
       "createdAt": "2026-12-04T02:37:17+00:00",
       "number": 27438,
       "title": "fix(reduce transform): reject invalid group_by paths",
-      "updatedAt": "2026-12-04T02:39:44+00:00"
+      "updatedAt": "2026-12-07T17:49:19+00:00"
     },
     {
       "createdAt": "2026-12-04T06:16:54+00:00",
       "number": 27439,
       "title": "fix(observability): reuse per-thread allocation stats storage after thread exit",
-      "updatedAt": "2026-12-04T06:50:47+00:00"
+      "updatedAt": "2026-12-07T17:32:45+00:00"
     },
     {
-      "createdAt": "2026-12-04T09:23:47+00:00",
-      "number": 27440,
-      "title": "enhancement(websocket): add custom headers support for websocket source and sink",
-      "updatedAt": "2026-12-04T15:17:32+00:00"
+      "createdAt": "2026-12-05T07:56:04+00:00",
+      "number": 27457,
+      "title": "fix(docker_logs source): merge partial events when log_namespace is enabled",
+      "updatedAt": "2026-12-05T07:58:28+00:00"
     },
     {
-      "createdAt": "2026-12-04T12:36:09+00:00",
-      "number": 27441,
-      "title": "test(e2e): check datadog trace relay against rfc target and known gaps",
-      "updatedAt": "2026-12-04T12:46:48+00:00"
+      "createdAt": "2026-12-06T18:27:46+00:00",
+      "number": 27459,
+      "title": "Enforce length limits in character-deliminated framing",
+      "updatedAt": "2026-12-07T17:58:21+00:00"
     },
     {
-      "createdAt": "2026-12-04T12:53:04+00:00",
-      "number": 27443,
-      "title": "perf(tls): share one system root certificate store across TLS connectors",
-      "updatedAt": "2026-12-04T16:05:36+00:00"
+      "createdAt": "2026-12-07T06:53:36+00:00",
+      "number": 27460,
+      "title": "Logstash sink",
+      "updatedAt": "2026-12-08T16:14:51+00:00"
+    },
+    {
+      "createdAt": "2026-12-07T22:42:14+00:00",
+      "number": 27471,
+      "title": "chore(secrets): use python3 for exec backend tests on non-Windows hosts",
+      "updatedAt": "2026-12-08T18:24:12+00:00"
+    },
+    {
+      "createdAt": "2026-12-07T22:42:16+00:00",
+      "number": 27472,
+      "title": "refactor(syslog, splunk_hec sources): use const for field names",
+      "updatedAt": "2026-12-08T18:24:36+00:00"
+    },
+    {
+      "createdAt": "2026-12-08T20:06:28+00:00",
+      "number": 27483,
+      "title": "feat(opentelemetry sink): export traces over OTLP/gRPC",
+      "updatedAt": "2026-12-08T21:00:56+00:00"
+    },
+    {
+      "createdAt": "2026-12-08T20:58:18+00:00",
+      "number": 27485,
+      "title": "test(opentelemetry sink): add Collector-backed gRPC coverage",
+      "updatedAt": "2026-12-08T21:41:21+00:00"
+    },
+    {
+      "createdAt": "2026-12-09T14:33:13+00:00",
+      "number": 27498,
+      "title": "feat(datadog-proto, vector-core): add TraceLayout::DatadogIdx and idx-native event conversions",
+      "updatedAt": "2026-12-09T17:26:47+00:00"
+    },
+    {
+      "createdAt": "2026-12-09T14:35:48+00:00",
+      "number": 27499,
+      "title": "feat(datadog_agent, datadog_traces): support idx-native trace layout via traces_layout",
+      "updatedAt": "2026-12-09T18:04:20+00:00"
+    },
+    {
+      "createdAt": "2026-12-09T15:27:38+00:00",
+      "number": 27501,
+      "title": "chore(ci): run opentelemetry-traces-multiservice e2e in merge queue",
+      "updatedAt": "2026-12-09T17:52:13+00:00"
+    },
+    {
+      "createdAt": "2026-12-09T18:23:07+00:00",
+      "number": 27502,
+      "title": "perf(codecs): only search native JSON messages that can hold deprecated fields",
+      "updatedAt": "2026-12-09T18:26:38+00:00"
+    },
+    {
+      "createdAt": "2026-12-09T18:59:03+00:00",
+      "number": 27504,
+      "title": "fix(sources): share lazily-initialized ListenFd across socket binds",
+      "updatedAt": "2026-12-09T19:24:10+00:00"
+    },
+    {
+      "createdAt": "2026-12-10T17:52:16+00:00",
+      "number": 27517,
+      "title": "fix(topology): Stop draining disk-buffered sinks before re-adding them",
+      "updatedAt": "2026-12-10T23:02:27+00:00"
+    },
+    {
+      "createdAt": "2026-12-10T20:32:38+00:00",
+      "number": 27520,
+      "title": "fix(splunk_hec source): release ACK reservations on rejected events",
+      "updatedAt": "2026-12-11T10:12:54+00:00"
+    },
+    {
+      "createdAt": "2026-12-10T23:28:18+00:00",
+      "number": 27522,
+      "title": "perf(prometheus_exporter sink): batch event ingestion and update metrics in place",
+      "updatedAt": "2026-12-11T07:08:23+00:00"
+    },
+    {
+      "createdAt": "2026-12-11T06:07:15+00:00",
+      "number": 27523,
+      "title": "feat(sinks): make file sink sync on idle close optional",
+      "updatedAt": "2026-12-11T06:10:36+00:00"
     }
   ],
   "repository": "vectordotdev/vector",
-  "reviewedPrs": 32,
+  "reviewedPrs": 34,
   "schemaVersion": 1,
   "unknownPrs": 0
 }

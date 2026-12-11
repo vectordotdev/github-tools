@@ -1,5 +1,5 @@
 {
-  "collectedAt": "2026-12-04T16:05:01.925030+00:00",
+  "collectedAt": "2026-12-11T15:09:04.608596+00:00",
   "issues": [
     {
       "number": 33,
@@ -300,7 +300,7 @@
       "reactions": 69,
       "title": "New `kubernetes_system_events` source",
       "unattributedComments": 1,
-      "uniqueCommenters": 20
+      "uniqueCommenters": 21
     },
     {
       "number": 1301,
@@ -605,7 +605,7 @@
     },
     {
       "number": 1772,
-      "reactions": 91,
+      "reactions": 92,
       "title": "Support dead letter queue on sinks",
       "unattributedComments": 0,
       "uniqueCommenters": 23
@@ -3677,13 +3677,6 @@
       "uniqueCommenters": 2
     },
     {
-      "number": 9040,
-      "reactions": 3,
-      "title": "The `socket` sink seems to sometimes drop events if the connection is interrupted unexpectedly",
-      "unattributedComments": 0,
-      "uniqueCommenters": 2
-    },
-    {
       "number": 9043,
       "reactions": 0,
       "title": "Elasticsearch Scripted Updates",
@@ -5900,7 +5893,7 @@
       "reactions": 13,
       "title": "New transform: trace to metric",
       "unattributedComments": 0,
-      "uniqueCommenters": 3
+      "uniqueCommenters": 4
     },
     {
       "number": 12731,
@@ -7094,7 +7087,7 @@
     },
     {
       "number": 14832,
-      "reactions": 5,
+      "reactions": 6,
       "title": "Allow configuration of TLS mozilla acceptor settings",
       "unattributedComments": 0,
       "uniqueCommenters": 2
@@ -8301,7 +8294,7 @@
       "reactions": 0,
       "title": "Update field names created by sources to use `const`",
       "unattributedComments": 0,
-      "uniqueCommenters": 5
+      "uniqueCommenters": 6
     },
     {
       "number": 17236,
@@ -8372,13 +8365,6 @@
       "title": "Support sending OpenTelemetry traces",
       "unattributedComments": 0,
       "uniqueCommenters": 2
-    },
-    {
-      "number": 17310,
-      "reactions": 20,
-      "title": "Support sending OpenTelemetry metrics",
-      "unattributedComments": 0,
-      "uniqueCommenters": 8
     },
     {
       "number": 17313,
@@ -9039,13 +9025,6 @@
       "uniqueCommenters": 3
     },
     {
-      "number": 18665,
-      "reactions": 4,
-      "title": "`kubernetes.container_image` and `kubernetes.container_id` labels not available for init containers in `kubernetes_logs` source",
-      "unattributedComments": 0,
-      "uniqueCommenters": 5
-    },
-    {
       "number": 18666,
       "reactions": 0,
       "title": "Improve codecs testing to include special/problem values",
@@ -9323,7 +9302,7 @@
       "reactions": 2,
       "title": "Loki sink shouldn't convert label names to lowercase during template expansion",
       "unattributedComments": 0,
-      "uniqueCommenters": 5
+      "uniqueCommenters": 6
     },
     {
       "number": 19041,
@@ -10118,7 +10097,7 @@
     },
     {
       "number": 20322,
-      "reactions": 3,
+      "reactions": 4,
       "title": "Tiered buffers on overflow two bugs",
       "unattributedComments": 0,
       "uniqueCommenters": 5
@@ -10188,7 +10167,7 @@
     },
     {
       "number": 20394,
-      "reactions": 9,
+      "reactions": 10,
       "title": "Add concurrent batching to the `file` sink",
       "unattributedComments": 0,
       "uniqueCommenters": 4
@@ -10363,7 +10342,7 @@
     },
     {
       "number": 20784,
-      "reactions": 8,
+      "reactions": 9,
       "title": "Batch writes in the `file` sink",
       "unattributedComments": 0,
       "uniqueCommenters": 2
@@ -11018,13 +10997,6 @@
       "title": "Prometheus scrape does not support retry or retry-after",
       "unattributedComments": 0,
       "uniqueCommenters": 1
-    },
-    {
-      "number": 22006,
-      "reactions": 23,
-      "title": "On kafka consumer rebalance, Vector consumer stops consuming.",
-      "unattributedComments": 0,
-      "uniqueCommenters": 6
     },
     {
       "number": 22008,
@@ -11685,13 +11657,6 @@
       "uniqueCommenters": 2
     },
     {
-      "number": 22946,
-      "reactions": 10,
-      "title": "Event stuck in buffer and remains unprocessed",
-      "unattributedComments": 0,
-      "uniqueCommenters": 5
-    },
-    {
       "number": 22950,
       "reactions": 0,
       "title": "Changing http sink encoding from json to protobuf causes a dramatic increase in CPU",
@@ -11844,13 +11809,6 @@
       "title": "Add an exclusion option to all transforms & sinks",
       "unattributedComments": 0,
       "uniqueCommenters": 0
-    },
-    {
-      "number": 23062,
-      "reactions": 31,
-      "title": "Support gRPC in the OTEL sink",
-      "unattributedComments": 0,
-      "uniqueCommenters": 2
     },
     {
       "number": 23068,
@@ -12112,15 +12070,8 @@
       "uniqueCommenters": 0
     },
     {
-      "number": 23365,
-      "reactions": 5,
-      "title": "Metrics Opentelemetry sink is failing to push metrics with Bad Request error",
-      "unattributedComments": 0,
-      "uniqueCommenters": 4
-    },
-    {
       "number": 23368,
-      "reactions": 7,
+      "reactions": 8,
       "title": "Expose AMQP message properties (headers)",
       "unattributedComments": 0,
       "uniqueCommenters": 1
@@ -12145,13 +12096,6 @@
       "title": "Host Metrics in Docker container with mounted /sys /proc still reporting container network interface statistics",
       "unattributedComments": 0,
       "uniqueCommenters": 2
-    },
-    {
-      "number": 23421,
-      "reactions": 1,
-      "title": "possibility to enable or disable force lowercase for labels on loki sink",
-      "unattributedComments": 0,
-      "uniqueCommenters": 1
     },
     {
       "number": 23426,
@@ -12246,10 +12190,10 @@
     },
     {
       "number": 23605,
-      "reactions": 5,
+      "reactions": 6,
       "title": "Events remain stuck in buffer, not flushed to Kafka sink when source finishes",
       "unattributedComments": 0,
-      "uniqueCommenters": 0
+      "uniqueCommenters": 1
     },
     {
       "number": 23613,
@@ -12410,7 +12354,7 @@
       "reactions": 4,
       "title": "Add OpAMP (Open Agent Management Protocol) Extension Support",
       "unattributedComments": 0,
-      "uniqueCommenters": 1
+      "uniqueCommenters": 2
     },
     {
       "number": 23757,
@@ -12651,13 +12595,6 @@
       "uniqueCommenters": 0
     },
     {
-      "number": 24153,
-      "reactions": 4,
-      "title": "Source Host Metrics in OTEL format",
-      "unattributedComments": 0,
-      "uniqueCommenters": 1
-    },
-    {
       "number": 24193,
       "reactions": 0,
       "title": "Kafka sink loosing messages, sometimes locks, during reliability testing",
@@ -12759,13 +12696,6 @@
       "number": 24310,
       "reactions": 5,
       "title": "Kafka source (v0.51.0) fails SCRAM-SHA-512 SASL authentication when connecting to AWS MSK (Kafka 4.0)",
-      "unattributedComments": 0,
-      "uniqueCommenters": 1
-    },
-    {
-      "number": 24320,
-      "reactions": 2,
-      "title": "Support Log Classes for CloudWatch Logs",
       "unattributedComments": 0,
       "uniqueCommenters": 1
     },
@@ -12889,13 +12819,6 @@
       "uniqueCommenters": 2
     },
     {
-      "number": 24417,
-      "reactions": 6,
-      "title": "OpenTelemetry logs: EventName is being dropped by Vector",
-      "unattributedComments": 0,
-      "uniqueCommenters": 0
-    },
-    {
       "number": 24418,
       "reactions": 0,
       "title": "Sink:Clickhouse support Int128 type in arrow_stream format",
@@ -12971,13 +12894,6 @@
       "title": "Tracking issue: Shell completion for different packaging",
       "unattributedComments": 0,
       "uniqueCommenters": 0
-    },
-    {
-      "number": 24515,
-      "reactions": 12,
-      "title": "Support OTLP transform for opentelemetry sink",
-      "unattributedComments": 0,
-      "uniqueCommenters": 5
     },
     {
       "number": 24531,
@@ -13296,7 +13212,7 @@
     },
     {
       "number": 24981,
-      "reactions": 4,
+      "reactions": 5,
       "title": "Incomplete log records in Kubernetes",
       "unattributedComments": 0,
       "uniqueCommenters": 0
@@ -13659,13 +13575,6 @@
       "uniqueCommenters": 0
     },
     {
-      "number": 25622,
-      "reactions": 0,
-      "title": "`host_metrics` source is not forwarded to opentelemetry sink",
-      "unattributedComments": 0,
-      "uniqueCommenters": 0
-    },
-    {
       "number": 25633,
       "reactions": 0,
       "title": "RFE: Allow selecting between vendored and system OpenSSL at build time",
@@ -13827,13 +13736,6 @@
       "uniqueCommenters": 0
     },
     {
-      "number": 25986,
-      "reactions": 0,
-      "title": "Support overwriting x-ms-version header in azure_blob sink",
-      "unattributedComments": 0,
-      "uniqueCommenters": 1
-    },
-    {
       "number": 25987,
       "reactions": 0,
       "title": "Mezmo Sink: Log level/severity is not included",
@@ -13870,7 +13772,7 @@
     },
     {
       "number": 26102,
-      "reactions": 7,
+      "reactions": 8,
       "title": "Support for new Chronicle ingestion api",
       "unattributedComments": 0,
       "uniqueCommenters": 0
@@ -14020,7 +13922,7 @@
       "reactions": 4,
       "title": "Drop_newest discards not recorded in buffer_received or buffer_discarded metrics for non blocking disk buffers",
       "unattributedComments": 0,
-      "uniqueCommenters": 0
+      "uniqueCommenters": 1
     },
     {
       "number": 26353,
@@ -14157,7 +14059,7 @@
     },
     {
       "number": 26636,
-      "reactions": 1,
+      "reactions": 2,
       "title": "disk_v2 buffer reader stops advancing after \"Last written record was unable to be deserialized\"; buffer fills and blocks the source, with no further logs",
       "unattributedComments": 0,
       "uniqueCommenters": 0
@@ -14398,7 +14300,7 @@
       "reactions": 0,
       "title": "feat(source:okta): Add configurable limit parameter for page size",
       "unattributedComments": 0,
-      "uniqueCommenters": 0
+      "uniqueCommenters": 1
     },
     {
       "number": 27090,
@@ -14642,6 +14544,69 @@
       "number": 27444,
       "reactions": 0,
       "title": "Add Collector-backed tests for the OTLP/gRPC sink",
+      "unattributedComments": 0,
+      "uniqueCommenters": 1
+    },
+    {
+      "number": 27461,
+      "reactions": 1,
+      "title": "Maintain repo definition and signing keys in extrepo?",
+      "unattributedComments": 0,
+      "uniqueCommenters": 0
+    },
+    {
+      "number": 27470,
+      "reactions": 0,
+      "title": "splunk_hec source: `channel` metadata is written to `%splunk_hec.splunk_channel` but the schema declares `%splunk_hec.channel` (Vector log namespace)",
+      "unattributedComments": 0,
+      "uniqueCommenters": 0
+    },
+    {
+      "number": 27474,
+      "reactions": 0,
+      "title": "Support OTLP/gRPC trace export in the OpenTelemetry sink",
+      "unattributedComments": 0,
+      "uniqueCommenters": 1
+    },
+    {
+      "number": 27477,
+      "reactions": 0,
+      "title": "kubernetes_logs: CRI parser match failures discard events without incrementing discarded-events counter",
+      "unattributedComments": 0,
+      "uniqueCommenters": 0
+    },
+    {
+      "number": 27487,
+      "reactions": 0,
+      "title": "Socket source: systemd FD handoff fails when a fixed TCP listener starts alongside inherited UDP",
+      "unattributedComments": 0,
+      "uniqueCommenters": 1
+    },
+    {
+      "number": 27505,
+      "reactions": 0,
+      "title": "goauth 0.17 upgrade can break GCP token fetches behind proxies",
+      "unattributedComments": 0,
+      "uniqueCommenters": 0
+    },
+    {
+      "number": 27510,
+      "reactions": 0,
+      "title": "prometheus_exporter sink: utilization saturates while pod CPU stays low; scaling out helps, aggregate makes it worse",
+      "unattributedComments": 0,
+      "uniqueCommenters": 1
+    },
+    {
+      "number": 27519,
+      "reactions": 0,
+      "title": "splunk_hec source retains unreturned ACKs after rejected event requests",
+      "unattributedComments": 0,
+      "uniqueCommenters": 0
+    },
+    {
+      "number": 27525,
+      "reactions": 0,
+      "title": "clickhouse sink: arrow_stream format fails on tables with IPv4/IPv6 columns",
       "unattributedComments": 0,
       "uniqueCommenters": 0
     }

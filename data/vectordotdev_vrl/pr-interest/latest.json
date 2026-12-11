@@ -1,7 +1,7 @@
 {
-  "collectedAt": "2026-12-04T16:04:35.579762+00:00",
-  "excludedDrafts": 16,
-  "openPrs": 46,
+  "collectedAt": "2026-12-11T15:04:01.909029+00:00",
+  "excludedDrafts": 19,
+  "openPrs": 50,
   "prs": [
     {
       "linkedIssues": [],
@@ -221,7 +221,7 @@
       "title": "chore(compiler): perf speedup through type-state sharing",
       "unattributedComments": 0,
       "uniqueCommenters": 3,
-      "updatedAt": "2026-11-25T16:44:59+00:00"
+      "updatedAt": "2026-12-07T14:25:08+00:00"
     },
     {
       "linkedIssues": [
@@ -258,8 +258,8 @@
       "reactions": 1,
       "title": "feat(stdlib): add encode_xml",
       "unattributedComments": 0,
-      "uniqueCommenters": 1,
-      "updatedAt": "2026-10-09T15:19:47+00:00"
+      "uniqueCommenters": 0,
+      "updatedAt": "2026-12-11T14:26:54+00:00"
     },
     {
       "linkedIssues": [],
@@ -268,16 +268,16 @@
       "title": "enhancement(value): store objects in a sorted vector with inline keys",
       "unattributedComments": 0,
       "uniqueCommenters": 2,
-      "updatedAt": "2026-11-19T18:32:03+00:00"
+      "updatedAt": "2026-12-08T18:05:14+00:00"
     },
     {
       "linkedIssues": [],
       "number": 2032,
       "reactions": 2,
-      "title": "enhancement(compiler): cache structurally-constant object literals",
+      "title": "perf(compiler): cache structurally-constant object literals",
       "unattributedComments": 0,
       "uniqueCommenters": 3,
-      "updatedAt": "2026-12-04T14:36:42+00:00"
+      "updatedAt": "2026-12-11T14:45:02+00:00"
     },
     {
       "linkedIssues": [],
@@ -294,8 +294,8 @@
       "reactions": 3,
       "title": "enhancement(stdlib): Optimize `unnest` to avoid redundant clones and map/key churn",
       "unattributedComments": 0,
-      "uniqueCommenters": 1,
-      "updatedAt": "2026-12-01T02:58:27+00:00"
+      "uniqueCommenters": 2,
+      "updatedAt": "2026-12-11T14:36:54+00:00"
     },
     {
       "linkedIssues": [],
@@ -304,7 +304,7 @@
       "title": "perf(stdlib): avoid full-payload clones and owned path construction in `get`",
       "unattributedComments": 0,
       "uniqueCommenters": 2,
-      "updatedAt": "2026-12-03T21:58:08+00:00"
+      "updatedAt": "2026-12-05T14:41:15+00:00"
     },
     {
       "linkedIssues": [],
@@ -313,16 +313,7 @@
       "title": "enhancement(stdlib): Optimise del to eliminate cloning and redundant lookups",
       "unattributedComments": 0,
       "uniqueCommenters": 1,
-      "updatedAt": "2026-12-01T19:59:19+00:00"
-    },
-    {
-      "linkedIssues": [],
-      "number": 2087,
-      "reactions": 2,
-      "title": "enhancement(value): avoid a temporary Vec when building an ObjectMap from an array",
-      "unattributedComments": 0,
-      "uniqueCommenters": 1,
-      "updatedAt": "2026-11-25T20:05:42+00:00"
+      "updatedAt": "2026-12-09T14:35:39+00:00"
     },
     {
       "linkedIssues": [],
@@ -341,6 +332,24 @@
       "unattributedComments": 0,
       "uniqueCommenters": 1,
       "updatedAt": "2026-11-29T21:46:03+00:00"
+    },
+    {
+      "linkedIssues": [],
+      "number": 2106,
+      "reactions": 3,
+      "title": "fix(stdlib): return the all-zero mask for a /0 subnet in ip_subnet",
+      "unattributedComments": 0,
+      "uniqueCommenters": 2,
+      "updatedAt": "2026-12-10T14:46:11+00:00"
+    },
+    {
+      "linkedIssues": [],
+      "number": 2119,
+      "reactions": 2,
+      "title": "docs(stdlib): Clarify unnest behavior for indexed paths",
+      "unattributedComments": 0,
+      "uniqueCommenters": 1,
+      "updatedAt": "2026-12-11T15:02:54+00:00"
     }
   ],
   "repository": "vectordotdev/vrl",
