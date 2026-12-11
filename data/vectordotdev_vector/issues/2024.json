@@ -2456,13 +2456,19 @@
         "description": "Anything related to core crates i.e. vector-core, core-common, etc",
         "id": 6154848213855315177,
         "name": "domain:core"
+      },
+      {
+        "color": "BDC3CD",
+        "description": "Pull requests that are awaiting their author.",
+        "id": 1951021668007277535,
+        "name": "meta:awaiting author"
       }
     ],
     "number": 19570,
     "pull_request": {},
     "state": "open",
     "title": "experiment(core): switch to forked protobuf crate to consume underlying `Chars` buffer directly",
-    "updated_at": "2024-01-12T20:18:36Z",
+    "updated_at": "2026-12-11T14:16:20Z",
     "user": {
       "login": "tobz"
     }
@@ -59453,7 +59459,7 @@
     }
   },
   {
-    "closed_at": null,
+    "closed_at": "2026-12-10T17:23:48Z",
     "created_at": "2024-12-10T16:26:15Z",
     "id": 2730596047,
     "issue_type": "Bug",
@@ -59466,9 +59472,9 @@
       }
     ],
     "number": 22006,
-    "state": "open",
+    "state": "closed",
     "title": "On kafka consumer rebalance, Vector consumer stops consuming.",
-    "updated_at": "2026-04-27T18:53:11Z",
+    "updated_at": "2026-12-10T17:23:48Z",
     "user": {
       "login": "ADustyOldMuffin"
     }

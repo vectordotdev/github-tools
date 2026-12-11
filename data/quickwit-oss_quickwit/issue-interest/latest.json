@@ -1,5 +1,5 @@
 {
-  "collectedAt": "2026-12-04T16:04:28.758780+00:00",
+  "collectedAt": "2026-12-11T15:04:27.467401+00:00",
   "issues": [
     {
       "number": 103,
@@ -154,13 +154,6 @@
       "title": "Follow search performance on basic queries",
       "unattributedComments": 0,
       "uniqueCommenters": 3
-    },
-    {
-      "number": 864,
-      "reactions": 0,
-      "title": "Repeated storage error messages",
-      "unattributedComments": 0,
-      "uniqueCommenters": 2
     },
     {
       "number": 881,
@@ -2081,13 +2074,6 @@
       "uniqueCommenters": 0
     },
     {
-      "number": 3657,
-      "reactions": 0,
-      "title": "Improvements for `quickwit_core::index`",
-      "unattributedComments": 0,
-      "uniqueCommenters": 0
-    },
-    {
       "number": 3662,
       "reactions": 0,
       "title": "Ctrl-C does not work when a merge is running.",
@@ -2764,7 +2750,7 @@
       "reactions": 0,
       "title": "Use tags and service name to derive a process ID in the jaeger REST API",
       "unattributedComments": 0,
-      "uniqueCommenters": 1
+      "uniqueCommenters": 3
     },
     {
       "number": 4315,
@@ -4758,6 +4744,48 @@
       "number": 7110,
       "reactions": 0,
       "title": "Uploader detached tasks leak global CONCURRENT_UPLOAD_PERMITS_* semaphores on stalled uploads and pipeline kills",
+      "unattributedComments": 0,
+      "uniqueCommenters": 0
+    },
+    {
+      "number": 7124,
+      "reactions": 0,
+      "title": "`minimum_should_match` with a small negative percentage requires 0 should clauses instead of all of them",
+      "unattributedComments": 0,
+      "uniqueCommenters": 0
+    },
+    {
+      "number": 7130,
+      "reactions": 0,
+      "title": "[Documentation topic] Elasticsearch comparison table",
+      "unattributedComments": 0,
+      "uniqueCommenters": 1
+    },
+    {
+      "number": 7136,
+      "reactions": 0,
+      "title": "Range query on a fast text/JSON field panics when a string bound is 255 bytes or longer",
+      "unattributedComments": 0,
+      "uniqueCommenters": 0
+    },
+    {
+      "number": 7139,
+      "reactions": 0,
+      "title": "Pathological queries cause live probe to fail",
+      "unattributedComments": 0,
+      "uniqueCommenters": 0
+    },
+    {
+      "number": 7161,
+      "reactions": 0,
+      "title": "Detect ready cluster nodes advertising the same gRPC address",
+      "unattributedComments": 0,
+      "uniqueCommenters": 0
+    },
+    {
+      "number": 7163,
+      "reactions": 0,
+      "title": "Key metastore, control plane, and other client pools by node ID instead of gRPC address",
       "unattributedComments": 0,
       "uniqueCommenters": 0
     }

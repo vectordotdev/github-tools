@@ -1,7 +1,7 @@
 {
-  "collectedAt": "2026-12-04T16:07:44.629094+00:00",
+  "collectedAt": "2026-12-11T15:04:34.874387+00:00",
   "excludedDrafts": 48,
-  "openPrs": 201,
+  "openPrs": 198,
   "prs": [
     {
       "linkedIssues": [],
@@ -474,11 +474,11 @@
     {
       "linkedIssues": [],
       "number": 6107,
-      "reactions": 0,
+      "reactions": 2,
       "title": "fix: Support datetime with timezone and with millis",
       "unattributedComments": 0,
       "uniqueCommenters": 1,
-      "updatedAt": "2026-11-04T18:12:24+00:00"
+      "updatedAt": "2026-12-04T17:07:55+00:00"
     },
     {
       "linkedIssues": [],
@@ -588,7 +588,7 @@
       "title": "feat(storage): add per-bucket S3 configuration via storage.s3.buckets",
       "unattributedComments": 0,
       "uniqueCommenters": 4,
-      "updatedAt": "2026-11-27T13:39:51+00:00"
+      "updatedAt": "2026-12-09T17:18:13+00:00"
     },
     {
       "linkedIssues": [],
@@ -772,7 +772,7 @@
       "title": "feat(indexer): drain indexing pipelines on planned teardowns",
       "unattributedComments": 0,
       "uniqueCommenters": 3,
-      "updatedAt": "2026-11-16T11:01:24+00:00"
+      "updatedAt": "2026-12-11T15:04:14+00:00"
     },
     {
       "linkedIssues": [],
@@ -830,21 +830,12 @@
     },
     {
       "linkedIssues": [],
-      "number": 6811,
-      "reactions": 2,
-      "title": "Extract pipeline schedule logic from cooperative indexing",
-      "unattributedComments": 0,
-      "uniqueCommenters": 1,
-      "updatedAt": "2026-11-24T15:43:36+00:00"
-    },
-    {
-      "linkedIssues": [],
       "number": 6813,
       "reactions": 1,
       "title": "Spread indexing pipelines",
       "unattributedComments": 0,
       "uniqueCommenters": 2,
-      "updatedAt": "2026-11-24T17:02:37+00:00"
+      "updatedAt": "2026-12-10T21:30:18+00:00"
     },
     {
       "linkedIssues": [],
@@ -909,15 +900,6 @@
       "unattributedComments": 0,
       "uniqueCommenters": 0,
       "updatedAt": "2026-10-22T22:45:58+00:00"
-    },
-    {
-      "linkedIssues": [],
-      "number": 6832,
-      "reactions": 1,
-      "title": "Load balancing for compactors",
-      "unattributedComments": 0,
-      "uniqueCommenters": 1,
-      "updatedAt": "2026-10-22T22:45:56+00:00"
     },
     {
       "linkedIssues": [],
@@ -1115,11 +1097,11 @@
     {
       "linkedIssues": [],
       "number": 6909,
-      "reactions": 10,
+      "reactions": 11,
       "title": "feat: metastore recovery cli",
       "unattributedComments": 0,
       "uniqueCommenters": 1,
-      "updatedAt": "2026-11-16T11:00:21+00:00"
+      "updatedAt": "2026-12-11T14:59:58+00:00"
     },
     {
       "linkedIssues": [
@@ -1174,45 +1156,7 @@
       "title": "Restore anonymous usage telemetry",
       "unattributedComments": 0,
       "uniqueCommenters": 3,
-      "updatedAt": "2026-12-01T07:00:59+00:00"
-    },
-    {
-      "linkedIssues": [
-        {
-          "number": 3696,
-          "reactions": 0,
-          "repository": "quickwit-oss/quickwit",
-          "state": "OPEN",
-          "title": "Update doc examples/tutorials using the dynamic mappings",
-          "unattributedComments": 0,
-          "uniqueCommenters": 0
-        }
-      ],
-      "number": 6933,
-      "reactions": 1,
-      "title": "Update doc examples/tutorials using the dynamic mappings",
-      "unattributedComments": 0,
-      "uniqueCommenters": 1,
-      "updatedAt": "2026-10-23T01:13:17+00:00"
-    },
-    {
-      "linkedIssues": [
-        {
-          "number": 3717,
-          "reactions": 0,
-          "repository": "quickwit-oss/quickwit",
-          "state": "OPEN",
-          "title": "Add docs on tokenizers, filters and tokenizer API",
-          "unattributedComments": 0,
-          "uniqueCommenters": 1
-        }
-      ],
-      "number": 6934,
-      "reactions": 1,
-      "title": "Add docs on tokenizers, filters and tokenizer API",
-      "unattributedComments": 0,
-      "uniqueCommenters": 1,
-      "updatedAt": "2026-10-23T01:12:50+00:00"
+      "updatedAt": "2026-12-04T16:21:56+00:00"
     },
     {
       "linkedIssues": [],
@@ -1290,25 +1234,6 @@
       "updatedAt": "2026-11-18T15:21:14+00:00"
     },
     {
-      "linkedIssues": [
-        {
-          "number": 864,
-          "reactions": 0,
-          "repository": "quickwit-oss/quickwit",
-          "state": "OPEN",
-          "title": "Repeated storage error messages",
-          "unattributedComments": 0,
-          "uniqueCommenters": 2
-        }
-      ],
-      "number": 6992,
-      "reactions": 2,
-      "title": "fix(storage): stop repeating the error source in Display",
-      "unattributedComments": 0,
-      "uniqueCommenters": 2,
-      "updatedAt": "2026-12-04T13:28:57+00:00"
-    },
-    {
       "linkedIssues": [],
       "number": 6995,
       "reactions": 2,
@@ -1324,7 +1249,7 @@
       "title": "feat(indexers): add vrl support for otel source input ",
       "unattributedComments": 0,
       "uniqueCommenters": 1,
-      "updatedAt": "2026-11-17T15:29:17+00:00"
+      "updatedAt": "2026-12-11T15:03:12+00:00"
     },
     {
       "linkedIssues": [],
@@ -1337,39 +1262,12 @@
     },
     {
       "linkedIssues": [],
-      "number": 7027,
-      "reactions": 1,
-      "title": "Make scaling arbiter configurable",
-      "unattributedComments": 0,
-      "uniqueCommenters": 1,
-      "updatedAt": "2026-12-01T19:49:47+00:00"
-    },
-    {
-      "linkedIssues": [],
-      "number": 7028,
-      "reactions": 1,
-      "title": "Add step amount for shard downscaling",
-      "unattributedComments": 0,
-      "uniqueCommenters": 1,
-      "updatedAt": "2026-12-01T20:45:39+00:00"
-    },
-    {
-      "linkedIssues": [],
       "number": 7030,
       "reactions": 2,
       "title": "search: add counting download bytes by data type",
       "unattributedComments": 0,
       "uniqueCommenters": 4,
-      "updatedAt": "2026-12-03T22:46:00+00:00"
-    },
-    {
-      "linkedIssues": [],
-      "number": 7034,
-      "reactions": 2,
-      "title": "Make scaling permits configurable, refactor",
-      "unattributedComments": 0,
-      "uniqueCommenters": 1,
-      "updatedAt": "2026-12-01T20:26:47+00:00"
+      "updatedAt": "2026-12-09T08:34:26+00:00"
     },
     {
       "linkedIssues": [],
@@ -1419,21 +1317,12 @@
     },
     {
       "linkedIssues": [],
-      "number": 7051,
-      "reactions": 2,
-      "title": "Build IndexingMode once per node and hide cooperative indexing inside it",
-      "unattributedComments": 0,
-      "uniqueCommenters": 1,
-      "updatedAt": "2026-11-30T18:23:57+00:00"
-    },
-    {
-      "linkedIssues": [],
       "number": 7054,
       "reactions": 2,
       "title": "Rewrite exact string TermSetQuery to RegexQuery via QueryAstTransformer",
       "unattributedComments": 0,
       "uniqueCommenters": 3,
-      "updatedAt": "2026-12-02T15:25:22+00:00"
+      "updatedAt": "2026-12-08T15:32:17+00:00"
     },
     {
       "linkedIssues": [],
@@ -1466,11 +1355,11 @@
         }
       ],
       "number": 7064,
-      "reactions": 1,
+      "reactions": 3,
       "title": "Add a search result limit selector to the UI",
       "unattributedComments": 0,
       "uniqueCommenters": 2,
-      "updatedAt": "2026-11-30T18:24:08+00:00"
+      "updatedAt": "2026-12-07T19:21:07+00:00"
     },
     {
       "linkedIssues": [],
@@ -1525,7 +1414,7 @@
       "title": "build(deps): bump bytestring from 1.5.1 to 1.6.1 in /quickwit",
       "unattributedComments": 0,
       "uniqueCommenters": 1,
-      "updatedAt": "2026-12-03T22:55:06+00:00"
+      "updatedAt": "2026-12-10T21:52:57+00:00"
     },
     {
       "linkedIssues": [],
@@ -1534,7 +1423,7 @@
       "title": "build(deps): bump reqsign-google from 3.2.0 to 4.0.0 in /quickwit",
       "unattributedComments": 0,
       "uniqueCommenters": 1,
-      "updatedAt": "2026-12-03T23:35:49+00:00"
+      "updatedAt": "2026-12-10T21:54:13+00:00"
     },
     {
       "linkedIssues": [],
@@ -1543,16 +1432,7 @@
       "title": "build(deps): bump vrl from 0.38.0 to 0.40.0 in /quickwit",
       "unattributedComments": 0,
       "uniqueCommenters": 1,
-      "updatedAt": "2026-12-03T23:23:28+00:00"
-    },
-    {
-      "linkedIssues": [],
-      "number": 7092,
-      "reactions": 2,
-      "title": "build(deps): bump pin-project from 1.1.13 to 1.2.0 in /quickwit",
-      "unattributedComments": 0,
-      "uniqueCommenters": 1,
-      "updatedAt": "2026-12-03T22:54:49+00:00"
+      "updatedAt": "2026-12-10T21:53:16+00:00"
     },
     {
       "linkedIssues": [],
@@ -1574,48 +1454,12 @@
     },
     {
       "linkedIssues": [],
-      "number": 7096,
-      "reactions": 1,
-      "title": "Add one-pipeline-per-shard concepts to indexing scheduler",
-      "unattributedComments": 0,
-      "uniqueCommenters": 1,
-      "updatedAt": "2026-12-02T10:16:17+00:00"
-    },
-    {
-      "linkedIssues": [],
-      "number": 7097,
-      "reactions": 3,
-      "title": "Avoid nested lookups on predicate cache hits",
-      "unattributedComments": 0,
-      "uniqueCommenters": 2,
-      "updatedAt": "2026-12-04T09:43:44+00:00"
-    },
-    {
-      "linkedIssues": [],
       "number": 7098,
       "reactions": 3,
       "title": "Use default CRC32C in StorageResolver::unconfigured and switch LocalStack to Floci",
       "unattributedComments": 0,
       "uniqueCommenters": 1,
       "updatedAt": "2026-12-04T00:58:42+00:00"
-    },
-    {
-      "linkedIssues": [],
-      "number": 7099,
-      "reactions": 2,
-      "title": "Implement a gate for persist requests",
-      "unattributedComments": 0,
-      "uniqueCommenters": 1,
-      "updatedAt": "2026-12-02T20:18:07+00:00"
-    },
-    {
-      "linkedIssues": [],
-      "number": 7103,
-      "reactions": 2,
-      "title": "Batch persist subrequests to write once",
-      "unattributedComments": 0,
-      "uniqueCommenters": 1,
-      "updatedAt": "2026-12-02T19:57:48+00:00"
     },
     {
       "linkedIssues": [
@@ -1656,50 +1500,13 @@
       "updatedAt": "2026-12-03T06:36:48+00:00"
     },
     {
-      "linkedIssues": [
-        {
-          "number": 7063,
-          "reactions": 0,
-          "repository": "quickwit-oss/quickwit",
-          "state": "OPEN",
-          "title": "MergePipeline deadlocks on graceful shutdown if a merge actor fails before or during shutdown",
-          "unattributedComments": 0,
-          "uniqueCommenters": 1
-        }
-      ],
-      "number": 7107,
-      "reactions": 2,
-      "title": "Prevent MergePipeline deadlock on graceful shutdown after child actor failure",
-      "unattributedComments": 0,
-      "uniqueCommenters": 1,
-      "updatedAt": "2026-12-03T10:29:28+00:00"
-    },
-    {
-      "linkedIssues": [],
-      "number": 7108,
-      "reactions": 2,
-      "title": "feat(indexing): emit structured split_stats log on split upload",
-      "unattributedComments": 0,
-      "uniqueCommenters": 1,
-      "updatedAt": "2026-12-04T08:42:36+00:00"
-    },
-    {
-      "linkedIssues": [],
-      "number": 7111,
-      "reactions": 2,
-      "title": "Warm up the fast field columns of a field with a single read",
-      "unattributedComments": 0,
-      "uniqueCommenters": 1,
-      "updatedAt": "2026-12-04T14:03:17+00:00"
-    },
-    {
       "linkedIssues": [],
       "number": 7112,
       "reactions": 1,
       "title": "Track time to search",
       "unattributedComments": 0,
       "uniqueCommenters": 1,
-      "updatedAt": "2026-12-04T00:04:08+00:00"
+      "updatedAt": "2026-12-09T15:57:19+00:00"
     },
     {
       "linkedIssues": [
@@ -1718,16 +1525,16 @@
       "title": "fix(indexing): cancel Uploader tasks on kill switch and bound upload duration",
       "unattributedComments": 0,
       "uniqueCommenters": 2,
-      "updatedAt": "2026-12-04T15:51:40+00:00"
+      "updatedAt": "2026-12-10T15:10:47+00:00"
     },
     {
       "linkedIssues": [],
-      "number": 7114,
+      "number": 7116,
       "reactions": 2,
-      "title": "build(deps): bump ws from 8.21.3 to 8.23.1 in /quickwit/quickwit-ui in the npm-security group across 1 directory",
+      "title": "Skip creating SearcherContext on non-searcher nodes",
       "unattributedComments": 0,
       "uniqueCommenters": 1,
-      "updatedAt": "2026-12-03T23:37:39+00:00"
+      "updatedAt": "2026-12-08T02:50:44+00:00"
     },
     {
       "linkedIssues": [],
@@ -1737,6 +1544,222 @@
       "unattributedComments": 0,
       "uniqueCommenters": 2,
       "updatedAt": "2026-12-04T11:27:26+00:00"
+    },
+    {
+      "linkedIssues": [],
+      "number": 7122,
+      "reactions": 3,
+      "title": "fix(compaction): fail pipeline promptly on actor panics and merge errors",
+      "unattributedComments": 0,
+      "uniqueCommenters": 3,
+      "updatedAt": "2026-12-09T20:14:04+00:00"
+    },
+    {
+      "linkedIssues": [
+        {
+          "number": 7124,
+          "reactions": 0,
+          "repository": "quickwit-oss/quickwit",
+          "state": "OPEN",
+          "title": "`minimum_should_match` with a small negative percentage requires 0 should clauses instead of all of them",
+          "unattributedComments": 0,
+          "uniqueCommenters": 0
+        }
+      ],
+      "number": 7125,
+      "reactions": 2,
+      "title": "Fix negative `minimum_should_match` percentages rounding down to 0",
+      "unattributedComments": 0,
+      "uniqueCommenters": 1,
+      "updatedAt": "2026-12-06T16:04:57+00:00"
+    },
+    {
+      "linkedIssues": [
+        {
+          "number": 7004,
+          "reactions": 0,
+          "repository": "quickwit-oss/quickwit",
+          "state": "OPEN",
+          "title": "[bug] Indexing split cache eviction blocks merge fetches while deleting splits",
+          "unattributedComments": 0,
+          "uniqueCommenters": 0
+        }
+      ],
+      "number": 7126,
+      "reactions": 3,
+      "title": "fix(indexing): release split cache lock before filesystem evictions and renames",
+      "unattributedComments": 0,
+      "uniqueCommenters": 1,
+      "updatedAt": "2026-12-07T15:09:44+00:00"
+    },
+    {
+      "linkedIssues": [
+        {
+          "number": 5268,
+          "reactions": 0,
+          "repository": "quickwit-oss/quickwit",
+          "state": "OPEN",
+          "title": "Es compatible API missing from our openapi",
+          "unattributedComments": 0,
+          "uniqueCommenters": 1
+        }
+      ],
+      "number": 7128,
+      "reactions": 2,
+      "title": "fix(es): add the missing Elasticsearch-compatible API to the OpenAPI spec",
+      "unattributedComments": 0,
+      "uniqueCommenters": 1,
+      "updatedAt": "2026-12-07T20:56:23+00:00"
+    },
+    {
+      "linkedIssues": [],
+      "number": 7134,
+      "reactions": 2,
+      "title": "emit predicate cache stats in root_resource_stats",
+      "unattributedComments": 0,
+      "uniqueCommenters": 2,
+      "updatedAt": "2026-12-09T10:08:29+00:00"
+    },
+    {
+      "linkedIssues": [
+        {
+          "number": 7136,
+          "reactions": 0,
+          "repository": "quickwit-oss/quickwit",
+          "state": "OPEN",
+          "title": "Range query on a fast text/JSON field panics when a string bound is 255 bytes or longer",
+          "unattributedComments": 0,
+          "uniqueCommenters": 0
+        }
+      ],
+      "number": 7137,
+      "reactions": 3,
+      "title": "Fix panic in range query on fast text field with long string bound",
+      "unattributedComments": 0,
+      "uniqueCommenters": 1,
+      "updatedAt": "2026-12-09T10:09:50+00:00"
+    },
+    {
+      "linkedIssues": [],
+      "number": 7143,
+      "reactions": 3,
+      "title": "fix(compaction): back off and quarantine repeated compaction failures",
+      "unattributedComments": 0,
+      "uniqueCommenters": 1,
+      "updatedAt": "2026-12-10T15:03:38+00:00"
+    },
+    {
+      "linkedIssues": [],
+      "number": 7144,
+      "reactions": 2,
+      "title": "fix(compaction): track doc mapping versions in memory and reject mismatches",
+      "unattributedComments": 0,
+      "uniqueCommenters": 1,
+      "updatedAt": "2026-12-10T15:03:04+00:00"
+    },
+    {
+      "linkedIssues": [
+        {
+          "number": 7080,
+          "reactions": 0,
+          "repository": "quickwit-oss/quickwit",
+          "state": "OPEN",
+          "title": "Standalone compactor: a merge that panics hangs its pipeline (MergePackager never exits) and the planner retries it forever",
+          "unattributedComments": 0,
+          "uniqueCommenters": 0
+        }
+      ],
+      "number": 7154,
+      "reactions": 2,
+      "title": "Exclude splits \"by\" doc mapping UID(s)",
+      "unattributedComments": 0,
+      "uniqueCommenters": 1,
+      "updatedAt": "2026-12-10T19:59:13+00:00"
+    },
+    {
+      "linkedIssues": [
+        {
+          "number": 7003,
+          "reactions": 0,
+          "repository": "quickwit-oss/quickwit",
+          "state": "OPEN",
+          "title": "[bug] File-backed metastore blocks index reads during each metadata polling reload",
+          "unattributedComments": 0,
+          "uniqueCommenters": 0
+        }
+      ],
+      "number": 7155,
+      "reactions": 3,
+      "title": "fix(metastore): run polled file-backed metadata load outside index mutex",
+      "unattributedComments": 0,
+      "uniqueCommenters": 1,
+      "updatedAt": "2026-12-10T20:51:55+00:00"
+    },
+    {
+      "linkedIssues": [
+        {
+          "number": 4660,
+          "reactions": 0,
+          "repository": "quickwit-oss/quickwit",
+          "state": "OPEN",
+          "title": "Add _count in ES API docs",
+          "unattributedComments": 0,
+          "uniqueCommenters": 0
+        }
+      ],
+      "number": 7157,
+      "reactions": 3,
+      "title": "Document the Elasticsearch-compatible _count endpoint",
+      "unattributedComments": 0,
+      "uniqueCommenters": 1,
+      "updatedAt": "2026-12-10T20:43:17+00:00"
+    },
+    {
+      "linkedIssues": [],
+      "number": 7158,
+      "reactions": 2,
+      "title": "handle download error mid stream",
+      "unattributedComments": 0,
+      "uniqueCommenters": 1,
+      "updatedAt": "2026-12-10T21:50:17+00:00"
+    },
+    {
+      "linkedIssues": [
+        {
+          "number": 7161,
+          "reactions": 0,
+          "repository": "quickwit-oss/quickwit",
+          "state": "OPEN",
+          "title": "Detect ready cluster nodes advertising the same gRPC address",
+          "unattributedComments": 0,
+          "uniqueCommenters": 0
+        }
+      ],
+      "number": 7162,
+      "reactions": 2,
+      "title": "Log error when ready nodes share a gRPC address",
+      "unattributedComments": 0,
+      "uniqueCommenters": 1,
+      "updatedAt": "2026-12-11T15:04:04+00:00"
+    },
+    {
+      "linkedIssues": [
+        {
+          "number": 7163,
+          "reactions": 0,
+          "repository": "quickwit-oss/quickwit",
+          "state": "OPEN",
+          "title": "Key metastore, control plane, and other client pools by node ID instead of gRPC address",
+          "unattributedComments": 0,
+          "uniqueCommenters": 0
+        }
+      ],
+      "number": 7164,
+      "reactions": 3,
+      "title": "Key other pools by `NodeId`",
+      "unattributedComments": 0,
+      "uniqueCommenters": 1,
+      "updatedAt": "2026-12-11T15:02:34+00:00"
     }
   ],
   "repository": "quickwit-oss/quickwit",

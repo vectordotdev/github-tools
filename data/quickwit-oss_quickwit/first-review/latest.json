@@ -1,9 +1,9 @@
 {
-  "collectedAt": "2026-12-04T16:07:51.584466+00:00",
+  "collectedAt": "2026-12-11T15:04:40.282054+00:00",
   "excludedAwaitingAuthorPrs": 0,
-  "excludedBotPrs": 8,
+  "excludedBotPrs": 6,
   "excludedDrafts": 48,
-  "openPrs": 201,
+  "openPrs": 198,
   "prs": [
     {
       "createdAt": "2023-06-19T08:44:17+00:00",
@@ -219,7 +219,7 @@
       "createdAt": "2026-09-04T18:42:54+00:00",
       "number": 6768,
       "title": "feat(indexer): drain indexing pipelines on planned teardowns",
-      "updatedAt": "2026-11-16T11:01:24+00:00"
+      "updatedAt": "2026-12-11T15:04:14+00:00"
     },
     {
       "createdAt": "2026-09-09T10:16:36+00:00",
@@ -345,7 +345,7 @@
       "createdAt": "2026-10-17T19:46:49+00:00",
       "number": 6909,
       "title": "feat: metastore recovery cli",
-      "updatedAt": "2026-11-16T11:00:21+00:00"
+      "updatedAt": "2026-12-11T14:59:58+00:00"
     },
     {
       "createdAt": "2026-10-20T10:44:40+00:00",
@@ -358,18 +358,6 @@
       "number": 6922,
       "title": "Add datadog_v2 tokenizer with dot-separated parts",
       "updatedAt": "2026-10-22T22:43:53+00:00"
-    },
-    {
-      "createdAt": "2026-10-23T01:10:30+00:00",
-      "number": 6933,
-      "title": "Update doc examples/tutorials using the dynamic mappings",
-      "updatedAt": "2026-10-23T01:13:17+00:00"
-    },
-    {
-      "createdAt": "2026-10-23T01:10:59+00:00",
-      "number": 6934,
-      "title": "Add docs on tokenizers, filters and tokenizer API",
-      "updatedAt": "2026-10-23T01:12:50+00:00"
     },
     {
       "createdAt": "2026-10-28T23:20:15+00:00",
@@ -399,19 +387,13 @@
       "createdAt": "2026-11-16T13:56:36+00:00",
       "number": 7017,
       "title": "feat(indexers): add vrl support for otel source input ",
-      "updatedAt": "2026-11-17T15:29:17+00:00"
+      "updatedAt": "2026-12-11T15:03:12+00:00"
     },
     {
       "createdAt": "2026-11-17T12:10:19+00:00",
       "number": 7022,
       "title": "Bump tantivy to 787168c77",
       "updatedAt": "2026-11-17T13:00:01+00:00"
-    },
-    {
-      "createdAt": "2026-11-17T23:12:52+00:00",
-      "number": 7028,
-      "title": "Add step amount for shard downscaling",
-      "updatedAt": "2026-12-01T20:45:39+00:00"
     },
     {
       "createdAt": "2026-11-19T03:31:14+00:00",
@@ -424,12 +406,6 @@
       "number": 7049,
       "title": "Document query_string behavior in Elasticsearch-compatible search",
       "updatedAt": "2026-11-21T01:14:20+00:00"
-    },
-    {
-      "createdAt": "2026-11-23T14:59:46+00:00",
-      "number": 7051,
-      "title": "Build IndexingMode once per node and hide cooperative indexing inside it",
-      "updatedAt": "2026-11-30T18:23:57+00:00"
     },
     {
       "createdAt": "2026-11-26T13:08:39+00:00",
@@ -447,7 +423,7 @@
       "createdAt": "2026-11-28T08:54:06+00:00",
       "number": 7064,
       "title": "Add a search result limit selector to the UI",
-      "updatedAt": "2026-11-30T18:24:08+00:00"
+      "updatedAt": "2026-12-07T19:21:07+00:00"
     },
     {
       "createdAt": "2026-11-29T22:14:58+00:00",
@@ -468,12 +444,6 @@
       "updatedAt": "2026-12-04T00:58:42+00:00"
     },
     {
-      "createdAt": "2026-12-02T19:53:45+00:00",
-      "number": 7103,
-      "title": "Batch persist subrequests to write once",
-      "updatedAt": "2026-12-02T19:57:48+00:00"
-    },
-    {
       "createdAt": "2026-12-03T06:33:26+00:00",
       "number": 7105,
       "title": "docs: add AWS Lambda traces and logs tutorial",
@@ -486,38 +456,104 @@
       "updatedAt": "2026-12-03T06:36:48+00:00"
     },
     {
-      "createdAt": "2026-12-03T10:25:00+00:00",
-      "number": 7107,
-      "title": "Prevent MergePipeline deadlock on graceful shutdown after child actor failure",
-      "updatedAt": "2026-12-03T10:29:28+00:00"
-    },
-    {
-      "createdAt": "2026-12-03T12:49:29+00:00",
-      "number": 7108,
-      "title": "feat(indexing): emit structured split_stats log on split upload",
-      "updatedAt": "2026-12-04T08:42:36+00:00"
-    },
-    {
-      "createdAt": "2026-12-03T16:56:27+00:00",
-      "number": 7111,
-      "title": "Warm up the fast field columns of a field with a single read",
-      "updatedAt": "2026-12-04T14:03:17+00:00"
-    },
-    {
       "createdAt": "2026-12-03T19:08:19+00:00",
       "number": 7112,
       "title": "Track time to search",
-      "updatedAt": "2026-12-04T00:04:08+00:00"
+      "updatedAt": "2026-12-09T15:57:19+00:00"
     },
     {
       "createdAt": "2026-12-03T20:56:18+00:00",
       "number": 7113,
       "title": "fix(indexing): cancel Uploader tasks on kill switch and bound upload duration",
-      "updatedAt": "2026-12-04T15:51:40+00:00"
+      "updatedAt": "2026-12-10T15:10:47+00:00"
+    },
+    {
+      "createdAt": "2026-12-04T08:38:20+00:00",
+      "number": 7116,
+      "title": "Skip creating SearcherContext on non-searcher nodes",
+      "updatedAt": "2026-12-08T02:50:44+00:00"
+    },
+    {
+      "createdAt": "2026-12-05T15:58:22+00:00",
+      "number": 7122,
+      "title": "fix(compaction): fail pipeline promptly on actor panics and merge errors",
+      "updatedAt": "2026-12-09T20:14:04+00:00"
+    },
+    {
+      "createdAt": "2026-12-06T16:01:44+00:00",
+      "number": 7125,
+      "title": "Fix negative `minimum_should_match` percentages rounding down to 0",
+      "updatedAt": "2026-12-06T16:04:57+00:00"
+    },
+    {
+      "createdAt": "2026-12-06T16:07:20+00:00",
+      "number": 7126,
+      "title": "fix(indexing): release split cache lock before filesystem evictions and renames",
+      "updatedAt": "2026-12-07T15:09:44+00:00"
+    },
+    {
+      "createdAt": "2026-12-06T22:44:30+00:00",
+      "number": 7128,
+      "title": "fix(es): add the missing Elasticsearch-compatible API to the OpenAPI spec",
+      "updatedAt": "2026-12-07T20:56:23+00:00"
+    },
+    {
+      "createdAt": "2026-12-08T20:20:14+00:00",
+      "number": 7134,
+      "title": "emit predicate cache stats in root_resource_stats",
+      "updatedAt": "2026-12-09T10:08:29+00:00"
+    },
+    {
+      "createdAt": "2026-12-09T10:07:14+00:00",
+      "number": 7137,
+      "title": "Fix panic in range query on fast text field with long string bound",
+      "updatedAt": "2026-12-09T10:09:50+00:00"
+    },
+    {
+      "createdAt": "2026-12-09T15:56:34+00:00",
+      "number": 7143,
+      "title": "fix(compaction): back off and quarantine repeated compaction failures",
+      "updatedAt": "2026-12-10T15:03:38+00:00"
+    },
+    {
+      "createdAt": "2026-12-10T18:33:34+00:00",
+      "number": 7154,
+      "title": "Exclude splits \"by\" doc mapping UID(s)",
+      "updatedAt": "2026-12-10T19:59:13+00:00"
+    },
+    {
+      "createdAt": "2026-12-10T18:36:52+00:00",
+      "number": 7155,
+      "title": "fix(metastore): run polled file-backed metadata load outside index mutex",
+      "updatedAt": "2026-12-10T20:51:55+00:00"
+    },
+    {
+      "createdAt": "2026-12-10T20:14:35+00:00",
+      "number": 7157,
+      "title": "Document the Elasticsearch-compatible _count endpoint",
+      "updatedAt": "2026-12-10T20:43:17+00:00"
+    },
+    {
+      "createdAt": "2026-12-10T21:26:47+00:00",
+      "number": 7158,
+      "title": "handle download error mid stream",
+      "updatedAt": "2026-12-10T21:50:17+00:00"
+    },
+    {
+      "createdAt": "2026-12-11T15:01:46+00:00",
+      "number": 7162,
+      "title": "Log error when ready nodes share a gRPC address",
+      "updatedAt": "2026-12-11T15:04:04+00:00"
+    },
+    {
+      "createdAt": "2026-12-11T15:02:20+00:00",
+      "number": 7164,
+      "title": "Key other pools by `NodeId`",
+      "updatedAt": "2026-12-11T15:02:34+00:00"
     }
   ],
   "repository": "quickwit-oss/quickwit",
-  "reviewedPrs": 60,
+  "reviewedPrs": 53,
   "schemaVersion": 1,
   "unknownPrs": 0
 }

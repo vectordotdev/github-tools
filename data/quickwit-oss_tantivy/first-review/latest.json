@@ -1,9 +1,9 @@
 {
-  "collectedAt": "2026-12-04T16:03:49.850653+00:00",
+  "collectedAt": "2026-12-11T15:04:15.080232+00:00",
   "excludedAwaitingAuthorPrs": 0,
   "excludedBotPrs": 16,
-  "excludedDrafts": 30,
-  "openPrs": 193,
+  "excludedDrafts": 35,
+  "openPrs": 208,
   "prs": [
     {
       "createdAt": "2020-12-10T10:17:17+00:00",
@@ -462,18 +462,6 @@
       "updatedAt": "2026-10-29T09:41:49+00:00"
     },
     {
-      "createdAt": "2026-10-28T15:49:52+00:00",
-      "number": 3224,
-      "title": "Choose Boolean unions by estimated match density",
-      "updatedAt": "2026-11-04T06:57:16+00:00"
-    },
-    {
-      "createdAt": "2026-10-29T15:56:32+00:00",
-      "number": 3225,
-      "title": "Memoize jitexpr value sources per input term ord",
-      "updatedAt": "2026-12-04T16:03:00+00:00"
-    },
-    {
       "createdAt": "2026-10-30T17:51:43+00:00",
       "number": 3228,
       "title": "Remove TermSetQuery / Optional BitSet in Union",
@@ -519,7 +507,7 @@
       "createdAt": "2026-11-05T19:53:21+00:00",
       "number": 3243,
       "title": "Return FieldDoesNotExist for query JSON paths containing a nul byte",
-      "updatedAt": "2026-11-05T19:55:19+00:00"
+      "updatedAt": "2026-12-10T18:27:13+00:00"
     },
     {
       "createdAt": "2026-11-06T15:09:21+00:00",
@@ -561,7 +549,7 @@
       "createdAt": "2026-11-18T08:11:22+00:00",
       "number": 3268,
       "title": "Expose document ID mappings to segment plugins",
-      "updatedAt": "2026-11-18T08:13:25+00:00"
+      "updatedAt": "2026-12-08T11:42:50+00:00"
     },
     {
       "createdAt": "2026-11-18T16:10:45+00:00",
@@ -603,7 +591,7 @@
       "createdAt": "2026-11-21T11:41:32+00:00",
       "number": 3277,
       "title": "Sync directory after writing `meta.json` in `save_metas`",
-      "updatedAt": "2026-11-21T12:26:32+00:00"
+      "updatedAt": "2026-12-05T21:50:17+00:00"
     },
     {
       "createdAt": "2026-11-23T04:14:30+00:00",
@@ -639,7 +627,7 @@
       "createdAt": "2026-11-26T07:01:12+00:00",
       "number": 3292,
       "title": "fix: break ties in terms aggregations by key",
-      "updatedAt": "2026-11-27T16:31:45+00:00"
+      "updatedAt": "2026-12-10T12:40:56+00:00"
     },
     {
       "createdAt": "2026-11-26T16:44:37+00:00",
@@ -656,8 +644,8 @@
     {
       "createdAt": "2026-11-29T07:27:17+00:00",
       "number": 3304,
-      "title": "Decode posting blocks directly into bitset windows",
-      "updatedAt": "2026-12-01T03:45:56+00:00"
+      "title": "Faster Unions: Density optimizations",
+      "updatedAt": "2026-12-11T14:35:02+00:00"
     },
     {
       "createdAt": "2026-11-30T00:16:16+00:00",
@@ -690,12 +678,6 @@
       "updatedAt": "2026-11-30T21:01:54+00:00"
     },
     {
-      "createdAt": "2026-12-03T16:54:52+00:00",
-      "number": 3319,
-      "title": "Add FileSlice::covering_slice",
-      "updatedAt": "2026-12-03T16:56:50+00:00"
-    },
-    {
       "createdAt": "2026-12-04T00:58:04+00:00",
       "number": 3321,
       "title": "fix: release mmap directory lock explicitly",
@@ -712,6 +694,84 @@
       "number": 3323,
       "title": "Grow top-n buffers on demand instead of allocating for the limit",
       "updatedAt": "2026-12-04T02:35:43+00:00"
+    },
+    {
+      "createdAt": "2026-12-04T20:28:33+00:00",
+      "number": 3325,
+      "title": "Fetch documents block by block in the async doc store API",
+      "updatedAt": "2026-12-04T20:57:56+00:00"
+    },
+    {
+      "createdAt": "2026-12-06T03:01:13+00:00",
+      "number": 3327,
+      "title": "Merge: remap whole posting blocks for stacked segments without deletes",
+      "updatedAt": "2026-12-06T03:04:35+00:00"
+    },
+    {
+      "createdAt": "2026-12-06T03:01:17+00:00",
+      "number": 3328,
+      "title": "bitpacker: keep the get_range bit cursor in u64",
+      "updatedAt": "2026-12-06T03:03:39+00:00"
+    },
+    {
+      "createdAt": "2026-12-06T03:01:21+00:00",
+      "number": 3329,
+      "title": "SimpleTokenizer: memoize char::is_alphanumeric for the BMP",
+      "updatedAt": "2026-12-06T03:03:56+00:00"
+    },
+    {
+      "createdAt": "2026-12-06T03:01:24+00:00",
+      "number": 3330,
+      "title": "Merge: build the merged doc id map once per merge, not per field",
+      "updatedAt": "2026-12-06T03:04:21+00:00"
+    },
+    {
+      "createdAt": "2026-12-06T03:01:27+00:00",
+      "number": 3331,
+      "title": "columnar: block-wise u64 column encoding",
+      "updatedAt": "2026-12-06T03:09:08+00:00"
+    },
+    {
+      "createdAt": "2026-12-06T03:01:29+00:00",
+      "number": 3332,
+      "title": "Merge: block path for fields with positions",
+      "updatedAt": "2026-12-06T03:06:42+00:00"
+    },
+    {
+      "createdAt": "2026-12-07T10:28:00+00:00",
+      "number": 3334,
+      "title": "jitexpr: parse string function results as f64 in numeric contexts, and fix bugs",
+      "updatedAt": "2026-12-09T13:36:15+00:00"
+    },
+    {
+      "createdAt": "2026-12-09T09:19:30+00:00",
+      "number": 3339,
+      "title": "common: reject truncated and oversized String/Vec payloads, fix BitSet::intersect_update",
+      "updatedAt": "2026-12-09T09:21:51+00:00"
+    },
+    {
+      "createdAt": "2026-12-10T04:36:43+00:00",
+      "number": 3342,
+      "title": "Fix nested all negative: `a AND NOT b` ",
+      "updatedAt": "2026-12-10T04:43:06+00:00"
+    },
+    {
+      "createdAt": "2026-12-10T15:08:50+00:00",
+      "number": 3344,
+      "title": "Preserve documents added after a clear with a pending delete",
+      "updatedAt": "2026-12-10T15:32:52+00:00"
+    },
+    {
+      "createdAt": "2026-12-10T15:16:27+00:00",
+      "number": 3345,
+      "title": "Wait for running merges before IndexWriter releases its lock on drop",
+      "updatedAt": "2026-12-10T15:20:09+00:00"
+    },
+    {
+      "createdAt": "2026-12-11T06:38:16+00:00",
+      "number": 3346,
+      "title": "Document how Score is computed",
+      "updatedAt": "2026-12-11T06:40:17+00:00"
     }
   ],
   "repository": "quickwit-oss/tantivy",

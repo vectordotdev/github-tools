@@ -6901,7 +6901,7 @@
     }
   },
   {
-    "closed_at": null,
+    "closed_at": "2026-12-10T20:03:48Z",
     "created_at": "2026-10-13T20:50:21Z",
     "draft": true,
     "id": 4849307258,
@@ -6909,9 +6909,9 @@
     "labels": [],
     "number": 3181,
     "pull_request": {},
-    "state": "open",
+    "state": "closed",
     "title": "perf(query): gallop sorted-array intersections in phrase scorer",
-    "updated_at": "2026-10-14T20:12:36Z",
+    "updated_at": "2026-12-10T20:03:48Z",
     "user": {
       "login": "guilload"
     }
@@ -7955,7 +7955,7 @@
     "pull_request": {},
     "state": "open",
     "title": "Return FieldDoesNotExist for query JSON paths containing a nul byte",
-    "updated_at": "2026-11-05T19:55:19Z",
+    "updated_at": "2026-12-10T18:27:13Z",
     "user": {
       "login": "G26karthik"
     }
@@ -8759,7 +8759,7 @@
     "pull_request": {},
     "state": "open",
     "title": "Optimize SSTable lookups with lazy TermInfo decoding",
-    "updated_at": "2026-12-08T09:39:29Z",
+    "updated_at": "2026-12-11T14:51:35Z",
     "user": {
       "login": "PSeitz"
     }
@@ -8775,7 +8775,7 @@
     "pull_request": {},
     "state": "open",
     "title": "fix: break ties in terms aggregations by key",
-    "updated_at": "2026-11-27T16:31:45Z",
+    "updated_at": "2026-12-10T12:40:56Z",
     "user": {
       "login": "mdashti"
     }
@@ -8978,7 +8978,7 @@
     "pull_request": {},
     "state": "open",
     "title": "Faster Unions: Density optimizations",
-    "updated_at": "2026-12-07T15:31:28Z",
+    "updated_at": "2026-12-11T14:35:02Z",
     "user": {
       "login": "PSeitz"
     }
@@ -9183,8 +9183,8 @@
     "number": 3317,
     "pull_request": {},
     "state": "open",
-    "title": "first stab",
-    "updated_at": "2026-12-02T16:33:34Z",
+    "title": "Add support for plain codec in calculated fields",
+    "updated_at": "2026-12-11T13:41:25Z",
     "user": {
       "login": "fulmicoton"
     }
@@ -9444,15 +9444,15 @@
   {
     "closed_at": null,
     "created_at": "2026-12-07T10:28:00Z",
-    "draft": true,
+    "draft": false,
     "id": 5689504443,
     "issue_type": null,
     "labels": [],
     "number": 3334,
     "pull_request": {},
     "state": "open",
-    "title": "jitexpr: parse string expressions as f64 in numeric aggregations",
-    "updated_at": "2026-12-08T13:14:48Z",
+    "title": "jitexpr: parse string function results as f64 in numeric contexts, and fix bugs",
+    "updated_at": "2026-12-09T13:36:15Z",
     "user": {
       "login": "Mallets"
     }
@@ -9484,7 +9484,7 @@
     "pull_request": {},
     "state": "open",
     "title": "Optimize BitUnpacker::get_range with SIMD and specialized bit-width unpacking",
-    "updated_at": "2026-12-08T10:24:03Z",
+    "updated_at": "2026-12-09T07:57:20Z",
     "user": {
       "login": "PSeitz"
     }
@@ -9499,10 +9499,170 @@
     "number": 3337,
     "pull_request": {},
     "state": "open",
-    "title": "jitexpr: add ephyra property-based tests and fix 7 compiler bugs",
-    "updated_at": "2026-12-08T12:36:01Z",
+    "title": "jitexpr: add ephyra property-based tests, and make untypable sub-expressions absent on a segment",
+    "updated_at": "2026-12-10T11:47:01Z",
     "user": {
       "login": "Mallets"
+    }
+  },
+  {
+    "closed_at": null,
+    "created_at": "2026-12-09T09:11:26Z",
+    "draft": true,
+    "id": 5730191452,
+    "issue_type": null,
+    "labels": [],
+    "number": 3338,
+    "pull_request": {},
+    "state": "open",
+    "title": "jitexpr: refactor compile-time typing to bottom-up type synthesis",
+    "updated_at": "2026-12-10T10:56:35Z",
+    "user": {
+      "login": "Mallets"
+    }
+  },
+  {
+    "closed_at": null,
+    "created_at": "2026-12-09T09:19:30Z",
+    "draft": false,
+    "id": 5730315813,
+    "issue_type": null,
+    "labels": [],
+    "number": 3339,
+    "pull_request": {},
+    "state": "open",
+    "title": "common: reject truncated and oversized String/Vec payloads, fix BitSet::intersect_update",
+    "updated_at": "2026-12-09T09:21:51Z",
+    "user": {
+      "login": "hakarrr"
+    }
+  },
+  {
+    "closed_at": "2026-12-09T13:40:36Z",
+    "created_at": "2026-12-09T09:20:53Z",
+    "draft": true,
+    "id": 5730336437,
+    "issue_type": null,
+    "labels": [],
+    "number": 3340,
+    "pull_request": {},
+    "state": "closed",
+    "title": "jitexpr: coerce string functions to f64 in numeric expressions, comparisons, and aggregations",
+    "updated_at": "2026-12-09T13:40:36Z",
+    "user": {
+      "login": "Mallets"
+    }
+  },
+  {
+    "closed_at": "2026-12-09T10:30:12Z",
+    "created_at": "2026-12-09T09:50:40Z",
+    "draft": true,
+    "id": 5730799620,
+    "issue_type": null,
+    "labels": [],
+    "number": 3341,
+    "pull_request": {},
+    "state": "closed",
+    "title": "jitexpr: clean up Str -> F64 coercion helpers",
+    "updated_at": "2026-12-09T10:30:12Z",
+    "user": {
+      "login": "Mallets"
+    }
+  },
+  {
+    "closed_at": null,
+    "created_at": "2026-12-10T04:36:43Z",
+    "draft": false,
+    "id": 5747639687,
+    "issue_type": null,
+    "labels": [],
+    "number": 3342,
+    "pull_request": {},
+    "state": "open",
+    "title": "Fix nested all negative: `a AND NOT b` ",
+    "updated_at": "2026-12-10T04:43:06Z",
+    "user": {
+      "login": "Jeadie"
+    }
+  },
+  {
+    "closed_at": null,
+    "created_at": "2026-12-10T10:55:35Z",
+    "draft": true,
+    "id": 5752843858,
+    "issue_type": null,
+    "labels": [],
+    "number": 3343,
+    "pull_request": {},
+    "state": "open",
+    "title": "jitexpr: deduplicate multi-group REGEXP_EXTRACT calls and reuse CaptureLocations",
+    "updated_at": "2026-12-10T12:11:29Z",
+    "user": {
+      "login": "Mallets"
+    }
+  },
+  {
+    "closed_at": null,
+    "created_at": "2026-12-10T15:08:50Z",
+    "draft": false,
+    "id": 5757148310,
+    "issue_type": null,
+    "labels": [],
+    "number": 3344,
+    "pull_request": {},
+    "state": "open",
+    "title": "Preserve documents added after a clear with a pending delete",
+    "updated_at": "2026-12-10T15:32:52Z",
+    "user": {
+      "login": "perfloop-agent"
+    }
+  },
+  {
+    "closed_at": null,
+    "created_at": "2026-12-10T15:16:27Z",
+    "draft": false,
+    "id": 5757293010,
+    "issue_type": null,
+    "labels": [],
+    "number": 3345,
+    "pull_request": {},
+    "state": "open",
+    "title": "Wait for running merges before IndexWriter releases its lock on drop",
+    "updated_at": "2026-12-10T15:20:09Z",
+    "user": {
+      "login": "Y-PLONI"
+    }
+  },
+  {
+    "closed_at": null,
+    "created_at": "2026-12-11T06:38:16Z",
+    "draft": false,
+    "id": 5769976657,
+    "issue_type": null,
+    "labels": [],
+    "number": 3346,
+    "pull_request": {},
+    "state": "open",
+    "title": "Document how Score is computed",
+    "updated_at": "2026-12-11T06:40:17Z",
+    "user": {
+      "login": "robin11030o"
+    }
+  },
+  {
+    "closed_at": "2026-12-11T10:21:18Z",
+    "created_at": "2026-12-11T10:21:06Z",
+    "draft": false,
+    "id": 5773011045,
+    "issue_type": null,
+    "labels": [],
+    "number": 3347,
+    "pull_request": {},
+    "state": "closed",
+    "title": "Added .zed to gitignore",
+    "updated_at": "2026-12-11T10:22:06Z",
+    "user": {
+      "login": "fulmicoton"
     }
   }
 ]

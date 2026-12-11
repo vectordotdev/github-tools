@@ -11987,7 +11987,7 @@
     "pull_request": {},
     "state": "open",
     "title": "feat(storage): add per-bucket S3 configuration via storage.s3.buckets",
-    "updated_at": "2026-11-27T13:39:51Z",
+    "updated_at": "2026-12-09T17:18:13Z",
     "user": {
       "login": "papaharry"
     }
@@ -18773,7 +18773,7 @@
     "pull_request": {},
     "state": "open",
     "title": "feat(indexer): drain indexing pipelines on planned teardowns",
-    "updated_at": "2026-11-16T11:01:24Z",
+    "updated_at": "2026-12-11T14:57:44Z",
     "user": {
       "login": "Totodore"
     }
@@ -19254,7 +19254,7 @@
     "pull_request": {},
     "state": "open",
     "title": "feat(indexers): add a scalable NATS JetStream source",
-    "updated_at": "2026-11-16T10:53:12Z",
+    "updated_at": "2026-12-11T14:59:09Z",
     "user": {
       "login": "Totodore"
     }
@@ -19767,7 +19767,7 @@
     }
   },
   {
-    "closed_at": null,
+    "closed_at": "2026-12-10T20:23:59Z",
     "created_at": "2026-09-18T13:09:42Z",
     "draft": false,
     "id": 4569050954,
@@ -19788,9 +19788,9 @@
     ],
     "number": 6811,
     "pull_request": {},
-    "state": "open",
+    "state": "closed",
     "title": "Extract pipeline schedule logic from cooperative indexing",
-    "updated_at": "2026-11-24T15:43:36Z",
+    "updated_at": "2026-12-10T20:23:59Z",
     "user": {
       "login": "loutPhilipps"
     }
@@ -19842,7 +19842,7 @@
     "pull_request": {},
     "state": "open",
     "title": "Spread indexing pipelines",
-    "updated_at": "2026-11-24T17:02:37Z",
+    "updated_at": "2026-12-10T21:30:18Z",
     "user": {
       "login": "loutPhilipps"
     }
@@ -22547,7 +22547,7 @@
     "pull_request": {},
     "state": "open",
     "title": "feat: metastore recovery cli",
-    "updated_at": "2026-11-16T11:00:21Z",
+    "updated_at": "2026-12-11T14:59:58Z",
     "user": {
       "login": "Totodore"
     }
@@ -25746,7 +25746,7 @@
     "pull_request": {},
     "state": "open",
     "title": "feat(indexers): add vrl support for otel source input ",
-    "updated_at": "2026-11-17T15:29:17Z",
+    "updated_at": "2026-12-11T15:03:12Z",
     "user": {
       "login": "Totodore"
     }
@@ -25979,7 +25979,7 @@
     }
   },
   {
-    "closed_at": null,
+    "closed_at": "2026-12-08T23:26:32Z",
     "created_at": "2026-11-17T22:25:45Z",
     "draft": false,
     "id": 5366098460,
@@ -26000,15 +26000,15 @@
     ],
     "number": 7027,
     "pull_request": {},
-    "state": "open",
+    "state": "closed",
     "title": "Make scaling arbiter configurable",
-    "updated_at": "2026-12-01T19:49:47Z",
+    "updated_at": "2026-12-08T23:26:33Z",
     "user": {
       "login": "nadav-govari"
     }
   },
   {
-    "closed_at": null,
+    "closed_at": "2026-12-09T03:31:10Z",
     "created_at": "2026-11-17T23:12:52Z",
     "draft": false,
     "id": 5366684094,
@@ -26035,9 +26035,9 @@
     ],
     "number": 7028,
     "pull_request": {},
-    "state": "open",
+    "state": "closed",
     "title": "Add step amount for shard downscaling",
-    "updated_at": "2026-12-04T19:42:02Z",
+    "updated_at": "2026-12-09T03:31:13Z",
     "user": {
       "login": "nadav-govari"
     }
@@ -26072,7 +26072,7 @@
     "pull_request": {},
     "state": "open",
     "title": "search: add counting download bytes by data type",
-    "updated_at": "2026-12-03T22:46:00Z",
+    "updated_at": "2026-12-09T08:34:26Z",
     "user": {
       "login": "Abdul-Andha"
     }
@@ -26151,7 +26151,7 @@
     }
   },
   {
-    "closed_at": null,
+    "closed_at": "2026-12-08T23:26:32Z",
     "created_at": "2026-11-18T16:27:26Z",
     "draft": false,
     "id": 5379883133,
@@ -26172,9 +26172,9 @@
     ],
     "number": 7034,
     "pull_request": {},
-    "state": "open",
+    "state": "closed",
     "title": "Make scaling permits configurable, refactor",
-    "updated_at": "2026-12-01T20:26:47Z",
+    "updated_at": "2026-12-08T23:26:35Z",
     "user": {
       "login": "nadav-govari"
     }
@@ -26657,7 +26657,7 @@
     }
   },
   {
-    "closed_at": null,
+    "closed_at": "2026-12-10T20:14:28Z",
     "created_at": "2026-11-23T14:59:46Z",
     "draft": false,
     "id": 5455513936,
@@ -26678,9 +26678,9 @@
     ],
     "number": 7051,
     "pull_request": {},
-    "state": "open",
+    "state": "closed",
     "title": "Build IndexingMode once per node and hide cooperative indexing inside it",
-    "updated_at": "2026-11-30T18:23:57Z",
+    "updated_at": "2026-12-10T20:14:31Z",
     "user": {
       "login": "loutPhilipps"
     }
@@ -26778,7 +26778,7 @@
     "pull_request": {},
     "state": "open",
     "title": "Rewrite exact string TermSetQuery to RegexQuery via QueryAstTransformer",
-    "updated_at": "2026-12-02T15:25:22Z",
+    "updated_at": "2026-12-08T15:32:17Z",
     "user": {
       "login": "Platane"
     }
@@ -26912,7 +26912,7 @@
     }
   },
   {
-    "closed_at": null,
+    "closed_at": "2026-12-10T17:04:39Z",
     "created_at": "2026-11-27T11:03:26Z",
     "draft": true,
     "id": 5525538947,
@@ -26920,9 +26920,9 @@
     "labels": [],
     "number": 7059,
     "pull_request": {},
-    "state": "open",
+    "state": "closed",
     "title": "Reset router open shard count on NoShardsAvailable",
-    "updated_at": "2026-11-27T11:03:26Z",
+    "updated_at": "2026-12-10T17:04:41Z",
     "user": {
       "login": "loutPhilipps"
     }
@@ -27505,7 +27505,7 @@
     "number": 7080,
     "state": "open",
     "title": "Standalone compactor: a merge that panics hangs its pipeline (MergePackager never exits) and the planner retries it forever",
-    "updated_at": "2026-12-01T12:32:15Z",
+    "updated_at": "2026-12-10T18:47:42Z",
     "user": {
       "login": "braymave"
     }
@@ -27633,7 +27633,7 @@
     "pull_request": {},
     "state": "open",
     "title": "build(deps): bump bytestring from 1.5.1 to 1.6.1 in /quickwit",
-    "updated_at": "2026-12-08T10:51:03Z",
+    "updated_at": "2026-12-10T21:52:57Z",
     "user": {
       "login": "dependabot"
     }
@@ -27662,7 +27662,7 @@
     "pull_request": {},
     "state": "open",
     "title": "build(deps): bump reqsign-google from 3.2.0 to 4.0.0 in /quickwit",
-    "updated_at": "2026-12-08T10:51:38Z",
+    "updated_at": "2026-12-10T21:54:13Z",
     "user": {
       "login": "dependabot"
     }
@@ -27749,7 +27749,7 @@
     "pull_request": {},
     "state": "open",
     "title": "build(deps): bump vrl from 0.38.0 to 0.40.0 in /quickwit",
-    "updated_at": "2026-12-08T10:54:47Z",
+    "updated_at": "2026-12-10T21:53:16Z",
     "user": {
       "login": "dependabot"
     }
@@ -27935,7 +27935,7 @@
     }
   },
   {
-    "closed_at": null,
+    "closed_at": "2026-12-09T03:31:12Z",
     "created_at": "2026-12-01T22:44:46Z",
     "draft": false,
     "id": 5595981922,
@@ -27962,9 +27962,9 @@
     ],
     "number": 7096,
     "pull_request": {},
-    "state": "open",
+    "state": "closed",
     "title": "Add one-pipeline-per-shard concepts to indexing scheduler",
-    "updated_at": "2026-12-04T19:43:53Z",
+    "updated_at": "2026-12-09T03:31:13Z",
     "user": {
       "login": "nadav-govari"
     }
@@ -28052,7 +28052,7 @@
     }
   },
   {
-    "closed_at": null,
+    "closed_at": "2026-12-09T10:04:30Z",
     "created_at": "2026-12-02T15:37:01Z",
     "draft": false,
     "id": 5609704931,
@@ -28079,15 +28079,15 @@
     ],
     "number": 7099,
     "pull_request": {},
-    "state": "open",
+    "state": "closed",
     "title": "Implement a gate for persist requests",
-    "updated_at": "2026-12-04T19:41:59Z",
+    "updated_at": "2026-12-09T10:04:32Z",
     "user": {
       "login": "nadav-govari"
     }
   },
   {
-    "closed_at": null,
+    "closed_at": "2026-12-10T16:59:39Z",
     "created_at": "2026-12-02T18:06:08Z",
     "draft": true,
     "id": 5612105215,
@@ -28095,9 +28095,9 @@
     "labels": [],
     "number": 7100,
     "pull_request": {},
-    "state": "open",
+    "state": "closed",
     "title": "Report ingesters with no capacity left to the control plane",
-    "updated_at": "2026-12-03T12:03:16Z",
+    "updated_at": "2026-12-10T16:59:39Z",
     "user": {
       "login": "loutPhilipps"
     }
@@ -28148,7 +28148,7 @@
     }
   },
   {
-    "closed_at": null,
+    "closed_at": "2026-12-08T19:06:52Z",
     "created_at": "2026-12-02T19:53:45Z",
     "draft": false,
     "id": 5613630484,
@@ -28175,9 +28175,9 @@
     ],
     "number": 7103,
     "pull_request": {},
-    "state": "open",
+    "state": "closed",
     "title": "Batch persist subrequests to write once",
-    "updated_at": "2026-12-04T19:42:35Z",
+    "updated_at": "2026-12-08T19:06:52Z",
     "user": {
       "login": "nadav-govari"
     }
@@ -28276,7 +28276,7 @@
     }
   },
   {
-    "closed_at": null,
+    "closed_at": "2026-12-09T08:57:18Z",
     "created_at": "2026-12-03T12:49:29Z",
     "draft": false,
     "id": 5626823878,
@@ -28303,9 +28303,9 @@
     ],
     "number": 7108,
     "pull_request": {},
-    "state": "open",
+    "state": "closed",
     "title": "feat(indexing): emit structured split_stats log on split upload",
-    "updated_at": "2026-12-04T08:42:36Z",
+    "updated_at": "2026-12-09T08:57:20Z",
     "user": {
       "login": "Platane"
     }
@@ -28443,7 +28443,7 @@
     "pull_request": {},
     "state": "open",
     "title": "Track time to search",
-    "updated_at": "2026-12-07T22:40:05Z",
+    "updated_at": "2026-12-09T15:57:19Z",
     "user": {
       "login": "guilload"
     }
@@ -28472,7 +28472,7 @@
     "pull_request": {},
     "state": "open",
     "title": "fix(indexing): cancel Uploader tasks on kill switch and bound upload duration",
-    "updated_at": "2026-12-04T15:51:40Z",
+    "updated_at": "2026-12-10T15:10:47Z",
     "user": {
       "login": "viliamgonda"
     }
@@ -28628,7 +28628,7 @@
     }
   },
   {
-    "closed_at": null,
+    "closed_at": "2026-12-09T10:33:06Z",
     "created_at": "2026-12-04T16:46:31Z",
     "draft": false,
     "id": 5650532302,
@@ -28655,15 +28655,15 @@
     ],
     "number": 7119,
     "pull_request": {},
-    "state": "open",
+    "state": "closed",
     "title": "Add some random useful metrics",
-    "updated_at": "2026-12-04T19:41:59Z",
+    "updated_at": "2026-12-09T10:33:08Z",
     "user": {
       "login": "nadav-govari"
     }
   },
   {
-    "closed_at": null,
+    "closed_at": "2026-12-09T11:01:37Z",
     "created_at": "2026-12-04T16:54:31Z",
     "draft": false,
     "id": 5650663160,
@@ -28684,9 +28684,9 @@
     ],
     "number": 7120,
     "pull_request": {},
-    "state": "open",
+    "state": "closed",
     "title": "Cap number of pipelines in the cluster to num_cpus",
-    "updated_at": "2026-12-08T14:20:38Z",
+    "updated_at": "2026-12-09T11:01:38Z",
     "user": {
       "login": "nadav-govari"
     }
@@ -28736,8 +28736,8 @@
     "number": 7122,
     "pull_request": {},
     "state": "open",
-    "title": "fix(compaction): fail pipeline on actor panics, validate schemas, and back off retries",
-    "updated_at": "2026-12-07T20:58:22Z",
+    "title": "fix(compaction): fail pipeline promptly on actor panics and merge errors",
+    "updated_at": "2026-12-09T20:14:04Z",
     "user": {
       "login": "viliamgonda"
     }
@@ -28908,17 +28908,30 @@
     }
   },
   {
-    "closed_at": null,
+    "closed_at": "2026-12-10T17:21:01Z",
     "created_at": "2026-12-07T15:45:13Z",
-    "draft": true,
+    "draft": false,
     "id": 5694846888,
     "issue_type": null,
-    "labels": [],
+    "labels": [
+      {
+        "color": "c5def5",
+        "description": "S3, GCS, Azure and local storage",
+        "id": 1907476925564528387,
+        "name": "area:storage"
+      },
+      {
+        "color": "d73a4a",
+        "description": "Fixes something that is broken",
+        "id": 1744160974891855577,
+        "name": "type:bug"
+      }
+    ],
     "number": 7129,
     "pull_request": {},
-    "state": "open",
+    "state": "closed",
     "title": "Time out GCS write attempts after 10 minutes",
-    "updated_at": "2026-12-08T08:52:09Z",
+    "updated_at": "2026-12-10T17:21:03Z",
     "user": {
       "login": "loutPhilipps"
     }
@@ -28945,9 +28958,956 @@
     "number": 7130,
     "state": "open",
     "title": "[Documentation topic] Elasticsearch comparison table",
-    "updated_at": "2026-12-08T12:10:25Z",
+    "updated_at": "2026-12-09T16:10:02Z",
     "user": {
       "login": "andersfylling"
+    }
+  },
+  {
+    "closed_at": null,
+    "created_at": "2026-12-08T17:07:37Z",
+    "draft": true,
+    "id": 5717493992,
+    "issue_type": null,
+    "labels": [],
+    "number": 7131,
+    "pull_request": {},
+    "state": "open",
+    "title": "Optimize coalesced range streaming for selective automaton queries",
+    "updated_at": "2026-12-08T17:07:37Z",
+    "user": {
+      "login": "Platane"
+    }
+  },
+  {
+    "closed_at": "2026-12-10T21:45:55Z",
+    "created_at": "2026-12-08T19:37:12Z",
+    "draft": false,
+    "id": 5719938205,
+    "issue_type": null,
+    "labels": [
+      {
+        "color": "c5def5",
+        "description": "S3, GCS, Azure and local storage",
+        "id": 1907476925564528387,
+        "name": "area:storage"
+      },
+      {
+        "color": "a2eeef",
+        "description": "An improvement to something that exists, or its deprecation or removal",
+        "id": 7469650383003461888,
+        "name": "type:enhancement"
+      }
+    ],
+    "number": 7133,
+    "pull_request": {},
+    "state": "closed",
+    "title": "improve s3 retry behaviour",
+    "updated_at": "2026-12-10T21:45:57Z",
+    "user": {
+      "login": "trinity-1686a"
+    }
+  },
+  {
+    "closed_at": null,
+    "created_at": "2026-12-08T20:20:14Z",
+    "draft": false,
+    "id": 5720619386,
+    "issue_type": null,
+    "labels": [
+      {
+        "color": "a2eeef",
+        "description": "An improvement to something that exists, or its deprecation or removal",
+        "id": 7469650383003461888,
+        "name": "type:enhancement"
+      },
+      {
+        "color": "c5def5",
+        "description": "Root and leaf search, caches, sorting, pagination, Lambda offload",
+        "id": 2433098826676246568,
+        "name": "area:search"
+      },
+      {
+        "color": "c5def5",
+        "description": "Quickwit's own metrics, logs and traces",
+        "id": 6990182148964070640,
+        "name": "area:instrumentation"
+      }
+    ],
+    "number": 7134,
+    "pull_request": {},
+    "state": "open",
+    "title": "emit predicate cache stats in root_resource_stats",
+    "updated_at": "2026-12-09T10:08:29Z",
+    "user": {
+      "login": "Abdul-Andha"
+    }
+  },
+  {
+    "closed_at": "2026-12-09T09:54:49Z",
+    "created_at": "2026-12-09T03:25:50Z",
+    "draft": false,
+    "id": 5725987501,
+    "issue_type": null,
+    "labels": [
+      {
+        "color": "c5def5",
+        "description": "S3, GCS, Azure and local storage",
+        "id": 1907476925564528387,
+        "name": "area:storage"
+      },
+      {
+        "color": "0366d6",
+        "description": "Added by Dependabot",
+        "id": 1011518828275194980,
+        "name": "dependencies"
+      },
+      {
+        "color": "cfd3d7",
+        "description": "No user-visible change, such as refactors, tests, CI, dependency bumps and flaky tests",
+        "id": 3198312636878800864,
+        "name": "type:chore"
+      },
+      {
+        "color": "c5def5",
+        "description": "Quickwit's own metrics, logs and traces",
+        "id": 6990182148964070640,
+        "name": "area:instrumentation"
+      }
+    ],
+    "number": 7135,
+    "pull_request": {},
+    "state": "closed",
+    "title": "Update feuer to 0.2.0",
+    "updated_at": "2026-12-09T09:54:51Z",
+    "user": {
+      "login": "PSeitz"
+    }
+  },
+  {
+    "closed_at": null,
+    "created_at": "2026-12-09T10:06:47Z",
+    "id": 6892685726,
+    "issue_type": null,
+    "labels": [
+      {
+        "color": "c5def5",
+        "description": "Index schema, field types, tokenizers, date formats",
+        "id": 8259985754685014489,
+        "name": "area:doc-mapping"
+      },
+      {
+        "color": "c5def5",
+        "description": "Query language, ES query DSL, aggregations",
+        "id": 6561393434152843714,
+        "name": "area:query"
+      },
+      {
+        "color": "fbca04",
+        "description": "The bot labeled it and no maintainer has confirmed yet",
+        "id": 6665141372089049609,
+        "name": "needs-triage"
+      }
+    ],
+    "number": 7136,
+    "state": "open",
+    "title": "Range query on a fast text/JSON field panics when a string bound is 255 bytes or longer",
+    "updated_at": "2026-12-09T10:06:55Z",
+    "user": {
+      "login": "akhandagrwl-29"
+    }
+  },
+  {
+    "closed_at": null,
+    "created_at": "2026-12-09T10:07:14Z",
+    "draft": false,
+    "id": 5731059460,
+    "issue_type": null,
+    "labels": [
+      {
+        "color": "d73a4a",
+        "description": "Fixes something that is broken",
+        "id": 1744160974891855577,
+        "name": "type:bug"
+      },
+      {
+        "color": "c5def5",
+        "description": "Query language, ES query DSL, aggregations",
+        "id": 6561393434152843714,
+        "name": "area:query"
+      }
+    ],
+    "number": 7137,
+    "pull_request": {},
+    "state": "open",
+    "title": "Fix panic in range query on fast text field with long string bound",
+    "updated_at": "2026-12-09T10:09:50Z",
+    "user": {
+      "login": "akhandagrwl-29"
+    }
+  },
+  {
+    "closed_at": "2026-12-10T12:09:14Z",
+    "created_at": "2026-12-09T10:21:42Z",
+    "draft": false,
+    "id": 5731285760,
+    "issue_type": null,
+    "labels": [
+      {
+        "color": "d73a4a",
+        "description": "Fixes something that is broken",
+        "id": 1744160974891855577,
+        "name": "type:bug"
+      },
+      {
+        "color": "c5def5",
+        "description": "Quickwit's own metrics, logs and traces",
+        "id": 6990182148964070640,
+        "name": "area:instrumentation"
+      }
+    ],
+    "number": 7138,
+    "pull_request": {},
+    "state": "closed",
+    "title": "fix(metrics): lazily register metrics with recorder on first write",
+    "updated_at": "2026-12-10T12:09:16Z",
+    "user": {
+      "login": "Mallets"
+    }
+  },
+  {
+    "closed_at": null,
+    "created_at": "2026-12-09T11:04:47Z",
+    "id": 6893754976,
+    "issue_type": "Bug",
+    "labels": [
+      {
+        "color": "d73a4a",
+        "description": "Something isn't working",
+        "id": 1525837148569873106,
+        "name": "bug"
+      },
+      {
+        "color": "c5def5",
+        "description": "S3, GCS, Azure and local storage",
+        "id": 1907476925564528387,
+        "name": "area:storage"
+      },
+      {
+        "color": "c5def5",
+        "description": "Root and leaf search, caches, sorting, pagination, Lambda offload",
+        "id": 2433098826676246568,
+        "name": "area:search"
+      },
+      {
+        "color": "fbca04",
+        "description": "The bot labeled it and no maintainer has confirmed yet",
+        "id": 6665141372089049609,
+        "name": "needs-triage"
+      }
+    ],
+    "number": 7139,
+    "state": "open",
+    "title": "Pathological queries cause live probe to fail",
+    "updated_at": "2026-12-09T12:36:29Z",
+    "user": {
+      "login": "fulmicoton"
+    }
+  },
+  {
+    "closed_at": "2026-12-09T16:21:46Z",
+    "created_at": "2026-12-09T11:16:27Z",
+    "draft": true,
+    "id": 5732137810,
+    "issue_type": null,
+    "labels": [],
+    "number": 7140,
+    "pull_request": {},
+    "state": "closed",
+    "title": "Prevent reused pod IPs from evicting live nodes from gRPC pools",
+    "updated_at": "2026-12-09T16:25:07Z",
+    "user": {
+      "login": "loutPhilipps"
+    }
+  },
+  {
+    "closed_at": "2026-12-10T12:55:17Z",
+    "created_at": "2026-12-09T13:15:54Z",
+    "draft": false,
+    "id": 5734052531,
+    "issue_type": null,
+    "labels": [
+      {
+        "color": "c5def5",
+        "description": "S3, GCS, Azure and local storage",
+        "id": 1907476925564528387,
+        "name": "area:storage"
+      },
+      {
+        "color": "d4c5f9",
+        "description": "Speed, memory or cost is the point. Added on top of the code areas",
+        "id": 798951655199625886,
+        "name": "area:performance"
+      },
+      {
+        "color": "d73a4a",
+        "description": "Fixes something that is broken",
+        "id": 1744160974891855577,
+        "name": "type:bug"
+      }
+    ],
+    "number": 7141,
+    "pull_request": {},
+    "state": "closed",
+    "title": "Fix O(N²) mutex stall in AsyncDebouncer and StreamDebouncer",
+    "updated_at": "2026-12-10T12:55:19Z",
+    "user": {
+      "login": "fulmicoton"
+    }
+  },
+  {
+    "closed_at": "2026-12-10T14:42:30Z",
+    "created_at": "2026-12-09T15:03:06Z",
+    "draft": false,
+    "id": 5736020493,
+    "issue_type": null,
+    "labels": [
+      {
+        "color": "d73a4a",
+        "description": "Fixes something that is broken",
+        "id": 1744160974891855577,
+        "name": "type:bug"
+      },
+      {
+        "color": "c5def5",
+        "description": "Root and leaf search, caches, sorting, pagination, Lambda offload",
+        "id": 2433098826676246568,
+        "name": "area:search"
+      },
+      {
+        "color": "d4c5f9",
+        "description": "Vulnerabilities, auth, TLS or secrets. Added on top of the code areas",
+        "id": 1065629712853597976,
+        "name": "area:security"
+      },
+      {
+        "color": "e99695",
+        "description": "APIs, config, metrics or data formats change incompatibly",
+        "id": 3124399196811027651,
+        "name": "meta:breaking-change"
+      }
+    ],
+    "number": 7142,
+    "pull_request": {},
+    "state": "closed",
+    "title": "Cap max_hits in list_terms requests",
+    "updated_at": "2026-12-10T14:42:31Z",
+    "user": {
+      "login": "Platane"
+    }
+  },
+  {
+    "closed_at": null,
+    "created_at": "2026-12-09T15:56:34Z",
+    "draft": false,
+    "id": 5737069826,
+    "issue_type": null,
+    "labels": [
+      {
+        "color": "d73a4a",
+        "description": "Fixes something that is broken",
+        "id": 1744160974891855577,
+        "name": "type:bug"
+      },
+      {
+        "color": "c5def5",
+        "description": "Indexing and merge pipelines, compactor",
+        "id": 5746514523672509643,
+        "name": "area:indexing"
+      }
+    ],
+    "number": 7143,
+    "pull_request": {},
+    "state": "open",
+    "title": "fix(compaction): back off and quarantine repeated compaction failures",
+    "updated_at": "2026-12-10T15:03:38Z",
+    "user": {
+      "login": "viliamgonda"
+    }
+  },
+  {
+    "closed_at": null,
+    "created_at": "2026-12-09T15:59:33Z",
+    "draft": false,
+    "id": 5737130737,
+    "issue_type": null,
+    "labels": [
+      {
+        "color": "d73a4a",
+        "description": "Fixes something that is broken",
+        "id": 1744160974891855577,
+        "name": "type:bug"
+      },
+      {
+        "color": "c5def5",
+        "description": "Indexing and merge pipelines, compactor",
+        "id": 5746514523672509643,
+        "name": "area:indexing"
+      }
+    ],
+    "number": 7144,
+    "pull_request": {},
+    "state": "open",
+    "title": "fix(compaction): track doc mapping versions in memory and reject mismatches",
+    "updated_at": "2026-12-10T15:03:04Z",
+    "user": {
+      "login": "viliamgonda"
+    }
+  },
+  {
+    "closed_at": "2026-12-10T19:43:44Z",
+    "created_at": "2026-12-09T16:17:55Z",
+    "draft": false,
+    "id": 5737491281,
+    "issue_type": null,
+    "labels": [
+      {
+        "color": "d73a4a",
+        "description": "Fixes something that is broken",
+        "id": 1744160974891855577,
+        "name": "type:bug"
+      },
+      {
+        "color": "c5def5",
+        "description": "Root and leaf search, caches, sorting, pagination, Lambda offload",
+        "id": 2433098826676246568,
+        "name": "area:search"
+      },
+      {
+        "color": "c5def5",
+        "description": "Membership, node lifecycle, shutdown, decommissioning",
+        "id": 2184966194316538547,
+        "name": "area:cluster"
+      }
+    ],
+    "number": 7145,
+    "pull_request": {},
+    "state": "closed",
+    "title": "Key all pools by node ID instead of IP address",
+    "updated_at": "2026-12-10T19:44:04Z",
+    "user": {
+      "login": "guilload"
+    }
+  },
+  {
+    "closed_at": "2026-12-10T01:06:51Z",
+    "created_at": "2026-12-09T23:30:38Z",
+    "draft": false,
+    "id": 5744248700,
+    "issue_type": null,
+    "labels": [
+      {
+        "color": "0e8a16",
+        "description": "A new capability, such as an endpoint, query type, source, setting or command",
+        "id": 2190467787450955896,
+        "name": "type:feature"
+      },
+      {
+        "color": "c5def5",
+        "description": "Metastore, migrations, retention, garbage collection, delete tasks",
+        "id": 6611180433184842639,
+        "name": "area:metastore"
+      }
+    ],
+    "number": 7146,
+    "pull_request": {},
+    "state": "closed",
+    "title": "Exclude splits \"by\" doc mapping UID",
+    "updated_at": "2026-12-10T01:06:53Z",
+    "user": {
+      "login": "guilload"
+    }
+  },
+  {
+    "closed_at": "2026-12-10T01:19:19Z",
+    "created_at": "2026-12-10T01:10:30Z",
+    "draft": false,
+    "id": 5745396299,
+    "issue_type": null,
+    "labels": [
+      {
+        "color": "54d8df",
+        "description": "A test fails intermittently",
+        "id": 2652194135224488658,
+        "name": "meta:flaky-test"
+      },
+      {
+        "color": "cfd3d7",
+        "description": "No user-visible change, such as refactors, tests, CI, dependency bumps and flaky tests",
+        "id": 3198312636878800864,
+        "name": "type:chore"
+      },
+      {
+        "color": "c5def5",
+        "description": "Metastore, migrations, retention, garbage collection, delete tasks",
+        "id": 6611180433184842639,
+        "name": "area:metastore"
+      }
+    ],
+    "number": 7147,
+    "pull_request": {},
+    "state": "closed",
+    "title": "Run splits column addition test against a temporary table",
+    "updated_at": "2026-12-10T01:19:21Z",
+    "user": {
+      "login": "guilload"
+    }
+  },
+  {
+    "closed_at": "2026-12-10T20:56:12Z",
+    "created_at": "2026-12-10T02:54:09Z",
+    "draft": false,
+    "id": 5746524863,
+    "issue_type": null,
+    "labels": [
+      {
+        "color": "0e8a16",
+        "description": "A new capability, such as an endpoint, query type, source, setting or command",
+        "id": 2190467787450955896,
+        "name": "type:feature"
+      },
+      {
+        "color": "c5def5",
+        "description": "Root and leaf search, caches, sorting, pagination, Lambda offload",
+        "id": 2433098826676246568,
+        "name": "area:search"
+      },
+      {
+        "color": "c5def5",
+        "description": "Query language, ES query DSL, aggregations",
+        "id": 6561393434152843714,
+        "name": "area:query"
+      }
+    ],
+    "number": 7148,
+    "pull_request": {},
+    "state": "closed",
+    "title": "add max_leading_wildcards_and_regex_per_search threshold",
+    "updated_at": "2026-12-10T20:56:12Z",
+    "user": {
+      "login": "Abdul-Andha"
+    }
+  },
+  {
+    "closed_at": "2026-12-10T15:02:16Z",
+    "created_at": "2026-12-10T10:10:17Z",
+    "draft": false,
+    "id": 5752111764,
+    "issue_type": null,
+    "labels": [
+      {
+        "color": "c5def5",
+        "description": "S3, GCS, Azure and local storage",
+        "id": 1907476925564528387,
+        "name": "area:storage"
+      },
+      {
+        "color": "a2eeef",
+        "description": "An improvement to something that exists, or its deprecation or removal",
+        "id": 7469650383003461888,
+        "name": "type:enhancement"
+      },
+      {
+        "color": "c5def5",
+        "description": "Root and leaf search, caches, sorting, pagination, Lambda offload",
+        "id": 2433098826676246568,
+        "name": "area:search"
+      },
+      {
+        "color": "e99695",
+        "description": "APIs, config, metrics or data formats change incompatibly",
+        "id": 3124399196811027651,
+        "name": "meta:breaking-change"
+      }
+    ],
+    "number": 7149,
+    "pull_request": {},
+    "state": "closed",
+    "title": "Fail split searches that emit too many storage read requests",
+    "updated_at": "2026-12-10T15:02:19Z",
+    "user": {
+      "login": "fulmicoton"
+    }
+  },
+  {
+    "closed_at": "2026-12-10T13:52:17Z",
+    "created_at": "2026-12-10T12:40:48Z",
+    "draft": false,
+    "id": 5754520155,
+    "issue_type": null,
+    "labels": [
+      {
+        "color": "d4c5f9",
+        "description": "Speed, memory or cost is the point. Added on top of the code areas",
+        "id": 798951655199625886,
+        "name": "area:performance"
+      },
+      {
+        "color": "a2eeef",
+        "description": "An improvement to something that exists, or its deprecation or removal",
+        "id": 7469650383003461888,
+        "name": "type:enhancement"
+      },
+      {
+        "color": "c5def5",
+        "description": "Root and leaf search, caches, sorting, pagination, Lambda offload",
+        "id": 2433098826676246568,
+        "name": "area:search"
+      }
+    ],
+    "number": 7150,
+    "pull_request": {},
+    "state": "closed",
+    "title": "Disable 10x warmup memory factor for leading-wildcard queries",
+    "updated_at": "2026-12-10T13:52:17Z",
+    "user": {
+      "login": "PSeitz-dd"
+    }
+  },
+  {
+    "closed_at": null,
+    "created_at": "2026-12-10T16:17:31Z",
+    "draft": true,
+    "id": 5758414594,
+    "issue_type": null,
+    "labels": [],
+    "number": 7151,
+    "pull_request": {},
+    "state": "open",
+    "title": "Fall back to zero-capacity ingesters when no healthy candidate exists",
+    "updated_at": "2026-12-10T16:17:31Z",
+    "user": {
+      "login": "loutPhilipps"
+    }
+  },
+  {
+    "closed_at": "2026-12-10T19:09:25Z",
+    "created_at": "2026-12-10T18:33:29Z",
+    "draft": false,
+    "id": 5760661907,
+    "issue_type": null,
+    "labels": [
+      {
+        "color": "cfd3d7",
+        "description": "No user-visible change, such as refactors, tests, CI, dependency bumps and flaky tests",
+        "id": 3198312636878800864,
+        "name": "type:chore"
+      },
+      {
+        "color": "c5def5",
+        "description": "Metastore, migrations, retention, garbage collection, delete tasks",
+        "id": 6611180433184842639,
+        "name": "area:metastore"
+      }
+    ],
+    "number": 7152,
+    "pull_request": {},
+    "state": "closed",
+    "title": "Revert \"Exclude splits \"by\" doc mapping UID(s)\" (#7146, #7147)",
+    "updated_at": "2026-12-10T19:09:27Z",
+    "user": {
+      "login": "guilload"
+    }
+  },
+  {
+    "closed_at": "2026-12-10T19:40:20Z",
+    "created_at": "2026-12-10T18:33:31Z",
+    "draft": false,
+    "id": 5760662584,
+    "issue_type": null,
+    "labels": [
+      {
+        "color": "d73a4a",
+        "description": "Fixes something that is broken",
+        "id": 1744160974891855577,
+        "name": "type:bug"
+      },
+      {
+        "color": "c5def5",
+        "description": "Metastore, migrations, retention, garbage collection, delete tasks",
+        "id": 6611180433184842639,
+        "name": "area:metastore"
+      }
+    ],
+    "number": 7153,
+    "pull_request": {},
+    "state": "closed",
+    "title": "Select explicit columns when listing splits",
+    "updated_at": "2026-12-10T19:40:22Z",
+    "user": {
+      "login": "guilload"
+    }
+  },
+  {
+    "closed_at": null,
+    "created_at": "2026-12-10T18:33:34Z",
+    "draft": false,
+    "id": 5760663206,
+    "issue_type": null,
+    "labels": [
+      {
+        "color": "0e8a16",
+        "description": "A new capability, such as an endpoint, query type, source, setting or command",
+        "id": 2190467787450955896,
+        "name": "type:feature"
+      },
+      {
+        "color": "c5def5",
+        "description": "Metastore, migrations, retention, garbage collection, delete tasks",
+        "id": 6611180433184842639,
+        "name": "area:metastore"
+      }
+    ],
+    "number": 7154,
+    "pull_request": {},
+    "state": "open",
+    "title": "Exclude splits \"by\" doc mapping UID(s)",
+    "updated_at": "2026-12-10T19:59:13Z",
+    "user": {
+      "login": "guilload"
+    }
+  },
+  {
+    "closed_at": null,
+    "created_at": "2026-12-10T18:36:52Z",
+    "draft": false,
+    "id": 5760716981,
+    "issue_type": null,
+    "labels": [
+      {
+        "color": "d73a4a",
+        "description": "Fixes something that is broken",
+        "id": 1744160974891855577,
+        "name": "type:bug"
+      },
+      {
+        "color": "c5def5",
+        "description": "Metastore, migrations, retention, garbage collection, delete tasks",
+        "id": 6611180433184842639,
+        "name": "area:metastore"
+      }
+    ],
+    "number": 7155,
+    "pull_request": {},
+    "state": "open",
+    "title": "fix(metastore): run polled file-backed metadata load outside index mutex",
+    "updated_at": "2026-12-10T20:51:55Z",
+    "user": {
+      "login": "V3sr"
+    }
+  },
+  {
+    "closed_at": null,
+    "created_at": "2026-12-10T20:14:35Z",
+    "draft": false,
+    "id": 5762288974,
+    "issue_type": null,
+    "labels": [
+      {
+        "color": "c5def5",
+        "description": "_elastic endpoints and ES client compatibility",
+        "id": 6493268398281695590,
+        "name": "area:elasticsearch-api"
+      },
+      {
+        "color": "0075ca",
+        "description": "Documentation only",
+        "id": 4264803440413478105,
+        "name": "type:docs"
+      }
+    ],
+    "number": 7157,
+    "pull_request": {},
+    "state": "open",
+    "title": "Document the Elasticsearch-compatible _count endpoint",
+    "updated_at": "2026-12-10T20:43:17Z",
+    "user": {
+      "login": "robin11030o"
+    }
+  },
+  {
+    "closed_at": null,
+    "created_at": "2026-12-10T21:26:47Z",
+    "draft": false,
+    "id": 5763398069,
+    "issue_type": null,
+    "labels": [
+      {
+        "color": "c5def5",
+        "description": "S3, GCS, Azure and local storage",
+        "id": 1907476925564528387,
+        "name": "area:storage"
+      },
+      {
+        "color": "d73a4a",
+        "description": "Fixes something that is broken",
+        "id": 1744160974891855577,
+        "name": "type:bug"
+      }
+    ],
+    "number": 7158,
+    "pull_request": {},
+    "state": "open",
+    "title": "handle download error mid stream",
+    "updated_at": "2026-12-10T21:50:17Z",
+    "user": {
+      "login": "nadav-govari"
+    }
+  },
+  {
+    "closed_at": null,
+    "created_at": "2026-12-11T14:14:46Z",
+    "draft": true,
+    "id": 5776579763,
+    "issue_type": null,
+    "labels": [],
+    "number": 7160,
+    "pull_request": {},
+    "state": "open",
+    "title": "Defer collector fast-field warmup until a split has a matching document",
+    "updated_at": "2026-12-11T14:14:46Z",
+    "user": {
+      "login": "loutPhilipps"
+    }
+  },
+  {
+    "closed_at": null,
+    "created_at": "2026-12-11T15:01:22Z",
+    "id": 6947422696,
+    "issue_type": null,
+    "labels": [
+      {
+        "color": "d73a4a",
+        "description": "Something isn't working",
+        "id": 1525837148569873106,
+        "name": "bug"
+      },
+      {
+        "color": "c5def5",
+        "description": "Membership, node lifecycle, shutdown, decommissioning",
+        "id": 2184966194316538547,
+        "name": "area:cluster"
+      },
+      {
+        "color": "fbca04",
+        "description": "The bot labeled it and no maintainer has confirmed yet",
+        "id": 6665141372089049609,
+        "name": "needs-triage"
+      }
+    ],
+    "number": 7161,
+    "state": "open",
+    "title": "Detect ready cluster nodes advertising the same gRPC address",
+    "updated_at": "2026-12-11T15:01:48Z",
+    "user": {
+      "login": "guilload"
+    }
+  },
+  {
+    "closed_at": null,
+    "created_at": "2026-12-11T15:01:46Z",
+    "draft": false,
+    "id": 5777385083,
+    "issue_type": null,
+    "labels": [
+      {
+        "color": "a2eeef",
+        "description": "An improvement to something that exists, or its deprecation or removal",
+        "id": 7469650383003461888,
+        "name": "type:enhancement"
+      },
+      {
+        "color": "c5def5",
+        "description": "Membership, node lifecycle, shutdown, decommissioning",
+        "id": 2184966194316538547,
+        "name": "area:cluster"
+      }
+    ],
+    "number": 7162,
+    "pull_request": {},
+    "state": "open",
+    "title": "Log error when ready nodes share a gRPC address",
+    "updated_at": "2026-12-11T15:02:01Z",
+    "user": {
+      "login": "guilload"
+    }
+  },
+  {
+    "closed_at": null,
+    "created_at": "2026-12-11T15:01:51Z",
+    "id": 6947432815,
+    "issue_type": null,
+    "labels": [
+      {
+        "color": "c5def5",
+        "description": "Membership, node lifecycle, shutdown, decommissioning",
+        "id": 2184966194316538547,
+        "name": "area:cluster"
+      },
+      {
+        "color": "c5def5",
+        "description": "Server layer, CLI, config, actors, shared crates",
+        "id": 4255442775243768848,
+        "name": "area:core"
+      },
+      {
+        "color": "fbca04",
+        "description": "The bot labeled it and no maintainer has confirmed yet",
+        "id": 6665141372089049609,
+        "name": "needs-triage"
+      }
+    ],
+    "number": 7163,
+    "state": "open",
+    "title": "Key metastore, control plane, and other client pools by node ID instead of gRPC address",
+    "updated_at": "2026-12-11T15:02:22Z",
+    "user": {
+      "login": "guilload"
+    }
+  },
+  {
+    "closed_at": null,
+    "created_at": "2026-12-11T15:02:20Z",
+    "draft": false,
+    "id": 5777395234,
+    "issue_type": null,
+    "labels": [
+      {
+        "color": "d73a4a",
+        "description": "Fixes something that is broken",
+        "id": 1744160974891855577,
+        "name": "type:bug"
+      },
+      {
+        "color": "c5def5",
+        "description": "Membership, node lifecycle, shutdown, decommissioning",
+        "id": 2184966194316538547,
+        "name": "area:cluster"
+      },
+      {
+        "color": "c5def5",
+        "description": "Server layer, CLI, config, actors, shared crates",
+        "id": 4255442775243768848,
+        "name": "area:core"
+      }
+    ],
+    "number": 7164,
+    "pull_request": {},
+    "state": "open",
+    "title": "Key other pools by `NodeId`",
+    "updated_at": "2026-12-11T15:02:34Z",
+    "user": {
+      "login": "guilload"
     }
   }
 ]
