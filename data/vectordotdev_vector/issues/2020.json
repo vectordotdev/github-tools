@@ -1561,19 +1561,25 @@
     "closed_at": null,
     "created_at": "2020-01-17T20:51:34Z",
     "id": 551626028,
-    "issue_type": null,
+    "issue_type": "Task",
     "labels": [
       {
         "color": "BDC3CD",
         "description": "Anything in the idea phase. Needs further discussion and consensus before work can begin.",
         "id": 2532840815751579171,
         "name": "meta:idea"
+      },
+      {
+        "color": "94A3B8",
+        "description": "Anything related to releasing Vector",
+        "id": 843604899509384131,
+        "name": "domain:releasing"
       }
     ],
     "number": 1538,
     "state": "open",
     "title": "The road to 1.0",
-    "updated_at": "2026-07-21T13:19:38Z",
+    "updated_at": "2026-12-15T18:48:00Z",
     "user": {
       "login": "binarylogic"
     }
@@ -2485,7 +2491,7 @@
     "closed_at": null,
     "created_at": "2020-01-22T23:46:19Z",
     "id": 553860217,
-    "issue_type": null,
+    "issue_type": "Enhancement",
     "labels": [
       {
         "color": "8FB5DE",
@@ -2527,7 +2533,7 @@
     "number": 1579,
     "state": "open",
     "title": "Define a standard port for `vector` to `vector` communcation",
-    "updated_at": "2020-12-28T18:28:07Z",
+    "updated_at": "2026-12-15T18:47:54Z",
     "user": {
       "login": "LucioFranco"
     }
@@ -2968,7 +2974,7 @@
     "closed_at": null,
     "created_at": "2020-01-24T11:35:34Z",
     "id": 554686417,
-    "issue_type": null,
+    "issue_type": "Enhancement",
     "labels": [
       {
         "color": "94A3B8",
@@ -2993,12 +2999,18 @@
         "description": "Anything related to releasing Vector",
         "id": 843604899509384131,
         "name": "domain:releasing"
+      },
+      {
+        "color": "94A3B8",
+        "description": "Anything related to deploying Vector",
+        "id": 3216514824952099497,
+        "name": "domain:deployment"
       }
     ],
     "number": 1599,
     "state": "open",
     "title": "Consider running Vector as a separate user inside Docker",
-    "updated_at": "2025-01-29T17:03:41Z",
+    "updated_at": "2026-12-15T18:48:00Z",
     "user": {
       "login": null
     }
@@ -3161,7 +3173,7 @@
       },
       {
         "color": "94A3B8",
-        "description": "Anything related to the Vector Remap Language",
+        "description": "VRL integration: execution, event access, Vector-provided functions, and compatibility.",
         "id": 4994616880674351535,
         "name": "domain:vrl"
       }
@@ -4906,7 +4918,7 @@
     "closed_at": null,
     "created_at": "2020-02-02T20:32:17Z",
     "id": 558753059,
-    "issue_type": null,
+    "issue_type": "Task",
     "labels": [
       {
         "color": "8FB5DE",
@@ -4924,7 +4936,7 @@
     "number": 1676,
     "state": "open",
     "title": "DRY up the `socket` sink TCP and Unix implementation",
-    "updated_at": "2020-07-19T23:58:57Z",
+    "updated_at": "2026-12-15T18:47:55Z",
     "user": {
       "login": "binarylogic"
     }
@@ -5822,7 +5834,7 @@
     "closed_at": null,
     "created_at": "2020-02-05T18:02:31Z",
     "id": 560538357,
-    "issue_type": null,
+    "issue_type": "Task",
     "labels": [
       {
         "color": "8FB5DE",
@@ -5892,6 +5904,12 @@
       },
       {
         "color": "8FB5DE",
+        "description": "Anything `gcp_stackdriver_logs` sink related",
+        "id": 6088961677013045117,
+        "name": "sink:gcp_stackdriver_logs"
+      },
+      {
+        "color": "8FB5DE",
         "description": "Anything `splunk_hec_metrics` sink related",
         "id": 2729017698418463843,
         "name": "sink:splunk_hec_metrics"
@@ -5900,7 +5918,7 @@
     "number": 1713,
     "state": "open",
     "title": "Migrate JSON batching sinks to use `JsonArrayBuffer`",
-    "updated_at": "2026-06-12T19:17:19Z",
+    "updated_at": "2026-12-15T18:48:00Z",
     "user": {
       "login": "bruceg"
     }
@@ -7230,7 +7248,7 @@
     "closed_at": null,
     "created_at": "2020-02-11T09:31:38Z",
     "id": 563074670,
-    "issue_type": null,
+    "issue_type": "Feature",
     "labels": [
       {
         "color": "BDC3CD",
@@ -7266,7 +7284,7 @@
     "number": 1772,
     "state": "open",
     "title": "Support dead letter queue on sinks",
-    "updated_at": "2026-10-14T10:49:48Z",
+    "updated_at": "2026-12-15T18:48:01Z",
     "user": {
       "login": "Jeffail"
     }
@@ -8196,7 +8214,7 @@
       },
       {
         "color": "94A3B8",
-        "description": "Anything related to the Vector Remap Language",
+        "description": "VRL integration: execution, event access, Vector-provided functions, and compatibility.",
         "id": 4994616880674351535,
         "name": "domain:vrl"
       }
@@ -9401,7 +9419,7 @@
     "closed_at": null,
     "created_at": "2020-02-20T15:32:36Z",
     "id": 568383695,
-    "issue_type": null,
+    "issue_type": "Bug",
     "labels": [
       {
         "color": "85BFAF",
@@ -9419,7 +9437,7 @@
     "number": 1870,
     "state": "open",
     "title": "Flush `expired` lines before polling input at `file` source line aggregation",
-    "updated_at": "2020-02-27T17:21:28Z",
+    "updated_at": "2026-12-15T18:47:58Z",
     "user": {
       "login": "MOZGIII"
     }
@@ -10994,7 +11012,7 @@
     "closed_at": null,
     "created_at": "2020-02-26T19:18:59Z",
     "id": 571600626,
-    "issue_type": null,
+    "issue_type": "Task",
     "labels": [
       {
         "color": "C5A7D5",
@@ -11019,12 +11037,18 @@
         "description": "Anything related to Vector's development environment",
         "id": 5194436200726937888,
         "name": "domain:dev"
+      },
+      {
+        "color": "94A3B8",
+        "description": "Anything related to architecture",
+        "id": 1373871433028944990,
+        "name": "domain:architecture"
       }
     ],
     "number": 1941,
     "state": "open",
     "title": "Consider splitting Vector into many library crates",
-    "updated_at": "2022-08-15T18:02:45Z",
+    "updated_at": "2026-12-15T18:47:58Z",
     "user": {
       "login": null
     }
@@ -11935,7 +11959,7 @@
       },
       {
         "color": "94A3B8",
-        "description": "Anything related to the Vector Remap Language",
+        "description": "VRL integration: execution, event access, Vector-provided functions, and compatibility.",
         "id": 4994616880674351535,
         "name": "domain:vrl"
       },
@@ -12831,7 +12855,7 @@
       },
       {
         "color": "94A3B8",
-        "description": "Anything related to the Vector Remap Language",
+        "description": "VRL integration: execution, event access, Vector-provided functions, and compatibility.",
         "id": 4994616880674351535,
         "name": "domain:vrl"
       }
@@ -13898,7 +13922,7 @@
     "closed_at": null,
     "created_at": "2020-03-13T15:35:43Z",
     "id": 580680660,
-    "issue_type": null,
+    "issue_type": "Bug",
     "labels": [
       {
         "color": "E3C785",
@@ -13928,7 +13952,7 @@
     "number": 2055,
     "state": "open",
     "title": "File sink does not recreate file if the old file was deleted",
-    "updated_at": "2020-08-07T19:23:33Z",
+    "updated_at": "2026-12-15T18:47:52Z",
     "user": {
       "login": "binarylogic"
     }
@@ -14270,7 +14294,7 @@
       },
       {
         "color": "94A3B8",
-        "description": "Anything related to the Vector Remap Language",
+        "description": "VRL integration: execution, event access, Vector-provided functions, and compatibility.",
         "id": 4994616880674351535,
         "name": "domain:vrl"
       }
@@ -15770,7 +15794,7 @@
       },
       {
         "color": "94A3B8",
-        "description": "Anything related to the Vector Remap Language",
+        "description": "VRL integration: execution, event access, Vector-provided functions, and compatibility.",
         "id": 4994616880674351535,
         "name": "domain:vrl"
       }
@@ -17094,7 +17118,7 @@
     "closed_at": null,
     "created_at": "2020-03-31T23:42:14Z",
     "id": 591511255,
-    "issue_type": null,
+    "issue_type": "Enhancement",
     "labels": [
       {
         "color": "8FB5DE",
@@ -17121,6 +17145,12 @@
         "name": "domain:networking"
       },
       {
+        "color": "94A3B8",
+        "description": "Anything related to Vector's sinks",
+        "id": 6524463192304363030,
+        "name": "domain:sinks"
+      },
+      {
         "color": "D7B38E",
         "description": "We should have this feature, but is not required. It is medium priority.",
         "id": 6848739542623159481,
@@ -17137,12 +17167,18 @@
         "description": "Anything related to Vector's performance",
         "id": 7501419672228520413,
         "name": "domain:performance"
+      },
+      {
+        "color": "94A3B8",
+        "description": "Anything memory related",
+        "id": 8831865801865022400,
+        "name": "domain:memory"
       }
     ],
     "number": 2192,
     "state": "open",
     "title": "Add support for \"peeking\" at long server responses in sinks",
-    "updated_at": "2026-06-12T20:24:46Z",
+    "updated_at": "2026-12-15T18:39:46Z",
     "user": {
       "login": "bruceg"
     }
@@ -17309,7 +17345,7 @@
     "closed_at": null,
     "created_at": "2020-04-01T21:02:14Z",
     "id": 592201972,
-    "issue_type": null,
+    "issue_type": "Enhancement",
     "labels": [
       {
         "color": "C5A7D5",
@@ -17339,7 +17375,7 @@
     "number": 2200,
     "state": "open",
     "title": "Move execution of `lua` transform into a separate thread",
-    "updated_at": "2020-09-27T21:38:26Z",
+    "updated_at": "2026-12-15T18:39:38Z",
     "user": {
       "login": null
     }
@@ -18446,7 +18482,7 @@
     "closed_at": null,
     "created_at": "2020-04-07T17:49:52Z",
     "id": 596045006,
-    "issue_type": null,
+    "issue_type": "Enhancement",
     "labels": [
       {
         "color": "94A3B8",
@@ -18459,12 +18495,18 @@
         "description": "Anything `gcp_cloud_storage` sink related",
         "id": 4663635422713484343,
         "name": "sink:gcp_cloud_storage"
+      },
+      {
+        "color": "8DC2CF",
+        "description": "Anything `gcp` service provider related",
+        "id": 5970174565153215818,
+        "name": "provider:gcp"
       }
     ],
     "number": 2248,
     "state": "open",
     "title": "Improve error logging in `gcp_cloud_storage` sink",
-    "updated_at": "2020-04-07T18:12:33Z",
+    "updated_at": "2026-12-15T18:39:41Z",
     "user": {
       "login": null
     }
@@ -22113,7 +22155,7 @@
       },
       {
         "color": "94A3B8",
-        "description": "Anything related to the Vector Remap Language",
+        "description": "VRL integration: execution, event access, Vector-provided functions, and compatibility.",
         "id": 4994616880674351535,
         "name": "domain:vrl"
       }
@@ -22672,7 +22714,7 @@
       },
       {
         "color": "94A3B8",
-        "description": "Anything related to the Vector Remap Language",
+        "description": "VRL integration: execution, event access, Vector-provided functions, and compatibility.",
         "id": 4994616880674351535,
         "name": "domain:vrl"
       }
@@ -23886,7 +23928,7 @@
     "closed_at": null,
     "created_at": "2020-04-27T23:43:47Z",
     "id": 607924049,
-    "issue_type": null,
+    "issue_type": "Task",
     "labels": [
       {
         "color": "94A3B8",
@@ -23910,7 +23952,7 @@
     "number": 2473,
     "state": "open",
     "title": "Remote integration tests",
-    "updated_at": "2020-04-27T23:45:29Z",
+    "updated_at": "2026-12-15T18:39:38Z",
     "user": {
       "login": "binarylogic"
     }
@@ -37710,7 +37752,7 @@
       },
       {
         "color": "94A3B8",
-        "description": "Anything related to the Vector Remap Language",
+        "description": "VRL integration: execution, event access, Vector-provided functions, and compatibility.",
         "id": 4994616880674351535,
         "name": "domain:vrl"
       }
@@ -47385,7 +47427,7 @@
       },
       {
         "color": "94A3B8",
-        "description": "Anything related to the Vector Remap Language",
+        "description": "VRL integration: execution, event access, Vector-provided functions, and compatibility.",
         "id": 4994616880674351535,
         "name": "domain:vrl"
       }
@@ -47664,7 +47706,7 @@
       },
       {
         "color": "94A3B8",
-        "description": "Anything related to the Vector Remap Language",
+        "description": "VRL integration: execution, event access, Vector-provided functions, and compatibility.",
         "id": 4994616880674351535,
         "name": "domain:vrl"
       }
@@ -48076,7 +48118,7 @@
       },
       {
         "color": "94A3B8",
-        "description": "Anything related to the Vector Remap Language",
+        "description": "VRL integration: execution, event access, Vector-provided functions, and compatibility.",
         "id": 4994616880674351535,
         "name": "domain:vrl"
       },
@@ -49393,7 +49435,7 @@
       },
       {
         "color": "94A3B8",
-        "description": "Anything related to the Vector Remap Language",
+        "description": "VRL integration: execution, event access, Vector-provided functions, and compatibility.",
         "id": 4994616880674351535,
         "name": "domain:vrl"
       }
@@ -50318,7 +50360,7 @@
     "closed_at": null,
     "created_at": "2020-08-26T19:17:40Z",
     "id": 686557353,
-    "issue_type": null,
+    "issue_type": "Feature",
     "labels": [
       {
         "color": "BDC3CD",
@@ -50342,7 +50384,7 @@
     "number": 3589,
     "state": "open",
     "title": "Explore potential for an eBPF source for Vector",
-    "updated_at": "2022-08-03T21:17:23Z",
+    "updated_at": "2026-12-15T18:39:38Z",
     "user": {
       "login": "jamtur01"
     }
@@ -51337,7 +51379,7 @@
       },
       {
         "color": "94A3B8",
-        "description": "Anything related to the Vector Remap Language",
+        "description": "VRL integration: execution, event access, Vector-provided functions, and compatibility.",
         "id": 4994616880674351535,
         "name": "domain:vrl"
       }
@@ -52302,7 +52344,7 @@
     "closed_at": null,
     "created_at": "2020-09-02T12:53:35Z",
     "id": 690996434,
-    "issue_type": null,
+    "issue_type": "Enhancement",
     "labels": [
       {
         "color": "C5A7D5",
@@ -52315,12 +52357,18 @@
         "description": "Anything related to configuring Vector",
         "id": 4606596601252306592,
         "name": "domain:config"
+      },
+      {
+        "color": "94A3B8",
+        "description": "Anything related to Vector's sinks",
+        "id": 6524463192304363030,
+        "name": "domain:sinks"
       }
     ],
     "number": 3676,
     "state": "open",
     "title": "Unify `endpoint` handling",
-    "updated_at": "2026-09-17T15:49:41Z",
+    "updated_at": "2026-12-15T18:39:47Z",
     "user": {
       "login": "ktff"
     }
@@ -53329,7 +53377,7 @@
     "labels": [
       {
         "color": "94A3B8",
-        "description": "Anything related to the Vector Remap Language",
+        "description": "VRL integration: execution, event access, Vector-provided functions, and compatibility.",
         "id": 4994616880674351535,
         "name": "domain:vrl"
       },
@@ -53475,7 +53523,7 @@
       },
       {
         "color": "94A3B8",
-        "description": "Anything related to the Vector Remap Language",
+        "description": "VRL integration: execution, event access, Vector-provided functions, and compatibility.",
         "id": 4994616880674351535,
         "name": "domain:vrl"
       },
@@ -53508,7 +53556,7 @@
       },
       {
         "color": "94A3B8",
-        "description": "Anything related to the Vector Remap Language",
+        "description": "VRL integration: execution, event access, Vector-provided functions, and compatibility.",
         "id": 4994616880674351535,
         "name": "domain:vrl"
       },
@@ -53613,7 +53661,7 @@
       },
       {
         "color": "94A3B8",
-        "description": "Anything related to the Vector Remap Language",
+        "description": "VRL integration: execution, event access, Vector-provided functions, and compatibility.",
         "id": 4994616880674351535,
         "name": "domain:vrl"
       },
@@ -53646,7 +53694,7 @@
       },
       {
         "color": "94A3B8",
-        "description": "Anything related to the Vector Remap Language",
+        "description": "VRL integration: execution, event access, Vector-provided functions, and compatibility.",
         "id": 4994616880674351535,
         "name": "domain:vrl"
       },
@@ -53712,7 +53760,7 @@
       },
       {
         "color": "94A3B8",
-        "description": "Anything related to the Vector Remap Language",
+        "description": "VRL integration: execution, event access, Vector-provided functions, and compatibility.",
         "id": 4994616880674351535,
         "name": "domain:vrl"
       }
@@ -53739,7 +53787,7 @@
       },
       {
         "color": "94A3B8",
-        "description": "Anything related to the Vector Remap Language",
+        "description": "VRL integration: execution, event access, Vector-provided functions, and compatibility.",
         "id": 4994616880674351535,
         "name": "domain:vrl"
       }
@@ -53766,7 +53814,7 @@
       },
       {
         "color": "94A3B8",
-        "description": "Anything related to the Vector Remap Language",
+        "description": "VRL integration: execution, event access, Vector-provided functions, and compatibility.",
         "id": 4994616880674351535,
         "name": "domain:vrl"
       }
@@ -53793,7 +53841,7 @@
       },
       {
         "color": "94A3B8",
-        "description": "Anything related to the Vector Remap Language",
+        "description": "VRL integration: execution, event access, Vector-provided functions, and compatibility.",
         "id": 4994616880674351535,
         "name": "domain:vrl"
       },
@@ -53826,7 +53874,7 @@
       },
       {
         "color": "94A3B8",
-        "description": "Anything related to the Vector Remap Language",
+        "description": "VRL integration: execution, event access, Vector-provided functions, and compatibility.",
         "id": 4994616880674351535,
         "name": "domain:vrl"
       }
@@ -53847,7 +53895,7 @@
     "labels": [
       {
         "color": "94A3B8",
-        "description": "Anything related to the Vector Remap Language",
+        "description": "VRL integration: execution, event access, Vector-provided functions, and compatibility.",
         "id": 4994616880674351535,
         "name": "domain:vrl"
       },
@@ -53880,7 +53928,7 @@
       },
       {
         "color": "94A3B8",
-        "description": "Anything related to the Vector Remap Language",
+        "description": "VRL integration: execution, event access, Vector-provided functions, and compatibility.",
         "id": 4994616880674351535,
         "name": "domain:vrl"
       },
@@ -53936,7 +53984,7 @@
       },
       {
         "color": "94A3B8",
-        "description": "Anything related to the Vector Remap Language",
+        "description": "VRL integration: execution, event access, Vector-provided functions, and compatibility.",
         "id": 4994616880674351535,
         "name": "domain:vrl"
       },
@@ -53969,7 +54017,7 @@
       },
       {
         "color": "94A3B8",
-        "description": "Anything related to the Vector Remap Language",
+        "description": "VRL integration: execution, event access, Vector-provided functions, and compatibility.",
         "id": 4994616880674351535,
         "name": "domain:vrl"
       }
@@ -53996,7 +54044,7 @@
       },
       {
         "color": "94A3B8",
-        "description": "Anything related to the Vector Remap Language",
+        "description": "VRL integration: execution, event access, Vector-provided functions, and compatibility.",
         "id": 4994616880674351535,
         "name": "domain:vrl"
       }
@@ -54023,7 +54071,7 @@
       },
       {
         "color": "94A3B8",
-        "description": "Anything related to the Vector Remap Language",
+        "description": "VRL integration: execution, event access, Vector-provided functions, and compatibility.",
         "id": 4994616880674351535,
         "name": "domain:vrl"
       },
@@ -54056,7 +54104,7 @@
       },
       {
         "color": "94A3B8",
-        "description": "Anything related to the Vector Remap Language",
+        "description": "VRL integration: execution, event access, Vector-provided functions, and compatibility.",
         "id": 4994616880674351535,
         "name": "domain:vrl"
       },
@@ -54089,7 +54137,7 @@
       },
       {
         "color": "94A3B8",
-        "description": "Anything related to the Vector Remap Language",
+        "description": "VRL integration: execution, event access, Vector-provided functions, and compatibility.",
         "id": 4994616880674351535,
         "name": "domain:vrl"
       },
@@ -54122,7 +54170,7 @@
       },
       {
         "color": "94A3B8",
-        "description": "Anything related to the Vector Remap Language",
+        "description": "VRL integration: execution, event access, Vector-provided functions, and compatibility.",
         "id": 4994616880674351535,
         "name": "domain:vrl"
       }
@@ -54149,7 +54197,7 @@
       },
       {
         "color": "94A3B8",
-        "description": "Anything related to the Vector Remap Language",
+        "description": "VRL integration: execution, event access, Vector-provided functions, and compatibility.",
         "id": 4994616880674351535,
         "name": "domain:vrl"
       }
@@ -54176,7 +54224,7 @@
       },
       {
         "color": "94A3B8",
-        "description": "Anything related to the Vector Remap Language",
+        "description": "VRL integration: execution, event access, Vector-provided functions, and compatibility.",
         "id": 4994616880674351535,
         "name": "domain:vrl"
       }
@@ -54203,7 +54251,7 @@
       },
       {
         "color": "94A3B8",
-        "description": "Anything related to the Vector Remap Language",
+        "description": "VRL integration: execution, event access, Vector-provided functions, and compatibility.",
         "id": 4994616880674351535,
         "name": "domain:vrl"
       },
@@ -54236,7 +54284,7 @@
       },
       {
         "color": "94A3B8",
-        "description": "Anything related to the Vector Remap Language",
+        "description": "VRL integration: execution, event access, Vector-provided functions, and compatibility.",
         "id": 4994616880674351535,
         "name": "domain:vrl"
       },
@@ -54269,7 +54317,7 @@
       },
       {
         "color": "94A3B8",
-        "description": "Anything related to the Vector Remap Language",
+        "description": "VRL integration: execution, event access, Vector-provided functions, and compatibility.",
         "id": 4994616880674351535,
         "name": "domain:vrl"
       },
@@ -54410,7 +54458,7 @@
       },
       {
         "color": "94A3B8",
-        "description": "Anything related to the Vector Remap Language",
+        "description": "VRL integration: execution, event access, Vector-provided functions, and compatibility.",
         "id": 4994616880674351535,
         "name": "domain:vrl"
       },
@@ -54449,7 +54497,7 @@
       },
       {
         "color": "94A3B8",
-        "description": "Anything related to the Vector Remap Language",
+        "description": "VRL integration: execution, event access, Vector-provided functions, and compatibility.",
         "id": 4994616880674351535,
         "name": "domain:vrl"
       },
@@ -54482,7 +54530,7 @@
       },
       {
         "color": "94A3B8",
-        "description": "Anything related to the Vector Remap Language",
+        "description": "VRL integration: execution, event access, Vector-provided functions, and compatibility.",
         "id": 4994616880674351535,
         "name": "domain:vrl"
       },
@@ -55033,7 +55081,7 @@
       },
       {
         "color": "94A3B8",
-        "description": "Anything related to the Vector Remap Language",
+        "description": "VRL integration: execution, event access, Vector-provided functions, and compatibility.",
         "id": 4994616880674351535,
         "name": "domain:vrl"
       }
@@ -55500,7 +55548,7 @@
     "closed_at": null,
     "created_at": "2020-09-10T15:26:41Z",
     "id": 698124867,
-    "issue_type": null,
+    "issue_type": "Task",
     "labels": [
       {
         "color": "8FB5DE",
@@ -55525,12 +55573,18 @@
         "description": "Anything related to Vector's sinks",
         "id": 6524463192304363030,
         "name": "domain:sinks"
+      },
+      {
+        "color": "94A3B8",
+        "description": "Anything related to Vector's supported platforms",
+        "id": 9158268324614743307,
+        "name": "domain:platforms"
       }
     ],
     "number": 3805,
     "state": "open",
     "title": "Re-enable SASL in `cross` based builds.",
-    "updated_at": "2022-12-30T00:00:48Z",
+    "updated_at": "2026-12-15T18:39:48Z",
     "user": {
       "login": "Hoverbear"
     }
@@ -56195,7 +56249,7 @@
     "labels": [
       {
         "color": "94A3B8",
-        "description": "Anything related to the Vector Remap Language",
+        "description": "VRL integration: execution, event access, Vector-provided functions, and compatibility.",
         "id": 4994616880674351535,
         "name": "domain:vrl"
       }
@@ -56216,7 +56270,7 @@
     "labels": [
       {
         "color": "94A3B8",
-        "description": "Anything related to the Vector Remap Language",
+        "description": "VRL integration: execution, event access, Vector-provided functions, and compatibility.",
         "id": 4994616880674351535,
         "name": "domain:vrl"
       },
@@ -56499,7 +56553,7 @@
     "labels": [
       {
         "color": "94A3B8",
-        "description": "Anything related to the Vector Remap Language",
+        "description": "VRL integration: execution, event access, Vector-provided functions, and compatibility.",
         "id": 4994616880674351535,
         "name": "domain:vrl"
       },
@@ -56799,7 +56853,7 @@
       },
       {
         "color": "94A3B8",
-        "description": "Anything related to the Vector Remap Language",
+        "description": "VRL integration: execution, event access, Vector-provided functions, and compatibility.",
         "id": 4994616880674351535,
         "name": "domain:vrl"
       },
@@ -56855,7 +56909,7 @@
       },
       {
         "color": "94A3B8",
-        "description": "Anything related to the Vector Remap Language",
+        "description": "VRL integration: execution, event access, Vector-provided functions, and compatibility.",
         "id": 4994616880674351535,
         "name": "domain:vrl"
       }
@@ -57268,7 +57322,7 @@
       },
       {
         "color": "94A3B8",
-        "description": "Anything related to the Vector Remap Language",
+        "description": "VRL integration: execution, event access, Vector-provided functions, and compatibility.",
         "id": 4994616880674351535,
         "name": "domain:vrl"
       },
@@ -57301,7 +57355,7 @@
       },
       {
         "color": "94A3B8",
-        "description": "Anything related to the Vector Remap Language",
+        "description": "VRL integration: execution, event access, Vector-provided functions, and compatibility.",
         "id": 4994616880674351535,
         "name": "domain:vrl"
       },
@@ -58080,7 +58134,7 @@
       },
       {
         "color": "94A3B8",
-        "description": "Anything related to the Vector Remap Language",
+        "description": "VRL integration: execution, event access, Vector-provided functions, and compatibility.",
         "id": 4994616880674351535,
         "name": "domain:vrl"
       },
@@ -58208,7 +58262,7 @@
       },
       {
         "color": "94A3B8",
-        "description": "Anything related to the Vector Remap Language",
+        "description": "VRL integration: execution, event access, Vector-provided functions, and compatibility.",
         "id": 4994616880674351535,
         "name": "domain:vrl"
       },
@@ -59947,7 +60001,7 @@
     "labels": [
       {
         "color": "94A3B8",
-        "description": "Anything related to the Vector Remap Language",
+        "description": "VRL integration: execution, event access, Vector-provided functions, and compatibility.",
         "id": 4994616880674351535,
         "name": "domain:vrl"
       },
@@ -60440,7 +60494,7 @@
     "closed_at": null,
     "created_at": "2020-09-18T17:31:32Z",
     "id": 704542216,
-    "issue_type": null,
+    "issue_type": "Feature",
     "labels": [
       {
         "color": "94A3B8",
@@ -60464,7 +60518,7 @@
     "number": 4022,
     "state": "open",
     "title": "New `chronosphere` sink",
-    "updated_at": "2022-08-04T20:42:55Z",
+    "updated_at": "2026-12-15T18:39:42Z",
     "user": {
       "login": "jamtur01"
     }
@@ -60572,8 +60626,14 @@
     "closed_at": null,
     "created_at": "2020-09-18T23:05:50Z",
     "id": 704702470,
-    "issue_type": null,
+    "issue_type": "Task",
     "labels": [
+      {
+        "color": "94A3B8",
+        "description": "Anything related to setting up or installing Vector",
+        "id": 5738710469980156706,
+        "name": "domain:setup"
+      },
       {
         "color": "D3A6BF",
         "description": "Anything `kubernetes` platform related",
@@ -60584,7 +60644,7 @@
     "number": 4027,
     "state": "open",
     "title": "Investigate additional Kubernetes installation methods",
-    "updated_at": "2020-10-07T00:09:31Z",
+    "updated_at": "2026-12-15T18:39:36Z",
     "user": {
       "login": "MOZGIII"
     }
@@ -60773,8 +60833,14 @@
     "closed_at": null,
     "created_at": "2020-09-21T12:07:09Z",
     "id": 705537243,
-    "issue_type": null,
+    "issue_type": "Enhancement",
     "labels": [
+      {
+        "color": "94A3B8",
+        "description": "Anything related to Vector's CLI",
+        "id": 1567260423419290724,
+        "name": "domain:cli"
+      },
       {
         "color": "DBE0E9",
         "description": "Anything that is good for new contributors.",
@@ -60792,12 +60858,18 @@
         "description": "Anything related to administration/operation",
         "id": 3425676901786670952,
         "name": "domain:administration"
+      },
+      {
+        "color": "94A3B8",
+        "description": "Anything related to deploying Vector",
+        "id": 3216514824952099497,
+        "name": "domain:deployment"
       }
     ],
     "number": 4036,
     "state": "open",
     "title": " Want to add background mode option",
-    "updated_at": "2022-12-29T23:52:03Z",
+    "updated_at": "2026-12-15T18:39:49Z",
     "user": {
       "login": "emuesuenu"
     }
@@ -61713,7 +61785,7 @@
     "labels": [
       {
         "color": "94A3B8",
-        "description": "Anything related to the Vector Remap Language",
+        "description": "VRL integration: execution, event access, Vector-provided functions, and compatibility.",
         "id": 4994616880674351535,
         "name": "domain:vrl"
       },
@@ -61806,7 +61878,7 @@
       },
       {
         "color": "94A3B8",
-        "description": "Anything related to the Vector Remap Language",
+        "description": "VRL integration: execution, event access, Vector-provided functions, and compatibility.",
         "id": 4994616880674351535,
         "name": "domain:vrl"
       },
@@ -61840,7 +61912,7 @@
       },
       {
         "color": "94A3B8",
-        "description": "Anything related to the Vector Remap Language",
+        "description": "VRL integration: execution, event access, Vector-provided functions, and compatibility.",
         "id": 4994616880674351535,
         "name": "domain:vrl"
       },
@@ -61955,7 +62027,7 @@
     "closed_at": null,
     "created_at": "2020-09-24T18:46:59Z",
     "id": 708396408,
-    "issue_type": null,
+    "issue_type": "Feature",
     "labels": [
       {
         "color": "BDC3CD",
@@ -61973,7 +62045,7 @@
     "number": 4085,
     "state": "open",
     "title": "Consider Vector as a library",
-    "updated_at": "2025-07-15T18:14:21Z",
+    "updated_at": "2026-12-15T18:39:35Z",
     "user": {
       "login": "leebenson"
     }
@@ -62056,7 +62128,7 @@
     "labels": [
       {
         "color": "94A3B8",
-        "description": "Anything related to the Vector Remap Language",
+        "description": "VRL integration: execution, event access, Vector-provided functions, and compatibility.",
         "id": 4994616880674351535,
         "name": "domain:vrl"
       },
@@ -62090,7 +62162,7 @@
       },
       {
         "color": "94A3B8",
-        "description": "Anything related to the Vector Remap Language",
+        "description": "VRL integration: execution, event access, Vector-provided functions, and compatibility.",
         "id": 4994616880674351535,
         "name": "domain:vrl"
       },
@@ -62118,7 +62190,7 @@
     "labels": [
       {
         "color": "94A3B8",
-        "description": "Anything related to the Vector Remap Language",
+        "description": "VRL integration: execution, event access, Vector-provided functions, and compatibility.",
         "id": 4994616880674351535,
         "name": "domain:vrl"
       },
@@ -62147,7 +62219,7 @@
     "labels": [
       {
         "color": "94A3B8",
-        "description": "Anything related to the Vector Remap Language",
+        "description": "VRL integration: execution, event access, Vector-provided functions, and compatibility.",
         "id": 4994616880674351535,
         "name": "domain:vrl"
       },
@@ -63574,7 +63646,7 @@
     "labels": [
       {
         "color": "94A3B8",
-        "description": "Anything related to the Vector Remap Language",
+        "description": "VRL integration: execution, event access, Vector-provided functions, and compatibility.",
         "id": 4994616880674351535,
         "name": "domain:vrl"
       },
@@ -63790,7 +63862,7 @@
       },
       {
         "color": "94A3B8",
-        "description": "Anything related to the Vector Remap Language",
+        "description": "VRL integration: execution, event access, Vector-provided functions, and compatibility.",
         "id": 4994616880674351535,
         "name": "domain:vrl"
       },
@@ -63941,7 +64013,7 @@
     "labels": [
       {
         "color": "94A3B8",
-        "description": "Anything related to the Vector Remap Language",
+        "description": "VRL integration: execution, event access, Vector-provided functions, and compatibility.",
         "id": 4994616880674351535,
         "name": "domain:vrl"
       },
@@ -63993,7 +64065,7 @@
     "labels": [
       {
         "color": "94A3B8",
-        "description": "Anything related to the Vector Remap Language",
+        "description": "VRL integration: execution, event access, Vector-provided functions, and compatibility.",
         "id": 4994616880674351535,
         "name": "domain:vrl"
       },
@@ -64233,7 +64305,7 @@
     "labels": [
       {
         "color": "94A3B8",
-        "description": "Anything related to the Vector Remap Language",
+        "description": "VRL integration: execution, event access, Vector-provided functions, and compatibility.",
         "id": 4994616880674351535,
         "name": "domain:vrl"
       },
@@ -64458,7 +64530,7 @@
     "closed_at": null,
     "created_at": "2020-09-30T04:23:14Z",
     "id": 711620442,
-    "issue_type": null,
+    "issue_type": "Enhancement",
     "labels": [
       {
         "color": "85BFAF",
@@ -64470,7 +64542,7 @@
     "number": 4206,
     "state": "open",
     "title": "Streaming batches over HTTP (ndjson)",
-    "updated_at": "2022-08-04T20:56:52Z",
+    "updated_at": "2026-12-15T18:39:42Z",
     "user": {
       "login": "freman"
     }
@@ -64790,7 +64862,7 @@
     "labels": [
       {
         "color": "94A3B8",
-        "description": "Anything related to the Vector Remap Language",
+        "description": "VRL integration: execution, event access, Vector-provided functions, and compatibility.",
         "id": 4994616880674351535,
         "name": "domain:vrl"
       },
@@ -64930,7 +65002,7 @@
     "closed_at": null,
     "created_at": "2020-09-30T17:26:23Z",
     "id": 712135200,
-    "issue_type": null,
+    "issue_type": "Task",
     "labels": [
       {
         "color": "C5A7D5",
@@ -64954,7 +65026,7 @@
     "number": 4225,
     "state": "open",
     "title": "Rename `Buffer` to `BytesBuffer`",
-    "updated_at": "2022-12-28T00:06:55Z",
+    "updated_at": "2026-12-15T18:39:44Z",
     "user": {
       "login": "binarylogic"
     }
@@ -65059,7 +65131,7 @@
     "labels": [
       {
         "color": "94A3B8",
-        "description": "Anything related to the Vector Remap Language",
+        "description": "VRL integration: execution, event access, Vector-provided functions, and compatibility.",
         "id": 4994616880674351535,
         "name": "domain:vrl"
       },
@@ -65086,7 +65158,7 @@
     "labels": [
       {
         "color": "94A3B8",
-        "description": "Anything related to the Vector Remap Language",
+        "description": "VRL integration: execution, event access, Vector-provided functions, and compatibility.",
         "id": 4994616880674351535,
         "name": "domain:vrl"
       },
@@ -65113,7 +65185,7 @@
     "labels": [
       {
         "color": "94A3B8",
-        "description": "Anything related to the Vector Remap Language",
+        "description": "VRL integration: execution, event access, Vector-provided functions, and compatibility.",
         "id": 4994616880674351535,
         "name": "domain:vrl"
       },
@@ -65140,7 +65212,7 @@
     "labels": [
       {
         "color": "94A3B8",
-        "description": "Anything related to the Vector Remap Language",
+        "description": "VRL integration: execution, event access, Vector-provided functions, and compatibility.",
         "id": 4994616880674351535,
         "name": "domain:vrl"
       },
@@ -66207,7 +66279,7 @@
     "labels": [
       {
         "color": "94A3B8",
-        "description": "Anything related to the Vector Remap Language",
+        "description": "VRL integration: execution, event access, Vector-provided functions, and compatibility.",
         "id": 4994616880674351535,
         "name": "domain:vrl"
       },
@@ -66415,7 +66487,7 @@
     "labels": [
       {
         "color": "94A3B8",
-        "description": "Anything related to the Vector Remap Language",
+        "description": "VRL integration: execution, event access, Vector-provided functions, and compatibility.",
         "id": 4994616880674351535,
         "name": "domain:vrl"
       }
@@ -68773,7 +68845,7 @@
     "labels": [
       {
         "color": "94A3B8",
-        "description": "Anything related to the Vector Remap Language",
+        "description": "VRL integration: execution, event access, Vector-provided functions, and compatibility.",
         "id": 4994616880674351535,
         "name": "domain:vrl"
       },
@@ -68806,7 +68878,7 @@
       },
       {
         "color": "94A3B8",
-        "description": "Anything related to the Vector Remap Language",
+        "description": "VRL integration: execution, event access, Vector-provided functions, and compatibility.",
         "id": 4994616880674351535,
         "name": "domain:vrl"
       },
@@ -68833,7 +68905,7 @@
     "labels": [
       {
         "color": "94A3B8",
-        "description": "Anything related to the Vector Remap Language",
+        "description": "VRL integration: execution, event access, Vector-provided functions, and compatibility.",
         "id": 4994616880674351535,
         "name": "domain:vrl"
       },
@@ -68912,7 +68984,7 @@
       },
       {
         "color": "94A3B8",
-        "description": "Anything related to the Vector Remap Language",
+        "description": "VRL integration: execution, event access, Vector-provided functions, and compatibility.",
         "id": 4994616880674351535,
         "name": "domain:vrl"
       },
@@ -69092,7 +69164,7 @@
     "labels": [
       {
         "color": "94A3B8",
-        "description": "Anything related to the Vector Remap Language",
+        "description": "VRL integration: execution, event access, Vector-provided functions, and compatibility.",
         "id": 4994616880674351535,
         "name": "domain:vrl"
       },
@@ -69135,21 +69207,15 @@
     "labels": [
       {
         "color": "94A3B8",
-        "description": "Anything related to the Vector Remap Language",
+        "description": "VRL integration: execution, event access, Vector-provided functions, and compatibility.",
         "id": 4994616880674351535,
         "name": "domain:vrl"
-      },
-      {
-        "color": "B8C88D",
-        "description": "changes to VRL's standard library.",
-        "id": 7065951752534439503,
-        "name": "vrl:stdlib"
       }
     ],
     "number": 4411,
     "state": "open",
     "title": "Change `format_number` function to round instead of truncate decimals",
-    "updated_at": "2026-02-23T14:33:22Z",
+    "updated_at": "2026-12-14T16:12:41Z",
     "user": {
       "login": "JeanMertz"
     }
@@ -69220,7 +69286,7 @@
       },
       {
         "color": "94A3B8",
-        "description": "Anything related to the Vector Remap Language",
+        "description": "VRL integration: execution, event access, Vector-provided functions, and compatibility.",
         "id": 4994616880674351535,
         "name": "domain:vrl"
       }
@@ -69241,7 +69307,7 @@
     "labels": [
       {
         "color": "94A3B8",
-        "description": "Anything related to the Vector Remap Language",
+        "description": "VRL integration: execution, event access, Vector-provided functions, and compatibility.",
         "id": 4994616880674351535,
         "name": "domain:vrl"
       },
@@ -69291,7 +69357,7 @@
     "labels": [
       {
         "color": "94A3B8",
-        "description": "Anything related to the Vector Remap Language",
+        "description": "VRL integration: execution, event access, Vector-provided functions, and compatibility.",
         "id": 4994616880674351535,
         "name": "domain:vrl"
       },
@@ -69341,7 +69407,7 @@
     "labels": [
       {
         "color": "94A3B8",
-        "description": "Anything related to the Vector Remap Language",
+        "description": "VRL integration: execution, event access, Vector-provided functions, and compatibility.",
         "id": 4994616880674351535,
         "name": "domain:vrl"
       },
@@ -69448,7 +69514,7 @@
       },
       {
         "color": "94A3B8",
-        "description": "Anything related to the Vector Remap Language",
+        "description": "VRL integration: execution, event access, Vector-provided functions, and compatibility.",
         "id": 4994616880674351535,
         "name": "domain:vrl"
       },
@@ -69562,7 +69628,7 @@
     "labels": [
       {
         "color": "94A3B8",
-        "description": "Anything related to the Vector Remap Language",
+        "description": "VRL integration: execution, event access, Vector-provided functions, and compatibility.",
         "id": 4994616880674351535,
         "name": "domain:vrl"
       },
@@ -69613,7 +69679,7 @@
     "labels": [
       {
         "color": "94A3B8",
-        "description": "Anything related to the Vector Remap Language",
+        "description": "VRL integration: execution, event access, Vector-provided functions, and compatibility.",
         "id": 4994616880674351535,
         "name": "domain:vrl"
       },
@@ -70268,7 +70334,7 @@
       },
       {
         "color": "94A3B8",
-        "description": "Anything related to the Vector Remap Language",
+        "description": "VRL integration: execution, event access, Vector-provided functions, and compatibility.",
         "id": 4994616880674351535,
         "name": "domain:vrl"
       }
@@ -70390,7 +70456,7 @@
       },
       {
         "color": "94A3B8",
-        "description": "Anything related to the Vector Remap Language",
+        "description": "VRL integration: execution, event access, Vector-provided functions, and compatibility.",
         "id": 4994616880674351535,
         "name": "domain:vrl"
       }
@@ -70538,7 +70604,7 @@
     "labels": [
       {
         "color": "94A3B8",
-        "description": "Anything related to the Vector Remap Language",
+        "description": "VRL integration: execution, event access, Vector-provided functions, and compatibility.",
         "id": 4994616880674351535,
         "name": "domain:vrl"
       },
@@ -70632,7 +70698,7 @@
       },
       {
         "color": "94A3B8",
-        "description": "Anything related to the Vector Remap Language",
+        "description": "VRL integration: execution, event access, Vector-provided functions, and compatibility.",
         "id": 4994616880674351535,
         "name": "domain:vrl"
       },
@@ -70665,7 +70731,7 @@
       },
       {
         "color": "94A3B8",
-        "description": "Anything related to the Vector Remap Language",
+        "description": "VRL integration: execution, event access, Vector-provided functions, and compatibility.",
         "id": 4994616880674351535,
         "name": "domain:vrl"
       },
@@ -70674,12 +70740,6 @@
         "description": "Anything `remap` transform related",
         "id": 6529458574801774570,
         "name": "transform:remap"
-      },
-      {
-        "color": "B8C88D",
-        "description": "changes to VRL's standard library.",
-        "id": 7065951752534439503,
-        "name": "vrl:stdlib"
       }
     ],
     "number": 4478,
@@ -70775,7 +70835,7 @@
       },
       {
         "color": "94A3B8",
-        "description": "Anything related to the Vector Remap Language",
+        "description": "VRL integration: execution, event access, Vector-provided functions, and compatibility.",
         "id": 4994616880674351535,
         "name": "domain:vrl"
       }
@@ -71180,7 +71240,7 @@
     "labels": [
       {
         "color": "94A3B8",
-        "description": "Anything related to the Vector Remap Language",
+        "description": "VRL integration: execution, event access, Vector-provided functions, and compatibility.",
         "id": 4994616880674351535,
         "name": "domain:vrl"
       },
@@ -71252,7 +71312,7 @@
       },
       {
         "color": "94A3B8",
-        "description": "Anything related to the Vector Remap Language",
+        "description": "VRL integration: execution, event access, Vector-provided functions, and compatibility.",
         "id": 4994616880674351535,
         "name": "domain:vrl"
       },
@@ -71620,21 +71680,21 @@
     "labels": [
       {
         "color": "94A3B8",
-        "description": "Anything related to the Vector Remap Language",
-        "id": 4994616880674351535,
-        "name": "domain:vrl"
+        "description": "Anything related to Vector's external, public documentation",
+        "id": 5210716293491119031,
+        "name": "domain:external docs"
       },
       {
-        "color": "B8C88D",
-        "description": "changes to VRL's standard library.",
-        "id": 7065951752534439503,
-        "name": "vrl:stdlib"
+        "color": "94A3B8",
+        "description": "VRL integration: execution, event access, Vector-provided functions, and compatibility.",
+        "id": 4994616880674351535,
+        "name": "domain:vrl"
       }
     ],
     "number": 4517,
     "state": "open",
     "title": "Document `reverse_dns` remap function and add local caching",
-    "updated_at": "2026-02-23T14:33:27Z",
+    "updated_at": "2026-12-14T16:12:40Z",
     "user": {
       "login": "binarylogic"
     }
@@ -71659,7 +71719,7 @@
       },
       {
         "color": "94A3B8",
-        "description": "Anything related to the Vector Remap Language",
+        "description": "VRL integration: execution, event access, Vector-provided functions, and compatibility.",
         "id": 4994616880674351535,
         "name": "domain:vrl"
       }
@@ -71704,15 +71764,9 @@
       },
       {
         "color": "94A3B8",
-        "description": "Anything related to the Vector Remap Language",
+        "description": "VRL integration: execution, event access, Vector-provided functions, and compatibility.",
         "id": 4994616880674351535,
         "name": "domain:vrl"
-      },
-      {
-        "color": "B8C88D",
-        "description": "changes to VRL's standard library.",
-        "id": 7065951752534439503,
-        "name": "vrl:stdlib"
       }
     ],
     "number": 4519,
@@ -71899,7 +71953,7 @@
     "labels": [
       {
         "color": "94A3B8",
-        "description": "Anything related to the Vector Remap Language",
+        "description": "VRL integration: execution, event access, Vector-provided functions, and compatibility.",
         "id": 4994616880674351535,
         "name": "domain:vrl"
       },
@@ -71990,7 +72044,7 @@
     "labels": [
       {
         "color": "94A3B8",
-        "description": "Anything related to the Vector Remap Language",
+        "description": "VRL integration: execution, event access, Vector-provided functions, and compatibility.",
         "id": 4994616880674351535,
         "name": "domain:vrl"
       }
@@ -74237,7 +74291,7 @@
     "labels": [
       {
         "color": "94A3B8",
-        "description": "Anything related to the Vector Remap Language",
+        "description": "VRL integration: execution, event access, Vector-provided functions, and compatibility.",
         "id": 4994616880674351535,
         "name": "domain:vrl"
       }
@@ -74258,7 +74312,7 @@
     "labels": [
       {
         "color": "94A3B8",
-        "description": "Anything related to the Vector Remap Language",
+        "description": "VRL integration: execution, event access, Vector-provided functions, and compatibility.",
         "id": 4994616880674351535,
         "name": "domain:vrl"
       }
@@ -74350,7 +74404,7 @@
       },
       {
         "color": "94A3B8",
-        "description": "Anything related to the Vector Remap Language",
+        "description": "VRL integration: execution, event access, Vector-provided functions, and compatibility.",
         "id": 4994616880674351535,
         "name": "domain:vrl"
       }
@@ -74404,7 +74458,7 @@
       },
       {
         "color": "94A3B8",
-        "description": "Anything related to the Vector Remap Language",
+        "description": "VRL integration: execution, event access, Vector-provided functions, and compatibility.",
         "id": 4994616880674351535,
         "name": "domain:vrl"
       }
@@ -74722,7 +74776,7 @@
       },
       {
         "color": "94A3B8",
-        "description": "Anything related to the Vector Remap Language",
+        "description": "VRL integration: execution, event access, Vector-provided functions, and compatibility.",
         "id": 4994616880674351535,
         "name": "domain:vrl"
       }
@@ -75001,7 +75055,7 @@
     "labels": [
       {
         "color": "94A3B8",
-        "description": "Anything related to the Vector Remap Language",
+        "description": "VRL integration: execution, event access, Vector-provided functions, and compatibility.",
         "id": 4994616880674351535,
         "name": "domain:vrl"
       },
@@ -75526,7 +75580,7 @@
     "labels": [
       {
         "color": "94A3B8",
-        "description": "Anything related to the Vector Remap Language",
+        "description": "VRL integration: execution, event access, Vector-provided functions, and compatibility.",
         "id": 4994616880674351535,
         "name": "domain:vrl"
       },
@@ -75771,7 +75825,7 @@
     "labels": [
       {
         "color": "94A3B8",
-        "description": "Anything related to the Vector Remap Language",
+        "description": "VRL integration: execution, event access, Vector-provided functions, and compatibility.",
         "id": 4994616880674351535,
         "name": "domain:vrl"
       },
@@ -75810,7 +75864,7 @@
     "closed_at": null,
     "created_at": "2020-10-23T11:33:31Z",
     "id": 728144510,
-    "issue_type": null,
+    "issue_type": "Task",
     "labels": [
       {
         "color": "C5A7D5",
@@ -75828,7 +75882,7 @@
     "number": 4708,
     "state": "open",
     "title": "Temporary remove `async_trait` from components in favour of `BoxFuture`",
-    "updated_at": "2022-12-27T23:55:29Z",
+    "updated_at": "2026-12-15T18:39:44Z",
     "user": {
       "login": "fanatid"
     }
@@ -75842,7 +75896,7 @@
     "labels": [
       {
         "color": "94A3B8",
-        "description": "Anything related to the Vector Remap Language",
+        "description": "VRL integration: execution, event access, Vector-provided functions, and compatibility.",
         "id": 4994616880674351535,
         "name": "domain:vrl"
       },
@@ -76642,21 +76696,9 @@
       },
       {
         "color": "94A3B8",
-        "description": "Anything related to the Vector Remap Language",
+        "description": "VRL integration: execution, event access, Vector-provided functions, and compatibility.",
         "id": 4994616880674351535,
         "name": "domain:vrl"
-      },
-      {
-        "color": "B8C88D",
-        "description": "Changes made to the VRL compiler.",
-        "id": 2718946400655699768,
-        "name": "vrl:compiler"
-      },
-      {
-        "color": "B8C88D",
-        "description": "Changes to VRL's syntax parser.",
-        "id": 3087147289424302549,
-        "name": "vrl:parser"
       }
     ],
     "number": 4744,
@@ -77164,7 +77206,7 @@
     "labels": [
       {
         "color": "94A3B8",
-        "description": "Anything related to the Vector Remap Language",
+        "description": "VRL integration: execution, event access, Vector-provided functions, and compatibility.",
         "id": 4994616880674351535,
         "name": "domain:vrl"
       }
@@ -77717,7 +77759,7 @@
       },
       {
         "color": "94A3B8",
-        "description": "Anything related to the Vector Remap Language",
+        "description": "VRL integration: execution, event access, Vector-provided functions, and compatibility.",
         "id": 4994616880674351535,
         "name": "domain:vrl"
       }
@@ -77824,7 +77866,7 @@
       },
       {
         "color": "94A3B8",
-        "description": "Anything related to the Vector Remap Language",
+        "description": "VRL integration: execution, event access, Vector-provided functions, and compatibility.",
         "id": 4994616880674351535,
         "name": "domain:vrl"
       }
@@ -77863,7 +77905,7 @@
     "labels": [
       {
         "color": "94A3B8",
-        "description": "Anything related to the Vector Remap Language",
+        "description": "VRL integration: execution, event access, Vector-provided functions, and compatibility.",
         "id": 4994616880674351535,
         "name": "domain:vrl"
       }
@@ -77885,7 +77927,7 @@
     "labels": [
       {
         "color": "94A3B8",
-        "description": "Anything related to the Vector Remap Language",
+        "description": "VRL integration: execution, event access, Vector-provided functions, and compatibility.",
         "id": 4994616880674351535,
         "name": "domain:vrl"
       }
@@ -78137,7 +78179,7 @@
     "labels": [
       {
         "color": "94A3B8",
-        "description": "Anything related to the Vector Remap Language",
+        "description": "VRL integration: execution, event access, Vector-provided functions, and compatibility.",
         "id": 4994616880674351535,
         "name": "domain:vrl"
       }
@@ -78713,7 +78755,7 @@
     "labels": [
       {
         "color": "94A3B8",
-        "description": "Anything related to the Vector Remap Language",
+        "description": "VRL integration: execution, event access, Vector-provided functions, and compatibility.",
         "id": 4994616880674351535,
         "name": "domain:vrl"
       }
@@ -78736,7 +78778,7 @@
     "labels": [
       {
         "color": "94A3B8",
-        "description": "Anything related to the Vector Remap Language",
+        "description": "VRL integration: execution, event access, Vector-provided functions, and compatibility.",
         "id": 4994616880674351535,
         "name": "domain:vrl"
       }
@@ -79141,7 +79183,7 @@
     "labels": [
       {
         "color": "94A3B8",
-        "description": "Anything related to the Vector Remap Language",
+        "description": "VRL integration: execution, event access, Vector-provided functions, and compatibility.",
         "id": 4994616880674351535,
         "name": "domain:vrl"
       }
@@ -79164,7 +79206,7 @@
     "labels": [
       {
         "color": "94A3B8",
-        "description": "Anything related to the Vector Remap Language",
+        "description": "VRL integration: execution, event access, Vector-provided functions, and compatibility.",
         "id": 4994616880674351535,
         "name": "domain:vrl"
       }
@@ -79187,7 +79229,7 @@
     "labels": [
       {
         "color": "94A3B8",
-        "description": "Anything related to the Vector Remap Language",
+        "description": "VRL integration: execution, event access, Vector-provided functions, and compatibility.",
         "id": 4994616880674351535,
         "name": "domain:vrl"
       }
@@ -79209,7 +79251,7 @@
     "labels": [
       {
         "color": "94A3B8",
-        "description": "Anything related to the Vector Remap Language",
+        "description": "VRL integration: execution, event access, Vector-provided functions, and compatibility.",
         "id": 4994616880674351535,
         "name": "domain:vrl"
       }
@@ -79270,7 +79312,7 @@
     "labels": [
       {
         "color": "94A3B8",
-        "description": "Anything related to the Vector Remap Language",
+        "description": "VRL integration: execution, event access, Vector-provided functions, and compatibility.",
         "id": 4994616880674351535,
         "name": "domain:vrl"
       }
@@ -79292,7 +79334,7 @@
     "labels": [
       {
         "color": "94A3B8",
-        "description": "Anything related to the Vector Remap Language",
+        "description": "VRL integration: execution, event access, Vector-provided functions, and compatibility.",
         "id": 4994616880674351535,
         "name": "domain:vrl"
       }
@@ -79438,7 +79480,7 @@
       },
       {
         "color": "94A3B8",
-        "description": "Anything related to the Vector Remap Language",
+        "description": "VRL integration: execution, event access, Vector-provided functions, and compatibility.",
         "id": 4994616880674351535,
         "name": "domain:vrl"
       }
@@ -80149,7 +80191,7 @@
       },
       {
         "color": "94A3B8",
-        "description": "Anything related to the Vector Remap Language",
+        "description": "VRL integration: execution, event access, Vector-provided functions, and compatibility.",
         "id": 4994616880674351535,
         "name": "domain:vrl"
       },
@@ -80178,7 +80220,7 @@
     "labels": [
       {
         "color": "94A3B8",
-        "description": "Anything related to the Vector Remap Language",
+        "description": "VRL integration: execution, event access, Vector-provided functions, and compatibility.",
         "id": 4994616880674351535,
         "name": "domain:vrl"
       }
@@ -80236,7 +80278,7 @@
     "labels": [
       {
         "color": "94A3B8",
-        "description": "Anything related to the Vector Remap Language",
+        "description": "VRL integration: execution, event access, Vector-provided functions, and compatibility.",
         "id": 4994616880674351535,
         "name": "domain:vrl"
       },
@@ -80319,7 +80361,7 @@
       },
       {
         "color": "94A3B8",
-        "description": "Anything related to the Vector Remap Language",
+        "description": "VRL integration: execution, event access, Vector-provided functions, and compatibility.",
         "id": 4994616880674351535,
         "name": "domain:vrl"
       }
@@ -80795,7 +80837,7 @@
     "labels": [
       {
         "color": "94A3B8",
-        "description": "Anything related to the Vector Remap Language",
+        "description": "VRL integration: execution, event access, Vector-provided functions, and compatibility.",
         "id": 4994616880674351535,
         "name": "domain:vrl"
       }
@@ -81194,7 +81236,7 @@
       },
       {
         "color": "94A3B8",
-        "description": "Anything related to the Vector Remap Language",
+        "description": "VRL integration: execution, event access, Vector-provided functions, and compatibility.",
         "id": 4994616880674351535,
         "name": "domain:vrl"
       }
@@ -81221,7 +81263,7 @@
       },
       {
         "color": "94A3B8",
-        "description": "Anything related to the Vector Remap Language",
+        "description": "VRL integration: execution, event access, Vector-provided functions, and compatibility.",
         "id": 4994616880674351535,
         "name": "domain:vrl"
       }
@@ -82723,7 +82765,7 @@
     "labels": [
       {
         "color": "94A3B8",
-        "description": "Anything related to the Vector Remap Language",
+        "description": "VRL integration: execution, event access, Vector-provided functions, and compatibility.",
         "id": 4994616880674351535,
         "name": "domain:vrl"
       }
@@ -82745,7 +82787,7 @@
     "labels": [
       {
         "color": "94A3B8",
-        "description": "Anything related to the Vector Remap Language",
+        "description": "VRL integration: execution, event access, Vector-provided functions, and compatibility.",
         "id": 4994616880674351535,
         "name": "domain:vrl"
       },
@@ -82893,7 +82935,7 @@
     "labels": [
       {
         "color": "94A3B8",
-        "description": "Anything related to the Vector Remap Language",
+        "description": "VRL integration: execution, event access, Vector-provided functions, and compatibility.",
         "id": 4994616880674351535,
         "name": "domain:vrl"
       }
@@ -83797,7 +83839,7 @@
       },
       {
         "color": "94A3B8",
-        "description": "Anything related to the Vector Remap Language",
+        "description": "VRL integration: execution, event access, Vector-provided functions, and compatibility.",
         "id": 4994616880674351535,
         "name": "domain:vrl"
       }
@@ -83820,7 +83862,7 @@
     "labels": [
       {
         "color": "94A3B8",
-        "description": "Anything related to the Vector Remap Language",
+        "description": "VRL integration: execution, event access, Vector-provided functions, and compatibility.",
         "id": 4994616880674351535,
         "name": "domain:vrl"
       }
@@ -83849,7 +83891,7 @@
       },
       {
         "color": "94A3B8",
-        "description": "Anything related to the Vector Remap Language",
+        "description": "VRL integration: execution, event access, Vector-provided functions, and compatibility.",
         "id": 4994616880674351535,
         "name": "domain:vrl"
       }
@@ -83878,7 +83920,7 @@
       },
       {
         "color": "94A3B8",
-        "description": "Anything related to the Vector Remap Language",
+        "description": "VRL integration: execution, event access, Vector-provided functions, and compatibility.",
         "id": 4994616880674351535,
         "name": "domain:vrl"
       }
@@ -83901,7 +83943,7 @@
     "labels": [
       {
         "color": "94A3B8",
-        "description": "Anything related to the Vector Remap Language",
+        "description": "VRL integration: execution, event access, Vector-provided functions, and compatibility.",
         "id": 4994616880674351535,
         "name": "domain:vrl"
       }
@@ -83930,7 +83972,7 @@
       },
       {
         "color": "94A3B8",
-        "description": "Anything related to the Vector Remap Language",
+        "description": "VRL integration: execution, event access, Vector-provided functions, and compatibility.",
         "id": 4994616880674351535,
         "name": "domain:vrl"
       }
@@ -83980,7 +84022,7 @@
     "labels": [
       {
         "color": "94A3B8",
-        "description": "Anything related to the Vector Remap Language",
+        "description": "VRL integration: execution, event access, Vector-provided functions, and compatibility.",
         "id": 4994616880674351535,
         "name": "domain:vrl"
       }
@@ -84003,7 +84045,7 @@
     "labels": [
       {
         "color": "94A3B8",
-        "description": "Anything related to the Vector Remap Language",
+        "description": "VRL integration: execution, event access, Vector-provided functions, and compatibility.",
         "id": 4994616880674351535,
         "name": "domain:vrl"
       }
@@ -84084,7 +84126,7 @@
     "labels": [
       {
         "color": "94A3B8",
-        "description": "Anything related to the Vector Remap Language",
+        "description": "VRL integration: execution, event access, Vector-provided functions, and compatibility.",
         "id": 4994616880674351535,
         "name": "domain:vrl"
       }
@@ -84593,7 +84635,7 @@
       },
       {
         "color": "94A3B8",
-        "description": "Anything related to the Vector Remap Language",
+        "description": "VRL integration: execution, event access, Vector-provided functions, and compatibility.",
         "id": 4994616880674351535,
         "name": "domain:vrl"
       }
@@ -84696,7 +84738,7 @@
     "labels": [
       {
         "color": "94A3B8",
-        "description": "Anything related to the Vector Remap Language",
+        "description": "VRL integration: execution, event access, Vector-provided functions, and compatibility.",
         "id": 4994616880674351535,
         "name": "domain:vrl"
       }
@@ -85239,7 +85281,7 @@
     "labels": [
       {
         "color": "94A3B8",
-        "description": "Anything related to the Vector Remap Language",
+        "description": "VRL integration: execution, event access, Vector-provided functions, and compatibility.",
         "id": 4994616880674351535,
         "name": "domain:vrl"
       }
@@ -85984,7 +86026,7 @@
       },
       {
         "color": "94A3B8",
-        "description": "Anything related to the Vector Remap Language",
+        "description": "VRL integration: execution, event access, Vector-provided functions, and compatibility.",
         "id": 4994616880674351535,
         "name": "domain:vrl"
       }
@@ -87410,7 +87452,7 @@
     "labels": [
       {
         "color": "94A3B8",
-        "description": "Anything related to the Vector Remap Language",
+        "description": "VRL integration: execution, event access, Vector-provided functions, and compatibility.",
         "id": 4994616880674351535,
         "name": "domain:vrl"
       }
@@ -87431,7 +87473,7 @@
     "labels": [
       {
         "color": "94A3B8",
-        "description": "Anything related to the Vector Remap Language",
+        "description": "VRL integration: execution, event access, Vector-provided functions, and compatibility.",
         "id": 4994616880674351535,
         "name": "domain:vrl"
       }
@@ -87452,7 +87494,7 @@
     "labels": [
       {
         "color": "94A3B8",
-        "description": "Anything related to the Vector Remap Language",
+        "description": "VRL integration: execution, event access, Vector-provided functions, and compatibility.",
         "id": 4994616880674351535,
         "name": "domain:vrl"
       }
@@ -88000,7 +88042,7 @@
       },
       {
         "color": "94A3B8",
-        "description": "Anything related to the Vector Remap Language",
+        "description": "VRL integration: execution, event access, Vector-provided functions, and compatibility.",
         "id": 4994616880674351535,
         "name": "domain:vrl"
       }
@@ -88213,7 +88255,7 @@
     "closed_at": null,
     "created_at": "2020-11-27T07:33:42Z",
     "id": 752045186,
-    "issue_type": null,
+    "issue_type": "Feature",
     "labels": [
       {
         "color": "E3C785",
@@ -88232,12 +88274,18 @@
         "description": "Larger, user-centric issue that contains multiple sub-issues",
         "id": 2317352064883706706,
         "name": "Epic"
+      },
+      {
+        "color": "94A3B8",
+        "description": "Anything related to deploying Vector",
+        "id": 3216514824952099497,
+        "name": "domain:deployment"
       }
     ],
     "number": 5254,
     "state": "open",
     "title": "Deploy Vector - Kubernetes Sidecar",
-    "updated_at": "2026-06-12T20:24:35Z",
+    "updated_at": "2026-12-15T18:39:43Z",
     "user": {
       "login": "MOZGIII"
     }
@@ -88404,15 +88452,9 @@
       },
       {
         "color": "94A3B8",
-        "description": "Anything related to the Vector Remap Language",
+        "description": "VRL integration: execution, event access, Vector-provided functions, and compatibility.",
         "id": 4994616880674351535,
         "name": "domain:vrl"
-      },
-      {
-        "color": "B8C88D",
-        "description": "Changes made to the VRL compiler.",
-        "id": 2718946400655699768,
-        "name": "vrl:compiler"
       }
     ],
     "number": 5261,
@@ -88767,7 +88809,7 @@
     "labels": [
       {
         "color": "94A3B8",
-        "description": "Anything related to the Vector Remap Language",
+        "description": "VRL integration: execution, event access, Vector-provided functions, and compatibility.",
         "id": 4994616880674351535,
         "name": "domain:vrl"
       }
@@ -88790,7 +88832,7 @@
     "labels": [
       {
         "color": "94A3B8",
-        "description": "Anything related to the Vector Remap Language",
+        "description": "VRL integration: execution, event access, Vector-provided functions, and compatibility.",
         "id": 4994616880674351535,
         "name": "domain:vrl"
       }
@@ -88813,7 +88855,7 @@
     "labels": [
       {
         "color": "94A3B8",
-        "description": "Anything related to the Vector Remap Language",
+        "description": "VRL integration: execution, event access, Vector-provided functions, and compatibility.",
         "id": 4994616880674351535,
         "name": "domain:vrl"
       }
@@ -88884,7 +88926,7 @@
     "labels": [
       {
         "color": "94A3B8",
-        "description": "Anything related to the Vector Remap Language",
+        "description": "VRL integration: execution, event access, Vector-provided functions, and compatibility.",
         "id": 4994616880674351535,
         "name": "domain:vrl"
       }
@@ -88939,7 +88981,7 @@
       },
       {
         "color": "94A3B8",
-        "description": "Anything related to the Vector Remap Language",
+        "description": "VRL integration: execution, event access, Vector-provided functions, and compatibility.",
         "id": 4994616880674351535,
         "name": "domain:vrl"
       }
@@ -89186,7 +89228,7 @@
     "labels": [
       {
         "color": "94A3B8",
-        "description": "Anything related to the Vector Remap Language",
+        "description": "VRL integration: execution, event access, Vector-provided functions, and compatibility.",
         "id": 4994616880674351535,
         "name": "domain:vrl"
       }
@@ -89428,7 +89470,7 @@
       },
       {
         "color": "94A3B8",
-        "description": "Anything related to the Vector Remap Language",
+        "description": "VRL integration: execution, event access, Vector-provided functions, and compatibility.",
         "id": 4994616880674351535,
         "name": "domain:vrl"
       }
@@ -89451,7 +89493,7 @@
     "labels": [
       {
         "color": "94A3B8",
-        "description": "Anything related to the Vector Remap Language",
+        "description": "VRL integration: execution, event access, Vector-provided functions, and compatibility.",
         "id": 4994616880674351535,
         "name": "domain:vrl"
       }
@@ -90259,7 +90301,7 @@
     "labels": [
       {
         "color": "94A3B8",
-        "description": "Anything related to the Vector Remap Language",
+        "description": "VRL integration: execution, event access, Vector-provided functions, and compatibility.",
         "id": 4994616880674351535,
         "name": "domain:vrl"
       }
@@ -90280,7 +90322,7 @@
     "labels": [
       {
         "color": "94A3B8",
-        "description": "Anything related to the Vector Remap Language",
+        "description": "VRL integration: execution, event access, Vector-provided functions, and compatibility.",
         "id": 4994616880674351535,
         "name": "domain:vrl"
       }
@@ -90334,7 +90376,7 @@
       },
       {
         "color": "94A3B8",
-        "description": "Anything related to the Vector Remap Language",
+        "description": "VRL integration: execution, event access, Vector-provided functions, and compatibility.",
         "id": 4994616880674351535,
         "name": "domain:vrl"
       }
@@ -90386,7 +90428,7 @@
     "labels": [
       {
         "color": "94A3B8",
-        "description": "Anything related to the Vector Remap Language",
+        "description": "VRL integration: execution, event access, Vector-provided functions, and compatibility.",
         "id": 4994616880674351535,
         "name": "domain:vrl"
       },
@@ -90504,7 +90546,7 @@
     "labels": [
       {
         "color": "94A3B8",
-        "description": "Anything related to the Vector Remap Language",
+        "description": "VRL integration: execution, event access, Vector-provided functions, and compatibility.",
         "id": 4994616880674351535,
         "name": "domain:vrl"
       },
@@ -90513,12 +90555,6 @@
         "description": "Anything `remap` transform related",
         "id": 6529458574801774570,
         "name": "transform:remap"
-      },
-      {
-        "color": "B8C88D",
-        "description": "changes to VRL's standard library.",
-        "id": 7065951752534439503,
-        "name": "vrl:stdlib"
       }
     ],
     "number": 5358,
@@ -90677,7 +90713,7 @@
       },
       {
         "color": "94A3B8",
-        "description": "Anything related to the Vector Remap Language",
+        "description": "VRL integration: execution, event access, Vector-provided functions, and compatibility.",
         "id": 4994616880674351535,
         "name": "domain:vrl"
       }
@@ -90710,7 +90746,7 @@
       },
       {
         "color": "94A3B8",
-        "description": "Anything related to the Vector Remap Language",
+        "description": "VRL integration: execution, event access, Vector-provided functions, and compatibility.",
         "id": 4994616880674351535,
         "name": "domain:vrl"
       }
@@ -90743,7 +90779,7 @@
       },
       {
         "color": "94A3B8",
-        "description": "Anything related to the Vector Remap Language",
+        "description": "VRL integration: execution, event access, Vector-provided functions, and compatibility.",
         "id": 4994616880674351535,
         "name": "domain:vrl"
       }
@@ -90770,7 +90806,7 @@
       },
       {
         "color": "94A3B8",
-        "description": "Anything related to the Vector Remap Language",
+        "description": "VRL integration: execution, event access, Vector-provided functions, and compatibility.",
         "id": 4994616880674351535,
         "name": "domain:vrl"
       }
@@ -90791,7 +90827,7 @@
     "labels": [
       {
         "color": "94A3B8",
-        "description": "Anything related to the Vector Remap Language",
+        "description": "VRL integration: execution, event access, Vector-provided functions, and compatibility.",
         "id": 4994616880674351535,
         "name": "domain:vrl"
       }
@@ -90818,7 +90854,7 @@
       },
       {
         "color": "94A3B8",
-        "description": "Anything related to the Vector Remap Language",
+        "description": "VRL integration: execution, event access, Vector-provided functions, and compatibility.",
         "id": 4994616880674351535,
         "name": "domain:vrl"
       }
@@ -90845,7 +90881,7 @@
       },
       {
         "color": "94A3B8",
-        "description": "Anything related to the Vector Remap Language",
+        "description": "VRL integration: execution, event access, Vector-provided functions, and compatibility.",
         "id": 4994616880674351535,
         "name": "domain:vrl"
       }
@@ -90872,7 +90908,7 @@
       },
       {
         "color": "94A3B8",
-        "description": "Anything related to the Vector Remap Language",
+        "description": "VRL integration: execution, event access, Vector-provided functions, and compatibility.",
         "id": 4994616880674351535,
         "name": "domain:vrl"
       }
@@ -90899,7 +90935,7 @@
       },
       {
         "color": "94A3B8",
-        "description": "Anything related to the Vector Remap Language",
+        "description": "VRL integration: execution, event access, Vector-provided functions, and compatibility.",
         "id": 4994616880674351535,
         "name": "domain:vrl"
       }
@@ -90944,7 +90980,7 @@
     "labels": [
       {
         "color": "94A3B8",
-        "description": "Anything related to the Vector Remap Language",
+        "description": "VRL integration: execution, event access, Vector-provided functions, and compatibility.",
         "id": 4994616880674351535,
         "name": "domain:vrl"
       }
@@ -90994,7 +91030,7 @@
       },
       {
         "color": "94A3B8",
-        "description": "Anything related to the Vector Remap Language",
+        "description": "VRL integration: execution, event access, Vector-provided functions, and compatibility.",
         "id": 4994616880674351535,
         "name": "domain:vrl"
       }
@@ -91015,7 +91051,7 @@
     "labels": [
       {
         "color": "94A3B8",
-        "description": "Anything related to the Vector Remap Language",
+        "description": "VRL integration: execution, event access, Vector-provided functions, and compatibility.",
         "id": 4994616880674351535,
         "name": "domain:vrl"
       }
@@ -91127,7 +91163,7 @@
     "labels": [
       {
         "color": "94A3B8",
-        "description": "Anything related to the Vector Remap Language",
+        "description": "VRL integration: execution, event access, Vector-provided functions, and compatibility.",
         "id": 4994616880674351535,
         "name": "domain:vrl"
       }
@@ -91148,7 +91184,7 @@
     "labels": [
       {
         "color": "94A3B8",
-        "description": "Anything related to the Vector Remap Language",
+        "description": "VRL integration: execution, event access, Vector-provided functions, and compatibility.",
         "id": 4994616880674351535,
         "name": "domain:vrl"
       }
@@ -91232,7 +91268,7 @@
     "labels": [
       {
         "color": "94A3B8",
-        "description": "Anything related to the Vector Remap Language",
+        "description": "VRL integration: execution, event access, Vector-provided functions, and compatibility.",
         "id": 4994616880674351535,
         "name": "domain:vrl"
       },
@@ -92527,7 +92563,7 @@
     "labels": [
       {
         "color": "94A3B8",
-        "description": "Anything related to the Vector Remap Language",
+        "description": "VRL integration: execution, event access, Vector-provided functions, and compatibility.",
         "id": 4994616880674351535,
         "name": "domain:vrl"
       }
@@ -92555,7 +92591,7 @@
       },
       {
         "color": "94A3B8",
-        "description": "Anything related to the Vector Remap Language",
+        "description": "VRL integration: execution, event access, Vector-provided functions, and compatibility.",
         "id": 4994616880674351535,
         "name": "domain:vrl"
       }
@@ -92675,7 +92711,7 @@
       },
       {
         "color": "94A3B8",
-        "description": "Anything related to the Vector Remap Language",
+        "description": "VRL integration: execution, event access, Vector-provided functions, and compatibility.",
         "id": 4994616880674351535,
         "name": "domain:vrl"
       }
@@ -92742,7 +92778,7 @@
     "labels": [
       {
         "color": "94A3B8",
-        "description": "Anything related to the Vector Remap Language",
+        "description": "VRL integration: execution, event access, Vector-provided functions, and compatibility.",
         "id": 4994616880674351535,
         "name": "domain:vrl"
       }
@@ -93157,7 +93193,7 @@
     "labels": [
       {
         "color": "94A3B8",
-        "description": "Anything related to the Vector Remap Language",
+        "description": "VRL integration: execution, event access, Vector-provided functions, and compatibility.",
         "id": 4994616880674351535,
         "name": "domain:vrl"
       }
@@ -93227,7 +93263,7 @@
     "labels": [
       {
         "color": "94A3B8",
-        "description": "Anything related to the Vector Remap Language",
+        "description": "VRL integration: execution, event access, Vector-provided functions, and compatibility.",
         "id": 4994616880674351535,
         "name": "domain:vrl"
       }
@@ -93292,7 +93328,7 @@
     "labels": [
       {
         "color": "94A3B8",
-        "description": "Anything related to the Vector Remap Language",
+        "description": "VRL integration: execution, event access, Vector-provided functions, and compatibility.",
         "id": 4994616880674351535,
         "name": "domain:vrl"
       }
@@ -93347,7 +93383,7 @@
       },
       {
         "color": "94A3B8",
-        "description": "Anything related to the Vector Remap Language",
+        "description": "VRL integration: execution, event access, Vector-provided functions, and compatibility.",
         "id": 4994616880674351535,
         "name": "domain:vrl"
       }
@@ -93375,7 +93411,7 @@
       },
       {
         "color": "94A3B8",
-        "description": "Anything related to the Vector Remap Language",
+        "description": "VRL integration: execution, event access, Vector-provided functions, and compatibility.",
         "id": 4994616880674351535,
         "name": "domain:vrl"
       }
@@ -93413,7 +93449,7 @@
     "labels": [
       {
         "color": "94A3B8",
-        "description": "Anything related to the Vector Remap Language",
+        "description": "VRL integration: execution, event access, Vector-provided functions, and compatibility.",
         "id": 4994616880674351535,
         "name": "domain:vrl"
       }
@@ -93560,7 +93596,7 @@
     "labels": [
       {
         "color": "94A3B8",
-        "description": "Anything related to the Vector Remap Language",
+        "description": "VRL integration: execution, event access, Vector-provided functions, and compatibility.",
         "id": 4994616880674351535,
         "name": "domain:vrl"
       }
@@ -93583,7 +93619,7 @@
     "labels": [
       {
         "color": "94A3B8",
-        "description": "Anything related to the Vector Remap Language",
+        "description": "VRL integration: execution, event access, Vector-provided functions, and compatibility.",
         "id": 4994616880674351535,
         "name": "domain:vrl"
       }
@@ -93677,7 +93713,7 @@
       },
       {
         "color": "94A3B8",
-        "description": "Anything related to the Vector Remap Language",
+        "description": "VRL integration: execution, event access, Vector-provided functions, and compatibility.",
         "id": 4994616880674351535,
         "name": "domain:vrl"
       }
@@ -93725,7 +93761,7 @@
       },
       {
         "color": "94A3B8",
-        "description": "Anything related to the Vector Remap Language",
+        "description": "VRL integration: execution, event access, Vector-provided functions, and compatibility.",
         "id": 4994616880674351535,
         "name": "domain:vrl"
       }
@@ -93774,7 +93810,7 @@
       },
       {
         "color": "94A3B8",
-        "description": "Anything related to the Vector Remap Language",
+        "description": "VRL integration: execution, event access, Vector-provided functions, and compatibility.",
         "id": 4994616880674351535,
         "name": "domain:vrl"
       }
@@ -93801,7 +93837,7 @@
       },
       {
         "color": "94A3B8",
-        "description": "Anything related to the Vector Remap Language",
+        "description": "VRL integration: execution, event access, Vector-provided functions, and compatibility.",
         "id": 4994616880674351535,
         "name": "domain:vrl"
       }
@@ -93822,7 +93858,7 @@
     "labels": [
       {
         "color": "94A3B8",
-        "description": "Anything related to the Vector Remap Language",
+        "description": "VRL integration: execution, event access, Vector-provided functions, and compatibility.",
         "id": 4994616880674351535,
         "name": "domain:vrl"
       }
@@ -93843,7 +93879,7 @@
     "labels": [
       {
         "color": "94A3B8",
-        "description": "Anything related to the Vector Remap Language",
+        "description": "VRL integration: execution, event access, Vector-provided functions, and compatibility.",
         "id": 4994616880674351535,
         "name": "domain:vrl"
       }
@@ -93865,7 +93901,7 @@
     "labels": [
       {
         "color": "94A3B8",
-        "description": "Anything related to the Vector Remap Language",
+        "description": "VRL integration: execution, event access, Vector-provided functions, and compatibility.",
         "id": 4994616880674351535,
         "name": "domain:vrl"
       }
@@ -93904,7 +93940,7 @@
     "labels": [
       {
         "color": "94A3B8",
-        "description": "Anything related to the Vector Remap Language",
+        "description": "VRL integration: execution, event access, Vector-provided functions, and compatibility.",
         "id": 4994616880674351535,
         "name": "domain:vrl"
       }
@@ -94255,7 +94291,7 @@
       },
       {
         "color": "94A3B8",
-        "description": "Anything related to the Vector Remap Language",
+        "description": "VRL integration: execution, event access, Vector-provided functions, and compatibility.",
         "id": 4994616880674351535,
         "name": "domain:vrl"
       }
@@ -94277,7 +94313,7 @@
     "labels": [
       {
         "color": "94A3B8",
-        "description": "Anything related to the Vector Remap Language",
+        "description": "VRL integration: execution, event access, Vector-provided functions, and compatibility.",
         "id": 4994616880674351535,
         "name": "domain:vrl"
       }
@@ -94461,7 +94497,7 @@
       },
       {
         "color": "94A3B8",
-        "description": "Anything related to the Vector Remap Language",
+        "description": "VRL integration: execution, event access, Vector-provided functions, and compatibility.",
         "id": 4994616880674351535,
         "name": "domain:vrl"
       }
@@ -94483,7 +94519,7 @@
     "labels": [
       {
         "color": "94A3B8",
-        "description": "Anything related to the Vector Remap Language",
+        "description": "VRL integration: execution, event access, Vector-provided functions, and compatibility.",
         "id": 4994616880674351535,
         "name": "domain:vrl"
       }
@@ -94544,7 +94580,7 @@
     "labels": [
       {
         "color": "94A3B8",
-        "description": "Anything related to the Vector Remap Language",
+        "description": "VRL integration: execution, event access, Vector-provided functions, and compatibility.",
         "id": 4994616880674351535,
         "name": "domain:vrl"
       }
@@ -94635,7 +94671,7 @@
     "labels": [
       {
         "color": "94A3B8",
-        "description": "Anything related to the Vector Remap Language",
+        "description": "VRL integration: execution, event access, Vector-provided functions, and compatibility.",
         "id": 4994616880674351535,
         "name": "domain:vrl"
       }
@@ -94759,7 +94795,7 @@
     "labels": [
       {
         "color": "94A3B8",
-        "description": "Anything related to the Vector Remap Language",
+        "description": "VRL integration: execution, event access, Vector-provided functions, and compatibility.",
         "id": 4994616880674351535,
         "name": "domain:vrl"
       }
@@ -94861,7 +94897,7 @@
     "labels": [
       {
         "color": "94A3B8",
-        "description": "Anything related to the Vector Remap Language",
+        "description": "VRL integration: execution, event access, Vector-provided functions, and compatibility.",
         "id": 4994616880674351535,
         "name": "domain:vrl"
       },
@@ -95216,7 +95252,7 @@
     "labels": [
       {
         "color": "94A3B8",
-        "description": "Anything related to the Vector Remap Language",
+        "description": "VRL integration: execution, event access, Vector-provided functions, and compatibility.",
         "id": 4994616880674351535,
         "name": "domain:vrl"
       }
@@ -95381,7 +95417,7 @@
       },
       {
         "color": "94A3B8",
-        "description": "Anything related to the Vector Remap Language",
+        "description": "VRL integration: execution, event access, Vector-provided functions, and compatibility.",
         "id": 4994616880674351535,
         "name": "domain:vrl"
       }
@@ -95462,7 +95498,7 @@
     "labels": [
       {
         "color": "94A3B8",
-        "description": "Anything related to the Vector Remap Language",
+        "description": "VRL integration: execution, event access, Vector-provided functions, and compatibility.",
         "id": 4994616880674351535,
         "name": "domain:vrl"
       }
@@ -95483,7 +95519,7 @@
     "labels": [
       {
         "color": "94A3B8",
-        "description": "Anything related to the Vector Remap Language",
+        "description": "VRL integration: execution, event access, Vector-provided functions, and compatibility.",
         "id": 4994616880674351535,
         "name": "domain:vrl"
       }
@@ -95841,7 +95877,7 @@
     "labels": [
       {
         "color": "94A3B8",
-        "description": "Anything related to the Vector Remap Language",
+        "description": "VRL integration: execution, event access, Vector-provided functions, and compatibility.",
         "id": 4994616880674351535,
         "name": "domain:vrl"
       }
@@ -96082,7 +96118,7 @@
     "labels": [
       {
         "color": "94A3B8",
-        "description": "Anything related to the Vector Remap Language",
+        "description": "VRL integration: execution, event access, Vector-provided functions, and compatibility.",
         "id": 4994616880674351535,
         "name": "domain:vrl"
       }
@@ -96136,7 +96172,7 @@
     "labels": [
       {
         "color": "94A3B8",
-        "description": "Anything related to the Vector Remap Language",
+        "description": "VRL integration: execution, event access, Vector-provided functions, and compatibility.",
         "id": 4994616880674351535,
         "name": "domain:vrl"
       }
@@ -96269,7 +96305,7 @@
     "labels": [
       {
         "color": "94A3B8",
-        "description": "Anything related to the Vector Remap Language",
+        "description": "VRL integration: execution, event access, Vector-provided functions, and compatibility.",
         "id": 4994616880674351535,
         "name": "domain:vrl"
       }
@@ -96562,7 +96598,7 @@
       },
       {
         "color": "94A3B8",
-        "description": "Anything related to the Vector Remap Language",
+        "description": "VRL integration: execution, event access, Vector-provided functions, and compatibility.",
         "id": 4994616880674351535,
         "name": "domain:vrl"
       }
@@ -96676,7 +96712,7 @@
     "labels": [
       {
         "color": "94A3B8",
-        "description": "Anything related to the Vector Remap Language",
+        "description": "VRL integration: execution, event access, Vector-provided functions, and compatibility.",
         "id": 4994616880674351535,
         "name": "domain:vrl"
       },
@@ -96983,7 +97019,7 @@
     "labels": [
       {
         "color": "94A3B8",
-        "description": "Anything related to the Vector Remap Language",
+        "description": "VRL integration: execution, event access, Vector-provided functions, and compatibility.",
         "id": 4994616880674351535,
         "name": "domain:vrl"
       }
@@ -97167,7 +97203,7 @@
       },
       {
         "color": "94A3B8",
-        "description": "Anything related to the Vector Remap Language",
+        "description": "VRL integration: execution, event access, Vector-provided functions, and compatibility.",
         "id": 4994616880674351535,
         "name": "domain:vrl"
       }
@@ -97239,7 +97275,7 @@
     "labels": [
       {
         "color": "94A3B8",
-        "description": "Anything related to the Vector Remap Language",
+        "description": "VRL integration: execution, event access, Vector-provided functions, and compatibility.",
         "id": 4994616880674351535,
         "name": "domain:vrl"
       }
@@ -97405,7 +97441,7 @@
     "labels": [
       {
         "color": "94A3B8",
-        "description": "Anything related to the Vector Remap Language",
+        "description": "VRL integration: execution, event access, Vector-provided functions, and compatibility.",
         "id": 4994616880674351535,
         "name": "domain:vrl"
       }
@@ -97426,7 +97462,7 @@
     "labels": [
       {
         "color": "94A3B8",
-        "description": "Anything related to the Vector Remap Language",
+        "description": "VRL integration: execution, event access, Vector-provided functions, and compatibility.",
         "id": 4994616880674351535,
         "name": "domain:vrl"
       }
@@ -97746,7 +97782,7 @@
       },
       {
         "color": "94A3B8",
-        "description": "Anything related to the Vector Remap Language",
+        "description": "VRL integration: execution, event access, Vector-provided functions, and compatibility.",
         "id": 4994616880674351535,
         "name": "domain:vrl"
       }
@@ -98194,7 +98230,7 @@
       },
       {
         "color": "94A3B8",
-        "description": "Anything related to the Vector Remap Language",
+        "description": "VRL integration: execution, event access, Vector-provided functions, and compatibility.",
         "id": 4994616880674351535,
         "name": "domain:vrl"
       },
@@ -98451,7 +98487,7 @@
       },
       {
         "color": "94A3B8",
-        "description": "Anything related to the Vector Remap Language",
+        "description": "VRL integration: execution, event access, Vector-provided functions, and compatibility.",
         "id": 4994616880674351535,
         "name": "domain:vrl"
       }
@@ -98505,7 +98541,7 @@
       },
       {
         "color": "94A3B8",
-        "description": "Anything related to the Vector Remap Language",
+        "description": "VRL integration: execution, event access, Vector-provided functions, and compatibility.",
         "id": 4994616880674351535,
         "name": "domain:vrl"
       }
@@ -98526,7 +98562,7 @@
     "labels": [
       {
         "color": "94A3B8",
-        "description": "Anything related to the Vector Remap Language",
+        "description": "VRL integration: execution, event access, Vector-provided functions, and compatibility.",
         "id": 4994616880674351535,
         "name": "domain:vrl"
       }
@@ -98553,7 +98589,7 @@
       },
       {
         "color": "94A3B8",
-        "description": "Anything related to the Vector Remap Language",
+        "description": "VRL integration: execution, event access, Vector-provided functions, and compatibility.",
         "id": 4994616880674351535,
         "name": "domain:vrl"
       }
@@ -98588,7 +98624,7 @@
     "labels": [
       {
         "color": "94A3B8",
-        "description": "Anything related to the Vector Remap Language",
+        "description": "VRL integration: execution, event access, Vector-provided functions, and compatibility.",
         "id": 4994616880674351535,
         "name": "domain:vrl"
       }
@@ -98609,7 +98645,7 @@
     "labels": [
       {
         "color": "94A3B8",
-        "description": "Anything related to the Vector Remap Language",
+        "description": "VRL integration: execution, event access, Vector-provided functions, and compatibility.",
         "id": 4994616880674351535,
         "name": "domain:vrl"
       }
@@ -98706,7 +98742,7 @@
     "labels": [
       {
         "color": "94A3B8",
-        "description": "Anything related to the Vector Remap Language",
+        "description": "VRL integration: execution, event access, Vector-provided functions, and compatibility.",
         "id": 4994616880674351535,
         "name": "domain:vrl"
       }
@@ -98868,7 +98904,7 @@
     "labels": [
       {
         "color": "94A3B8",
-        "description": "Anything related to the Vector Remap Language",
+        "description": "VRL integration: execution, event access, Vector-provided functions, and compatibility.",
         "id": 4994616880674351535,
         "name": "domain:vrl"
       }
@@ -98939,7 +98975,7 @@
       },
       {
         "color": "94A3B8",
-        "description": "Anything related to the Vector Remap Language",
+        "description": "VRL integration: execution, event access, Vector-provided functions, and compatibility.",
         "id": 4994616880674351535,
         "name": "domain:vrl"
       }
@@ -99031,7 +99067,7 @@
     "labels": [
       {
         "color": "94A3B8",
-        "description": "Anything related to the Vector Remap Language",
+        "description": "VRL integration: execution, event access, Vector-provided functions, and compatibility.",
         "id": 4994616880674351535,
         "name": "domain:vrl"
       }
@@ -99053,7 +99089,7 @@
     "labels": [
       {
         "color": "94A3B8",
-        "description": "Anything related to the Vector Remap Language",
+        "description": "VRL integration: execution, event access, Vector-provided functions, and compatibility.",
         "id": 4994616880674351535,
         "name": "domain:vrl"
       }
@@ -99076,7 +99112,7 @@
     "labels": [
       {
         "color": "94A3B8",
-        "description": "Anything related to the Vector Remap Language",
+        "description": "VRL integration: execution, event access, Vector-provided functions, and compatibility.",
         "id": 4994616880674351535,
         "name": "domain:vrl"
       },
@@ -99128,7 +99164,7 @@
     "labels": [
       {
         "color": "94A3B8",
-        "description": "Anything related to the Vector Remap Language",
+        "description": "VRL integration: execution, event access, Vector-provided functions, and compatibility.",
         "id": 4994616880674351535,
         "name": "domain:vrl"
       }
@@ -99151,7 +99187,7 @@
     "labels": [
       {
         "color": "94A3B8",
-        "description": "Anything related to the Vector Remap Language",
+        "description": "VRL integration: execution, event access, Vector-provided functions, and compatibility.",
         "id": 4994616880674351535,
         "name": "domain:vrl"
       }
@@ -99194,7 +99230,7 @@
       },
       {
         "color": "94A3B8",
-        "description": "Anything related to the Vector Remap Language",
+        "description": "VRL integration: execution, event access, Vector-provided functions, and compatibility.",
         "id": 4994616880674351535,
         "name": "domain:vrl"
       }
@@ -99232,7 +99268,7 @@
     "labels": [
       {
         "color": "94A3B8",
-        "description": "Anything related to the Vector Remap Language",
+        "description": "VRL integration: execution, event access, Vector-provided functions, and compatibility.",
         "id": 4994616880674351535,
         "name": "domain:vrl"
       }
@@ -99277,7 +99313,7 @@
     "labels": [
       {
         "color": "94A3B8",
-        "description": "Anything related to the Vector Remap Language",
+        "description": "VRL integration: execution, event access, Vector-provided functions, and compatibility.",
         "id": 4994616880674351535,
         "name": "domain:vrl"
       }
@@ -99328,7 +99364,7 @@
       },
       {
         "color": "94A3B8",
-        "description": "Anything related to the Vector Remap Language",
+        "description": "VRL integration: execution, event access, Vector-provided functions, and compatibility.",
         "id": 4994616880674351535,
         "name": "domain:vrl"
       }
@@ -99383,7 +99419,7 @@
     "labels": [
       {
         "color": "94A3B8",
-        "description": "Anything related to the Vector Remap Language",
+        "description": "VRL integration: execution, event access, Vector-provided functions, and compatibility.",
         "id": 4994616880674351535,
         "name": "domain:vrl"
       }
@@ -99438,7 +99474,7 @@
     "labels": [
       {
         "color": "94A3B8",
-        "description": "Anything related to the Vector Remap Language",
+        "description": "VRL integration: execution, event access, Vector-provided functions, and compatibility.",
         "id": 4994616880674351535,
         "name": "domain:vrl"
       }
@@ -99460,7 +99496,7 @@
     "labels": [
       {
         "color": "94A3B8",
-        "description": "Anything related to the Vector Remap Language",
+        "description": "VRL integration: execution, event access, Vector-provided functions, and compatibility.",
         "id": 4994616880674351535,
         "name": "domain:vrl"
       }
@@ -99483,7 +99519,7 @@
     "labels": [
       {
         "color": "94A3B8",
-        "description": "Anything related to the Vector Remap Language",
+        "description": "VRL integration: execution, event access, Vector-provided functions, and compatibility.",
         "id": 4994616880674351535,
         "name": "domain:vrl"
       }
@@ -99505,7 +99541,7 @@
     "labels": [
       {
         "color": "94A3B8",
-        "description": "Anything related to the Vector Remap Language",
+        "description": "VRL integration: execution, event access, Vector-provided functions, and compatibility.",
         "id": 4994616880674351535,
         "name": "domain:vrl"
       },
@@ -99533,7 +99569,7 @@
     "labels": [
       {
         "color": "94A3B8",
-        "description": "Anything related to the Vector Remap Language",
+        "description": "VRL integration: execution, event access, Vector-provided functions, and compatibility.",
         "id": 4994616880674351535,
         "name": "domain:vrl"
       },
@@ -99584,7 +99620,7 @@
     "labels": [
       {
         "color": "94A3B8",
-        "description": "Anything related to the Vector Remap Language",
+        "description": "VRL integration: execution, event access, Vector-provided functions, and compatibility.",
         "id": 4994616880674351535,
         "name": "domain:vrl"
       }

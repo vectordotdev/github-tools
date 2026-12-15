@@ -5937,7 +5937,7 @@
       },
       {
         "color": "94A3B8",
-        "description": "Anything related to the Vector Remap Language",
+        "description": "VRL integration: execution, event access, Vector-provided functions, and compatibility.",
         "id": 4994616880674351535,
         "name": "domain:vrl"
       }
@@ -15406,7 +15406,7 @@
     "closed_at": null,
     "created_at": "2019-09-03T15:48:10Z",
     "id": 488685409,
-    "issue_type": null,
+    "issue_type": "Task",
     "labels": [
       {
         "color": "94A3B8",
@@ -15437,12 +15437,18 @@
         "description": "Anything related to Vector's reliability",
         "id": 5669051342270066101,
         "name": "domain:reliability"
+      },
+      {
+        "color": "94A3B8",
+        "description": "Anything memory related",
+        "id": 8831865801865022400,
+        "name": "domain:memory"
       }
     ],
     "number": 825,
     "state": "open",
     "title": "Add check for memory leaks to CI",
-    "updated_at": "2023-05-08T14:37:29Z",
+    "updated_at": "2026-12-15T18:48:00Z",
     "user": {
       "login": null
     }
@@ -20476,13 +20482,25 @@
     "closed_at": null,
     "created_at": "2019-10-22T20:46:31Z",
     "id": 510901005,
-    "issue_type": null,
+    "issue_type": "Task",
     "labels": [
       {
         "color": "E3C785",
         "description": "Needs a list of requirements before work can be begin",
         "id": 1231413994313482691,
         "name": "needs:requirements"
+      },
+      {
+        "color": "94A3B8",
+        "description": "Anything related to Vector's supported platforms",
+        "id": 9158268324614743307,
+        "name": "domain:platforms"
+      },
+      {
+        "color": "94A3B8",
+        "description": "Anything related to Vector's dependencies, including build, test and CI tool versions",
+        "id": 7735142015044067771,
+        "name": "domain:deps"
       },
       {
         "color": "94A3B8",
@@ -20500,7 +20518,7 @@
     "number": 1074,
     "state": "open",
     "title": "Proposal for improving native dependencies management",
-    "updated_at": "2022-08-12T17:12:23Z",
+    "updated_at": "2026-12-15T18:47:59Z",
     "user": {
       "login": null
     }
@@ -23177,7 +23195,7 @@
     "closed_at": null,
     "created_at": "2019-11-18T13:01:57Z",
     "id": 524353840,
-    "issue_type": null,
+    "issue_type": "Bug",
     "labels": [
       {
         "color": "94A3B8",
@@ -23213,7 +23231,7 @@
     "number": 1201,
     "state": "open",
     "title": "Timestamps are parsed as UTC when there is no system-wide tzinfo data",
-    "updated_at": "2023-05-23T16:40:31Z",
+    "updated_at": "2026-12-15T18:47:57Z",
     "user": {
       "login": null
     }
@@ -24043,7 +24061,7 @@
     "closed_at": null,
     "created_at": "2019-11-24T21:16:48Z",
     "id": 527757897,
-    "issue_type": null,
+    "issue_type": "Enhancement",
     "labels": [
       {
         "color": "94A3B8",
@@ -24073,7 +24091,7 @@
     "number": 1246,
     "state": "open",
     "title": "Component activity heartbeat / canoncial log lines",
-    "updated_at": "2023-05-25T14:56:28Z",
+    "updated_at": "2026-12-15T18:47:52Z",
     "user": {
       "login": "binarylogic"
     }
@@ -25713,7 +25731,7 @@
     "closed_at": null,
     "created_at": "2019-12-08T15:23:12Z",
     "id": 534556884,
-    "issue_type": null,
+    "issue_type": "Feature",
     "labels": [
       {
         "color": "94A3B8",
@@ -25755,7 +25773,7 @@
     "number": 1328,
     "state": "open",
     "title": "Building topology from scripts",
-    "updated_at": "2023-06-15T14:50:35Z",
+    "updated_at": "2026-12-15T18:48:02Z",
     "user": {
       "login": null
     }
@@ -26861,7 +26879,7 @@
     "closed_at": null,
     "created_at": "2019-12-16T16:32:02Z",
     "id": 538520423,
-    "issue_type": null,
+    "issue_type": "Task",
     "labels": [
       {
         "color": "C5A7D5",
@@ -26897,7 +26915,7 @@
     "number": 1377,
     "state": "open",
     "title": "Split `Bytes` data type into two separate types",
-    "updated_at": "2026-02-11T10:56:45Z",
+    "updated_at": "2026-12-15T18:47:53Z",
     "user": {
       "login": null
     }
@@ -26975,7 +26993,7 @@
     "closed_at": null,
     "created_at": "2019-12-17T18:32:14Z",
     "id": 539239102,
-    "issue_type": null,
+    "issue_type": "Task",
     "labels": [
       {
         "color": "C5A7D5",
@@ -27005,7 +27023,7 @@
     "number": 1382,
     "state": "open",
     "title": "Building multi-arch Docker images sometimes fails",
-    "updated_at": "2020-08-07T21:14:45Z",
+    "updated_at": "2026-12-15T18:47:59Z",
     "user": {
       "login": null
     }
