@@ -971,7 +971,7 @@
     "closed_at": null,
     "created_at": "2025-01-10T11:30:05Z",
     "id": 2779962897,
-    "issue_type": null,
+    "issue_type": "Bug",
     "labels": [
       {
         "color": "85BFAF",
@@ -984,12 +984,24 @@
         "description": "Anything `host_metrics` source related",
         "id": 1086792363740752897,
         "name": "source:host_metrics"
+      },
+      {
+        "color": "94A3B8",
+        "description": "Anything related to Vector's Observability API",
+        "id": 6628510519989428064,
+        "name": "domain:api"
+      },
+      {
+        "color": "B8A5D6",
+        "description": "Anything `metric_to_log` transform related",
+        "id": 8749917574777266005,
+        "name": "transform:metric_to_log"
       }
     ],
     "number": 22154,
     "state": "open",
     "title": "Host_metrics collection over http_server and data loss in pipelines",
-    "updated_at": "2025-01-16T19:58:38Z",
+    "updated_at": "2026-12-15T15:31:46Z",
     "user": {
       "login": "robinpecha"
     }
@@ -2119,10 +2131,10 @@
         "name": "domain:external docs"
       },
       {
-        "color": "B8C88D",
-        "description": "changes to VRL's standard library.",
-        "id": 7065951752534439503,
-        "name": "vrl:stdlib"
+        "color": "94A3B8",
+        "description": "VRL integration: execution, event access, Vector-provided functions, and compatibility.",
+        "id": 4994616880674351535,
+        "name": "domain:vrl"
       },
       {
         "color": "4FC887",
@@ -2135,7 +2147,7 @@
     "pull_request": {},
     "state": "closed",
     "title": "docs(external): fix 'parse-groks' VRL doc",
-    "updated_at": "2026-03-05T16:12:15Z",
+    "updated_at": "2026-12-14T16:09:19Z",
     "user": {
       "login": "pront"
     }
@@ -4924,19 +4936,31 @@
     "closed_at": null,
     "created_at": "2025-02-02T23:56:02Z",
     "id": 2826103121,
-    "issue_type": null,
+    "issue_type": "Enhancement",
     "labels": [
       {
         "color": "D3A6BF",
         "description": "Anything `windows` platform related",
         "id": 8574809679641896918,
         "name": "platform:windows"
+      },
+      {
+        "color": "94A3B8",
+        "description": "Anything related to Vector's external, public documentation",
+        "id": 5210716293491119031,
+        "name": "domain:external docs"
+      },
+      {
+        "color": "94A3B8",
+        "description": "",
+        "id": 4100981168124393568,
+        "name": "domain:validation"
       }
     ],
     "number": 22346,
     "state": "open",
     "title": "Validation of configuration files (and VRL) on windows returns borderline unreadable output",
-    "updated_at": "2025-02-03T14:09:29Z",
+    "updated_at": "2026-12-15T15:31:42Z",
     "user": {
       "login": "nomalord"
     }
@@ -6750,19 +6774,31 @@
     "closed_at": null,
     "created_at": "2025-02-14T16:11:32Z",
     "id": 2854146259,
-    "issue_type": null,
+    "issue_type": "Bug",
     "labels": [
       {
         "color": "8FB5DE",
         "description": "Anything `elasticsearch` sink related",
         "id": 3276119148680691006,
         "name": "sink:elasticsearch"
+      },
+      {
+        "color": "8DC2CF",
+        "description": "Anything `aws` service provider related",
+        "id": 7964646415162525070,
+        "name": "provider:aws"
+      },
+      {
+        "color": "94A3B8",
+        "description": "Anything related to authentication/authorization",
+        "id": 3972542105040702966,
+        "name": "domain:auth"
       }
     ],
     "number": 22442,
     "state": "open",
     "title": "AWS Managed Opensearch Sink IAM Auth from ECS trying to auth to dashboards uri",
-    "updated_at": "2025-02-18T17:41:46Z",
+    "updated_at": "2026-12-15T15:31:39Z",
     "user": {
       "login": "tfmm"
     }
@@ -8864,21 +8900,33 @@
     "labels": [
       {
         "color": "94A3B8",
+        "description": "Anything related to Vector's sources",
+        "id": 2021938762883471635,
+        "name": "domain:sources"
+      },
+      {
+        "color": "94A3B8",
         "description": "Anything related to Vector's codecs (encoding/decoding)",
         "id": 24217296173635418,
         "name": "domain:codecs"
       },
       {
-        "color": "B8C88D",
-        "description": "changes to VRL's standard library.",
-        "id": 7065951752534439503,
-        "name": "vrl:stdlib"
+        "color": "94A3B8",
+        "description": "Anything related to Vector's metrics events",
+        "id": 3968334348399022300,
+        "name": "domain:metrics"
+      },
+      {
+        "color": "85BFAF",
+        "description": "Request or implementation of a new source",
+        "id": 2516345231450418203,
+        "name": "source:new"
       }
     ],
     "number": 22547,
     "state": "open",
     "title": "Add prometheus_textfile source",
-    "updated_at": "2026-02-23T14:39:22Z",
+    "updated_at": "2026-12-14T16:12:13Z",
     "user": {
       "login": "UiP9AV6Y"
     }
@@ -10770,7 +10818,7 @@
     "number": 22634,
     "state": "open",
     "title": "Add a jitter or schedule option to http_client source",
-    "updated_at": "2026-05-30T00:12:23Z",
+    "updated_at": "2026-12-12T09:11:51Z",
     "user": {
       "login": "mugen6"
     }
@@ -16124,12 +16172,19 @@
     "closed_at": null,
     "created_at": "2025-04-15T20:11:27Z",
     "id": 2997498441,
-    "issue_type": null,
-    "labels": [],
+    "issue_type": "Bug",
+    "labels": [
+      {
+        "color": "94A3B8",
+        "description": "Anything related to Vector's dependencies, including build, test and CI tool versions",
+        "id": 7735142015044067771,
+        "name": "domain:deps"
+      }
+    ],
     "number": 22888,
     "state": "open",
     "title": "Fails to build with GCC 15",
-    "updated_at": "2025-11-20T21:21:51Z",
+    "updated_at": "2026-12-15T15:31:36Z",
     "user": {
       "login": "sergiodj"
     }
@@ -17081,22 +17136,22 @@
     "issue_type": "Bug",
     "labels": [
       {
+        "color": "94A3B8",
+        "description": "VRL integration: execution, event access, Vector-provided functions, and compatibility.",
+        "id": 4994616880674351535,
+        "name": "domain:vrl"
+      },
+      {
         "color": "B8A5D6",
         "description": "Anything `remap` transform related",
         "id": 6529458574801774570,
         "name": "transform:remap"
-      },
-      {
-        "color": "B8C88D",
-        "description": "Modification of VRL's diagnostic messages.",
-        "id": 2045568316220984539,
-        "name": "vrl:diagnostic"
       }
     ],
     "number": 22948,
     "state": "closed",
     "title": "E900 error after latest version",
-    "updated_at": "2026-05-29T23:26:06Z",
+    "updated_at": "2026-12-14T16:09:17Z",
     "user": {
       "login": "A-BenMao"
     }
@@ -21846,7 +21901,7 @@
     "closed_at": null,
     "created_at": "2025-06-12T06:12:39Z",
     "id": 3138973329,
-    "issue_type": null,
+    "issue_type": "Bug",
     "labels": [
       {
         "color": "85BFAF",
@@ -21864,7 +21919,7 @@
     "number": 23195,
     "state": "open",
     "title": "There is a significant delay from the source file to transforms",
-    "updated_at": "2026-06-12T15:36:01Z",
+    "updated_at": "2026-12-15T15:31:33Z",
     "user": {
       "login": "Zzaniu"
     }
@@ -23294,7 +23349,7 @@
     "closed_at": null,
     "created_at": "2025-06-26T15:03:04Z",
     "id": 3179438810,
-    "issue_type": null,
+    "issue_type": "Task",
     "labels": [
       {
         "color": "94A3B8",
@@ -23306,7 +23361,7 @@
     "number": 23271,
     "state": "open",
     "title": "Code comment Inconsistencies",
-    "updated_at": "2025-06-27T14:45:41Z",
+    "updated_at": "2026-12-15T15:31:30Z",
     "user": {
       "login": "YichiZhang0613"
     }
@@ -25452,7 +25507,7 @@
     "labels": [
       {
         "color": "94A3B8",
-        "description": "Anything related to the Vector Remap Language",
+        "description": "VRL integration: execution, event access, Vector-provided functions, and compatibility.",
         "id": 4994616880674351535,
         "name": "domain:vrl"
       },
@@ -29884,7 +29939,7 @@
     "closed_at": null,
     "created_at": "2025-08-07T02:35:38Z",
     "id": 3298671881,
-    "issue_type": null,
+    "issue_type": "Enhancement",
     "labels": [
       {
         "color": "94A3B8",
@@ -29897,12 +29952,18 @@
         "description": "Anything `kubernetes_logs` source related",
         "id": 8380833141092437707,
         "name": "source:kubernetes_logs"
+      },
+      {
+        "color": "D3A6BF",
+        "description": "Anything `kubernetes` platform related",
+        "id": 5891925229468674031,
+        "name": "platform:kubernetes"
       }
     ],
     "number": 23546,
     "state": "open",
     "title": "kubernetes_logs source limited to ~30k eps vs 120k in file source – root cause: annotate bottleneck",
-    "updated_at": "2025-09-05T16:53:33Z",
+    "updated_at": "2026-12-15T15:31:29Z",
     "user": {
       "login": "huanghuangzym"
     }
@@ -30692,9 +30753,9 @@
     "labels": [
       {
         "color": "B8C88D",
-        "description": "Changes to the VRL Web Playground.",
+        "description": "The VRL web playground: UI, browser execution, packaging, and deployment.",
         "id": 1259334216854198465,
-        "name": "vrl:playground"
+        "name": "domain:playground"
       },
       {
         "color": "4FC887",
@@ -31120,16 +31181,16 @@
     "issue_type": "Bug",
     "labels": [
       {
-        "color": "B8C88D",
-        "description": "Changes made to the VRL compiler.",
-        "id": 2718946400655699768,
-        "name": "vrl:compiler"
+        "color": "94A3B8",
+        "description": "VRL integration: execution, event access, Vector-provided functions, and compatibility.",
+        "id": 4994616880674351535,
+        "name": "domain:vrl"
       }
     ],
     "number": 23596,
     "state": "open",
     "title": "Inconsistent behavior when assigning to nested paths in the meta object (`%`)",
-    "updated_at": "2026-05-29T23:26:59Z",
+    "updated_at": "2026-12-14T16:12:05Z",
     "user": {
       "login": "moitimemasters"
     }
@@ -32362,7 +32423,7 @@
     "labels": [
       {
         "color": "94A3B8",
-        "description": "Anything related to the Vector Remap Language",
+        "description": "VRL integration: execution, event access, Vector-provided functions, and compatibility.",
         "id": 4994616880674351535,
         "name": "domain:vrl"
       }
@@ -34911,9 +34972,9 @@
     "labels": [
       {
         "color": "B8C88D",
-        "description": "Changes to the VRL Web Playground.",
+        "description": "The VRL web playground: UI, browser execution, packaging, and deployment.",
         "id": 1259334216854198465,
-        "name": "vrl:playground"
+        "name": "domain:playground"
       }
     ],
     "number": 23754,
@@ -48683,7 +48744,7 @@
       },
       {
         "color": "94A3B8",
-        "description": "Anything related to the Vector Remap Language",
+        "description": "VRL integration: execution, event access, Vector-provided functions, and compatibility.",
         "id": 4994616880674351535,
         "name": "domain:vrl"
       },
@@ -48692,12 +48753,6 @@
         "description": "Pull requests that update a dependency file",
         "id": 9188659864033715330,
         "name": "dependencies"
-      },
-      {
-        "color": "B8C88D",
-        "description": "changes to VRL's standard library.",
-        "id": 7065951752534439503,
-        "name": "vrl:stdlib"
       },
       {
         "color": "4FC887",
@@ -50117,16 +50172,22 @@
     }
   },
   {
-    "closed_at": null,
+    "closed_at": "2026-12-14T18:38:05Z",
     "created_at": "2025-12-18T12:45:53Z",
     "id": 3742993442,
     "issue_type": "Bug",
     "labels": [
       {
-        "color": "B8C88D",
-        "description": "Changes to the progressive type system of VRL.",
-        "id": 8467979709656846566,
-        "name": "vrl:typedef"
+        "color": "94A3B8",
+        "description": "VRL integration: execution, event access, Vector-provided functions, and compatibility.",
+        "id": 4994616880674351535,
+        "name": "domain:vrl"
+      },
+      {
+        "color": "94A3B8",
+        "description": "Anything related to Vector's unit testing feature",
+        "id": 4694064283960431932,
+        "name": "domain:unit tests"
       },
       {
         "color": "94A3B8",
@@ -50136,9 +50197,9 @@
       }
     ],
     "number": 24397,
-    "state": "open",
+    "state": "closed",
     "title": "VRL function fallible for `vector` but infallible for `vector test`",
-    "updated_at": "2026-11-30T14:13:22Z",
+    "updated_at": "2026-12-14T18:38:05Z",
     "user": {
       "login": "flyingflo"
     }

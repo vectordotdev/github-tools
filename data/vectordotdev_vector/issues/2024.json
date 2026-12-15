@@ -2831,19 +2831,25 @@
     "closed_at": null,
     "created_at": "2024-01-11T03:44:43Z",
     "id": 2075674637,
-    "issue_type": null,
+    "issue_type": "Enhancement",
     "labels": [
       {
         "color": "85BFAF",
         "description": "Anything `file` source related",
         "id": 3167616327810328810,
         "name": "source:file"
+      },
+      {
+        "color": "94A3B8",
+        "description": "Anything related to Vector's performance",
+        "id": 7501419672228520413,
+        "name": "domain:performance"
       }
     ],
     "number": 19585,
     "state": "open",
     "title": "Unexpected high latency in File source",
-    "updated_at": "2026-06-12T15:34:41Z",
+    "updated_at": "2026-12-15T15:32:00Z",
     "user": {
       "login": "WuBingzheng"
     }
@@ -3493,19 +3499,25 @@
     "closed_at": null,
     "created_at": "2024-01-12T15:55:11Z",
     "id": 2079162733,
-    "issue_type": null,
+    "issue_type": "Task",
     "labels": [
       {
         "color": "94A3B8",
         "description": "Anything related to configuring Vector",
         "id": 4606596601252306592,
         "name": "domain:config"
+      },
+      {
+        "color": "94A3B8",
+        "description": "Anything related to Vector's sources",
+        "id": 2021938762883471635,
+        "name": "domain:sources"
       }
     ],
     "number": 19612,
     "state": "open",
     "title": "Deprecation plan for custom source `data_dir`",
-    "updated_at": "2024-09-25T18:25:42Z",
+    "updated_at": "2026-12-15T15:31:57Z",
     "user": {
       "login": "pront"
     }
@@ -4491,8 +4503,14 @@
     "closed_at": null,
     "created_at": "2024-01-18T05:44:18Z",
     "id": 2087549164,
-    "issue_type": null,
+    "issue_type": "Enhancement",
     "labels": [
+      {
+        "color": "D3A6BF",
+        "description": "Anything `debian` platform related",
+        "id": 4144380383188086185,
+        "name": "platform:debian"
+      },
       {
         "color": "94A3B8",
         "description": "Anything related to releasing Vector",
@@ -4503,7 +4521,7 @@
     "number": 19654,
     "state": "open",
     "title": "[deb] Include an InRelease file in the apt.vector.dev repository",
-    "updated_at": "2024-01-19T14:43:07Z",
+    "updated_at": "2026-12-15T15:31:54Z",
     "user": {
       "login": "wraithm"
     }
@@ -6045,16 +6063,16 @@
     "issue_type": null,
     "labels": [
       {
-        "color": "B8C88D",
-        "description": "changes to VRL's standard library.",
-        "id": 7065951752534439503,
-        "name": "vrl:stdlib"
+        "color": "94A3B8",
+        "description": "VRL integration: execution, event access, Vector-provided functions, and compatibility.",
+        "id": 4994616880674351535,
+        "name": "domain:vrl"
       }
     ],
     "number": 19716,
     "state": "closed",
     "title": "VRL function to retrieve vector's configured/current IANA timezone name",
-    "updated_at": "2024-02-09T06:37:55Z",
+    "updated_at": "2026-12-14T16:09:27Z",
     "user": {
       "login": "klondikedragon"
     }
@@ -20870,9 +20888,9 @@
     "labels": [
       {
         "color": "B8C88D",
-        "description": "Changes to the VRL Web Playground.",
+        "description": "The VRL web playground: UI, browser execution, packaging, and deployment.",
         "id": 1259334216854198465,
-        "name": "vrl:playground"
+        "name": "domain:playground"
       }
     ],
     "number": 20325,
@@ -27716,9 +27734,9 @@
     "labels": [
       {
         "color": "B8C88D",
-        "description": "Changes to the VRL Web Playground.",
+        "description": "The VRL web playground: UI, browser execution, packaging, and deployment.",
         "id": 1259334216854198465,
-        "name": "vrl:playground"
+        "name": "domain:playground"
       }
     ],
     "number": 20609,
@@ -38301,7 +38319,7 @@
     "closed_at": null,
     "created_at": "2024-08-14T21:13:59Z",
     "id": 2466853814,
-    "issue_type": null,
+    "issue_type": "Task",
     "labels": [
       {
         "color": "C5A7D5",
@@ -38317,6 +38335,12 @@
       },
       {
         "color": "94A3B8",
+        "description": "Anything related to Vector's internal data model",
+        "id": 444458867583176237,
+        "name": "domain:data model"
+      },
+      {
+        "color": "94A3B8",
         "description": "Anything related to core crates i.e. vector-core, core-common, etc",
         "id": 6154848213855315177,
         "name": "domain:core"
@@ -38325,7 +38349,7 @@
     "number": 21077,
     "state": "open",
     "title": "Refactor field iterators to return `OwnedTargetPath`s",
-    "updated_at": "2026-04-04T01:12:05Z",
+    "updated_at": "2026-12-15T15:31:51Z",
     "user": {
       "login": "pront"
     }
@@ -45065,7 +45089,7 @@
     "closed_at": null,
     "created_at": "2024-09-25T13:56:41Z",
     "id": 2548076515,
-    "issue_type": null,
+    "issue_type": "Feature",
     "labels": [
       {
         "color": "8FB5DE",
@@ -45077,7 +45101,7 @@
     "number": 21354,
     "state": "open",
     "title": "Add new sink: Apache Pinot",
-    "updated_at": "2024-10-01T17:39:12Z",
+    "updated_at": "2026-12-15T15:31:47Z",
     "user": {
       "login": "jasodeep"
     }
@@ -53030,16 +53054,16 @@
     "issue_type": "Feature",
     "labels": [
       {
-        "color": "B8C88D",
-        "description": "changes to VRL's standard library.",
-        "id": 7065951752534439503,
-        "name": "vrl:stdlib"
+        "color": "94A3B8",
+        "description": "VRL integration: execution, event access, Vector-provided functions, and compatibility.",
+        "id": 4994616880674351535,
+        "name": "domain:vrl"
       }
     ],
     "number": 21695,
     "state": "open",
     "title": "Expose estimated event size through a VRL function",
-    "updated_at": "2026-02-23T14:38:44Z",
+    "updated_at": "2026-12-14T16:12:14Z",
     "user": {
       "login": "tronboto"
     }
@@ -55947,7 +55971,7 @@
       },
       {
         "color": "94A3B8",
-        "description": "Anything related to the Vector Remap Language",
+        "description": "VRL integration: execution, event access, Vector-provided functions, and compatibility.",
         "id": 4994616880674351535,
         "name": "domain:vrl"
       }
@@ -58062,16 +58086,16 @@
         "name": "domain:external docs"
       },
       {
+        "color": "94A3B8",
+        "description": "VRL integration: execution, event access, Vector-provided functions, and compatibility.",
+        "id": 4994616880674351535,
+        "name": "domain:vrl"
+      },
+      {
         "color": "B8A5D6",
         "description": "Anything `remap` transform related",
         "id": 6529458574801774570,
         "name": "transform:remap"
-      },
-      {
-        "color": "B8C88D",
-        "description": "changes to VRL's standard library.",
-        "id": 7065951752534439503,
-        "name": "vrl:stdlib"
       },
       {
         "color": "4FC887",
@@ -58084,7 +58108,7 @@
     "pull_request": {},
     "state": "closed",
     "title": "docs(vrl): Add documentation for new `zip` function",
-    "updated_at": "2026-03-05T16:12:04Z",
+    "updated_at": "2026-12-14T16:09:23Z",
     "user": {
       "login": "bruceg"
     }
@@ -58625,16 +58649,16 @@
         "name": "domain:external docs"
       },
       {
+        "color": "94A3B8",
+        "description": "VRL integration: execution, event access, Vector-provided functions, and compatibility.",
+        "id": 4994616880674351535,
+        "name": "domain:vrl"
+      },
+      {
         "color": "B8A5D6",
         "description": "Anything `remap` transform related",
         "id": 6529458574801774570,
         "name": "transform:remap"
-      },
-      {
-        "color": "B8C88D",
-        "description": "changes to VRL's standard library.",
-        "id": 7065951752534439503,
-        "name": "vrl:stdlib"
       },
       {
         "color": "4FC887",
@@ -58647,7 +58671,7 @@
     "pull_request": {},
     "state": "closed",
     "title": "docs(vrl): Add documentation for new `object_from_array` function",
-    "updated_at": "2026-03-05T16:12:04Z",
+    "updated_at": "2026-12-14T16:09:21Z",
     "user": {
       "login": "bruceg"
     }
