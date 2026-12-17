@@ -1,6 +1,6 @@
 {
-  "collectedAt": "2026-12-11T15:04:01.909029+00:00",
-  "excludedDrafts": 19,
+  "collectedAt": "2026-12-17T18:04:23.276126+00:00",
+  "excludedDrafts": 18,
   "openPrs": 50,
   "prs": [
     {
@@ -221,7 +221,7 @@
       "title": "chore(compiler): perf speedup through type-state sharing",
       "unattributedComments": 0,
       "uniqueCommenters": 3,
-      "updatedAt": "2026-12-07T14:25:08+00:00"
+      "updatedAt": "2026-12-13T06:23:45+00:00"
     },
     {
       "linkedIssues": [
@@ -240,7 +240,7 @@
       "title": "feat(compiler): implement first-class for loops",
       "unattributedComments": 0,
       "uniqueCommenters": 2,
-      "updatedAt": "2026-11-23T04:42:38+00:00"
+      "updatedAt": "2026-12-17T16:16:59+00:00"
     },
     {
       "linkedIssues": [
@@ -264,11 +264,11 @@
     {
       "linkedIssues": [],
       "number": 2006,
-      "reactions": 3,
+      "reactions": 2,
       "title": "enhancement(value): store objects in a sorted vector with inline keys",
       "unattributedComments": 0,
       "uniqueCommenters": 2,
-      "updatedAt": "2026-12-08T18:05:14+00:00"
+      "updatedAt": "2026-12-14T15:52:58+00:00"
     },
     {
       "linkedIssues": [],
@@ -276,8 +276,8 @@
       "reactions": 2,
       "title": "perf(compiler): cache structurally-constant object literals",
       "unattributedComments": 0,
-      "uniqueCommenters": 3,
-      "updatedAt": "2026-12-11T14:45:02+00:00"
+      "uniqueCommenters": 4,
+      "updatedAt": "2026-12-14T13:06:09+00:00"
     },
     {
       "linkedIssues": [],
@@ -290,21 +290,12 @@
     },
     {
       "linkedIssues": [],
-      "number": 2076,
-      "reactions": 3,
-      "title": "enhancement(stdlib): Optimize `unnest` to avoid redundant clones and map/key churn",
-      "unattributedComments": 0,
-      "uniqueCommenters": 2,
-      "updatedAt": "2026-12-11T14:36:54+00:00"
-    },
-    {
-      "linkedIssues": [],
       "number": 2077,
       "reactions": 3,
       "title": "perf(stdlib): avoid full-payload clones and owned path construction in `get`",
       "unattributedComments": 0,
       "uniqueCommenters": 2,
-      "updatedAt": "2026-12-05T14:41:15+00:00"
+      "updatedAt": "2026-12-15T21:05:15+00:00"
     },
     {
       "linkedIssues": [],
@@ -313,7 +304,7 @@
       "title": "enhancement(stdlib): Optimise del to eliminate cloning and redundant lookups",
       "unattributedComments": 0,
       "uniqueCommenters": 1,
-      "updatedAt": "2026-12-09T14:35:39+00:00"
+      "updatedAt": "2026-12-16T14:38:17+00:00"
     },
     {
       "linkedIssues": [],
@@ -331,7 +322,7 @@
       "title": "enhancement(stdlib): use lz4rip for encode_lz4 and decode_lz4",
       "unattributedComments": 0,
       "uniqueCommenters": 1,
-      "updatedAt": "2026-11-29T21:46:03+00:00"
+      "updatedAt": "2026-12-15T14:38:54+00:00"
     },
     {
       "linkedIssues": [],
@@ -340,16 +331,34 @@
       "title": "fix(stdlib): return the all-zero mask for a /0 subnet in ip_subnet",
       "unattributedComments": 0,
       "uniqueCommenters": 2,
-      "updatedAt": "2026-12-10T14:46:11+00:00"
+      "updatedAt": "2026-12-15T14:40:18+00:00"
     },
     {
       "linkedIssues": [],
-      "number": 2119,
-      "reactions": 2,
-      "title": "docs(stdlib): Clarify unnest behavior for indexed paths",
+      "number": 2124,
+      "reactions": 3,
+      "title": "perf(stdlib): skip the copy and per-char loop for plain strings in encode_key_value",
       "unattributedComments": 0,
       "uniqueCommenters": 1,
-      "updatedAt": "2026-12-11T15:02:54+00:00"
+      "updatedAt": "2026-12-14T18:39:18+00:00"
+    },
+    {
+      "linkedIssues": [],
+      "number": 2128,
+      "reactions": 3,
+      "title": "fix(stdlib)!: mark to_float fallible for timestamp arguments",
+      "unattributedComments": 0,
+      "uniqueCommenters": 1,
+      "updatedAt": "2026-12-15T19:44:21+00:00"
+    },
+    {
+      "linkedIssues": [],
+      "number": 2129,
+      "reactions": 3,
+      "title": "fix(stdlib)!: mark uuid_v7 fallible for an explicit timestamp",
+      "unattributedComments": 0,
+      "uniqueCommenters": 1,
+      "updatedAt": "2026-12-16T19:42:54+00:00"
     }
   ],
   "repository": "vectordotdev/vrl",

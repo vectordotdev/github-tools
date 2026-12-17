@@ -1,7 +1,7 @@
 {
-  "collectedAt": "2026-12-11T15:04:34.874387+00:00",
-  "excludedDrafts": 48,
-  "openPrs": 198,
+  "collectedAt": "2026-12-17T18:08:37.405285+00:00",
+  "excludedDrafts": 51,
+  "openPrs": 202,
   "prs": [
     {
       "linkedIssues": [],
@@ -588,7 +588,7 @@
       "title": "feat(storage): add per-bucket S3 configuration via storage.s3.buckets",
       "unattributedComments": 0,
       "uniqueCommenters": 4,
-      "updatedAt": "2026-12-09T17:18:13+00:00"
+      "updatedAt": "2026-12-11T16:15:52+00:00"
     },
     {
       "linkedIssues": [],
@@ -661,25 +661,6 @@
       "unattributedComments": 0,
       "uniqueCommenters": 3,
       "updatedAt": "2026-10-22T22:49:25+00:00"
-    },
-    {
-      "linkedIssues": [
-        {
-          "number": 6624,
-          "reactions": 1,
-          "repository": "quickwit-oss/quickwit",
-          "state": "OPEN",
-          "title": "Support custom Azure Blob Storage endpoint / endpoint suffix for sovereign clouds",
-          "unattributedComments": 0,
-          "uniqueCommenters": 2
-        }
-      ],
-      "number": 6666,
-      "reactions": 2,
-      "title": "fix: sovereign Azure storage token scopes for managed identity",
-      "unattributedComments": 0,
-      "uniqueCommenters": 2,
-      "updatedAt": "2026-11-04T18:12:40+00:00"
     },
     {
       "linkedIssues": [
@@ -898,8 +879,8 @@
       "reactions": 1,
       "title": "Make resource_attributes and span_status fast fields in otel-traces index",
       "unattributedComments": 0,
-      "uniqueCommenters": 0,
-      "updatedAt": "2026-10-22T22:45:58+00:00"
+      "uniqueCommenters": 1,
+      "updatedAt": "2026-12-15T13:34:00+00:00"
     },
     {
       "linkedIssues": [],
@@ -1097,11 +1078,11 @@
     {
       "linkedIssues": [],
       "number": 6909,
-      "reactions": 11,
+      "reactions": 10,
       "title": "feat: metastore recovery cli",
       "unattributedComments": 0,
       "uniqueCommenters": 1,
-      "updatedAt": "2026-12-11T14:59:58+00:00"
+      "updatedAt": "2026-12-11T15:08:33+00:00"
     },
     {
       "linkedIssues": [
@@ -1249,7 +1230,7 @@
       "title": "feat(indexers): add vrl support for otel source input ",
       "unattributedComments": 0,
       "uniqueCommenters": 1,
-      "updatedAt": "2026-12-11T15:03:12+00:00"
+      "updatedAt": "2026-12-11T15:06:52+00:00"
     },
     {
       "linkedIssues": [],
@@ -1414,7 +1395,7 @@
       "title": "build(deps): bump bytestring from 1.5.1 to 1.6.1 in /quickwit",
       "unattributedComments": 0,
       "uniqueCommenters": 1,
-      "updatedAt": "2026-12-10T21:52:57+00:00"
+      "updatedAt": "2026-12-17T00:24:34+00:00"
     },
     {
       "linkedIssues": [],
@@ -1423,16 +1404,16 @@
       "title": "build(deps): bump reqsign-google from 3.2.0 to 4.0.0 in /quickwit",
       "unattributedComments": 0,
       "uniqueCommenters": 1,
-      "updatedAt": "2026-12-10T21:54:13+00:00"
+      "updatedAt": "2026-12-17T00:25:12+00:00"
     },
     {
       "linkedIssues": [],
       "number": 7089,
-      "reactions": 2,
-      "title": "build(deps): bump vrl from 0.38.0 to 0.40.0 in /quickwit",
+      "reactions": 3,
+      "title": "build(deps): bump vrl from 0.38.0 to 0.41.0 in /quickwit",
       "unattributedComments": 0,
       "uniqueCommenters": 1,
-      "updatedAt": "2026-12-10T21:53:16+00:00"
+      "updatedAt": "2026-12-17T00:24:53+00:00"
     },
     {
       "linkedIssues": [],
@@ -1446,11 +1427,11 @@
     {
       "linkedIssues": [],
       "number": 7095,
-      "reactions": 2,
-      "title": "build(deps): bump the npm-dependencies group in /quickwit/quickwit-ui with 19 updates",
+      "reactions": 1,
+      "title": "build(deps): bump the npm-dependencies group across 1 directory with 19 updates",
       "unattributedComments": 0,
       "uniqueCommenters": 1,
-      "updatedAt": "2026-12-01T22:53:04+00:00"
+      "updatedAt": "2026-12-17T17:50:24+00:00"
     },
     {
       "linkedIssues": [],
@@ -1460,53 +1441,6 @@
       "unattributedComments": 0,
       "uniqueCommenters": 1,
       "updatedAt": "2026-12-04T00:58:42+00:00"
-    },
-    {
-      "linkedIssues": [
-        {
-          "number": 2933,
-          "reactions": 0,
-          "repository": "quickwit-oss/quickwit",
-          "state": "OPEN",
-          "title": "Add a tutorial to show how to collect AWS Lambda traces/logs and send them into Quickwit",
-          "unattributedComments": 0,
-          "uniqueCommenters": 0
-        }
-      ],
-      "number": 7105,
-      "reactions": 2,
-      "title": "docs: add AWS Lambda traces and logs tutorial",
-      "unattributedComments": 0,
-      "uniqueCommenters": 1,
-      "updatedAt": "2026-12-03T07:43:06+00:00"
-    },
-    {
-      "linkedIssues": [
-        {
-          "number": 4121,
-          "reactions": 0,
-          "repository": "quickwit-oss/quickwit",
-          "state": "OPEN",
-          "title": "Add a doc page to show how to quick start multiple nodes with docker compose",
-          "unattributedComments": 0,
-          "uniqueCommenters": 0
-        }
-      ],
-      "number": 7106,
-      "reactions": 3,
-      "title": "Docs: add multi-node quick start with Docker Compose",
-      "unattributedComments": 0,
-      "uniqueCommenters": 1,
-      "updatedAt": "2026-12-03T06:36:48+00:00"
-    },
-    {
-      "linkedIssues": [],
-      "number": 7112,
-      "reactions": 1,
-      "title": "Track time to search",
-      "unattributedComments": 0,
-      "uniqueCommenters": 1,
-      "updatedAt": "2026-12-09T15:57:19+00:00"
     },
     {
       "linkedIssues": [
@@ -1525,7 +1459,7 @@
       "title": "fix(indexing): cancel Uploader tasks on kill switch and bound upload duration",
       "unattributedComments": 0,
       "uniqueCommenters": 2,
-      "updatedAt": "2026-12-10T15:10:47+00:00"
+      "updatedAt": "2026-12-17T16:44:53+00:00"
     },
     {
       "linkedIssues": [],
@@ -1552,7 +1486,7 @@
       "title": "fix(compaction): fail pipeline promptly on actor panics and merge errors",
       "unattributedComments": 0,
       "uniqueCommenters": 3,
-      "updatedAt": "2026-12-09T20:14:04+00:00"
+      "updatedAt": "2026-12-14T16:11:40+00:00"
     },
     {
       "linkedIssues": [
@@ -1646,7 +1580,7 @@
       "title": "fix(compaction): back off and quarantine repeated compaction failures",
       "unattributedComments": 0,
       "uniqueCommenters": 1,
-      "updatedAt": "2026-12-10T15:03:38+00:00"
+      "updatedAt": "2026-12-14T16:13:13+00:00"
     },
     {
       "linkedIssues": [],
@@ -1736,11 +1670,11 @@
         }
       ],
       "number": 7162,
-      "reactions": 2,
+      "reactions": 1,
       "title": "Log error when ready nodes share a gRPC address",
       "unattributedComments": 0,
       "uniqueCommenters": 1,
-      "updatedAt": "2026-12-11T15:04:04+00:00"
+      "updatedAt": "2026-12-17T14:57:57+00:00"
     },
     {
       "linkedIssues": [
@@ -1755,11 +1689,86 @@
         }
       ],
       "number": 7164,
-      "reactions": 3,
+      "reactions": 2,
       "title": "Key other pools by `NodeId`",
       "unattributedComments": 0,
       "uniqueCommenters": 1,
-      "updatedAt": "2026-12-11T15:02:34+00:00"
+      "updatedAt": "2026-12-17T13:57:34+00:00"
+    },
+    {
+      "linkedIssues": [
+        {
+          "number": 7166,
+          "reactions": 0,
+          "repository": "quickwit-oss/quickwit",
+          "state": "OPEN",
+          "title": "Document standalone Docker deployment on a remote host",
+          "unattributedComments": 0,
+          "uniqueCommenters": 0
+        }
+      ],
+      "number": 7167,
+      "reactions": 3,
+      "title": "docs: explain standalone Docker deployment on a remote host",
+      "unattributedComments": 0,
+      "uniqueCommenters": 1,
+      "updatedAt": "2026-12-13T20:25:20+00:00"
+    },
+    {
+      "linkedIssues": [
+        {
+          "number": 7169,
+          "reactions": 0,
+          "repository": "quickwit-oss/quickwit",
+          "state": "OPEN",
+          "title": "ES _bulk (ingest v2) returns errors: false with no items when every action targets an invalid index id",
+          "unattributedComments": 0,
+          "uniqueCommenters": 0
+        }
+      ],
+      "number": 7168,
+      "reactions": 3,
+      "title": "Report invalid index ID items when no doc is ingested in ES bulk v2",
+      "unattributedComments": 0,
+      "uniqueCommenters": 1,
+      "updatedAt": "2026-12-14T08:52:57+00:00"
+    },
+    {
+      "linkedIssues": [
+        {
+          "number": 7176,
+          "reactions": 0,
+          "repository": "quickwit-oss/quickwit",
+          "state": "OPEN",
+          "title": "Attach node identity to OTLP resource attributes",
+          "unattributedComments": 0,
+          "uniqueCommenters": 0
+        }
+      ],
+      "number": 7177,
+      "reactions": 1,
+      "title": "Attach node identity to OTLP resource attributes",
+      "unattributedComments": 0,
+      "uniqueCommenters": 2,
+      "updatedAt": "2026-12-17T09:43:11+00:00"
+    },
+    {
+      "linkedIssues": [],
+      "number": 7178,
+      "reactions": 2,
+      "title": "Make the data dir volume size warning readable",
+      "unattributedComments": 0,
+      "uniqueCommenters": 1,
+      "updatedAt": "2026-12-17T17:38:48+00:00"
+    },
+    {
+      "linkedIssues": [],
+      "number": 7181,
+      "reactions": 2,
+      "title": "docs: document sovereign Azure storage authentication",
+      "unattributedComments": 0,
+      "uniqueCommenters": 1,
+      "updatedAt": "2026-12-17T16:23:59+00:00"
     }
   ],
   "repository": "quickwit-oss/quickwit",

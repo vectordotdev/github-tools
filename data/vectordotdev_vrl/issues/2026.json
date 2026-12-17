@@ -7862,7 +7862,7 @@
     "pull_request": {},
     "state": "open",
     "title": "chore(compiler): perf speedup through type-state sharing",
-    "updated_at": "2026-12-07T14:25:08Z",
+    "updated_at": "2026-12-13T06:23:45Z",
     "user": {
       "login": "klondikedragon"
     }
@@ -9286,7 +9286,7 @@
     "pull_request": {},
     "state": "open",
     "title": "feat(compiler): implement first-class for loops",
-    "updated_at": "2026-11-23T04:42:38Z",
+    "updated_at": "2026-12-17T16:16:59Z",
     "user": {
       "login": "jimmystewpot"
     }
@@ -10584,7 +10584,7 @@
     "pull_request": {},
     "state": "open",
     "title": "enhancement(value): store objects in a sorted vector with inline keys",
-    "updated_at": "2026-12-08T18:05:14Z",
+    "updated_at": "2026-12-14T15:52:58Z",
     "user": {
       "login": "lukesteensen"
     }
@@ -11208,12 +11208,19 @@
     "draft": false,
     "id": 5099810907,
     "issue_type": null,
-    "labels": [],
+    "labels": [
+      {
+        "color": "BDC3CD",
+        "description": "Pull requests that are awaiting their author.",
+        "id": 7173230675418129594,
+        "name": "meta:awaiting author"
+      }
+    ],
     "number": 2032,
     "pull_request": {},
     "state": "open",
     "title": "perf(compiler): cache structurally-constant object literals",
-    "updated_at": "2026-12-11T14:45:02Z",
+    "updated_at": "2026-12-14T13:06:09Z",
     "user": {
       "login": "yackushevas"
     }
@@ -11334,12 +11341,19 @@
     "draft": true,
     "id": 5136692717,
     "issue_type": null,
-    "labels": [],
+    "labels": [
+      {
+        "color": "BDC3CD",
+        "description": "Pull requests that are awaiting their author.",
+        "id": 7173230675418129594,
+        "name": "meta:awaiting author"
+      }
+    ],
     "number": 2037,
     "pull_request": {},
     "state": "open",
     "title": "enhancement(stdlib): fold constant `get` value arguments at compile time",
-    "updated_at": "2026-11-24T08:30:58Z",
+    "updated_at": "2026-12-12T14:35:44Z",
     "user": {
       "login": "yackushevas"
     }
@@ -12270,24 +12284,17 @@
     }
   },
   {
-    "closed_at": null,
+    "closed_at": "2026-12-11T15:45:59Z",
     "created_at": "2026-11-23T02:24:45Z",
     "draft": false,
     "id": 5446014499,
     "issue_type": null,
-    "labels": [
-      {
-        "color": "975c5b",
-        "description": "PR is pending a docs team review",
-        "id": 3009349329363320512,
-        "name": "docs review on hold"
-      }
-    ],
+    "labels": [],
     "number": 2076,
     "pull_request": {},
-    "state": "open",
+    "state": "closed",
     "title": "enhancement(stdlib): Optimize `unnest` to avoid redundant clones and map/key churn",
-    "updated_at": "2026-12-11T14:36:54Z",
+    "updated_at": "2026-12-12T03:02:21Z",
     "user": {
       "login": "jimmystewpot"
     }
@@ -12298,12 +12305,19 @@
     "draft": false,
     "id": 5446020186,
     "issue_type": null,
-    "labels": [],
+    "labels": [
+      {
+        "color": "BDC3CD",
+        "description": "Pull requests that are awaiting their author.",
+        "id": 7173230675418129594,
+        "name": "meta:awaiting author"
+      }
+    ],
     "number": 2077,
     "pull_request": {},
     "state": "open",
     "title": "perf(stdlib): avoid full-payload clones and owned path construction in `get`",
-    "updated_at": "2026-12-05T14:41:15Z",
+    "updated_at": "2026-12-15T21:05:15Z",
     "user": {
       "login": "jimmystewpot"
     }
@@ -12314,19 +12328,12 @@
     "draft": false,
     "id": 5446044465,
     "issue_type": null,
-    "labels": [
-      {
-        "color": "BDC3CD",
-        "description": "Pull requests that are awaiting their author.",
-        "id": 7173230675418129594,
-        "name": "meta:awaiting author"
-      }
-    ],
+    "labels": [],
     "number": 2078,
     "pull_request": {},
     "state": "open",
     "title": "enhancement(stdlib): Optimise del to eliminate cloning and redundant lookups",
-    "updated_at": "2026-12-09T14:35:39Z",
+    "updated_at": "2026-12-16T14:38:17Z",
     "user": {
       "login": "jimmystewpot"
     }
@@ -12538,12 +12545,19 @@
     "draft": false,
     "id": 5555430963,
     "issue_type": null,
-    "labels": [],
+    "labels": [
+      {
+        "color": "BDC3CD",
+        "description": "Pull requests that are awaiting their author.",
+        "id": 7173230675418129594,
+        "name": "meta:awaiting author"
+      }
+    ],
     "number": 2089,
     "pull_request": {},
     "state": "open",
     "title": "enhancement(stdlib): use lz4rip for encode_lz4 and decode_lz4",
-    "updated_at": "2026-11-29T21:46:03Z",
+    "updated_at": "2026-12-15T14:38:54Z",
     "user": {
       "login": "paddor"
     }
@@ -12969,19 +12983,12 @@
     "draft": false,
     "id": 5687736294,
     "issue_type": null,
-    "labels": [
-      {
-        "color": "BDC3CD",
-        "description": "Pull requests that are awaiting their author.",
-        "id": 7173230675418129594,
-        "name": "meta:awaiting author"
-      }
-    ],
+    "labels": [],
     "number": 2106,
     "pull_request": {},
     "state": "open",
     "title": "fix(stdlib): return the all-zero mask for a /0 subnet in ip_subnet",
-    "updated_at": "2026-12-10T14:46:11Z",
+    "updated_at": "2026-12-15T14:40:18Z",
     "user": {
       "login": "arpitjain099"
     }
@@ -13245,17 +13252,24 @@
     }
   },
   {
-    "closed_at": null,
+    "closed_at": "2026-12-11T19:06:47Z",
     "created_at": "2026-12-10T22:13:45Z",
-    "draft": true,
+    "draft": false,
     "id": 5764095942,
     "issue_type": null,
-    "labels": [],
+    "labels": [
+      {
+        "color": "4FC887",
+        "description": "Changes in this PR do not need user-facing explanations in the release changelog",
+        "id": 405647549714097197,
+        "name": "no-changelog"
+      }
+    ],
     "number": 2117,
     "pull_request": {},
-    "state": "open",
-    "title": "enhancement(compiler): add Target::as_any so embedders can downcast the target",
-    "updated_at": "2026-12-10T22:22:11Z",
+    "state": "closed",
+    "title": "feat(compiler): add Target::event_type",
+    "updated_at": "2026-12-11T19:06:49Z",
     "user": {
       "login": "JinchengCao"
     }
@@ -13284,7 +13298,7 @@
     }
   },
   {
-    "closed_at": null,
+    "closed_at": "2026-12-11T15:17:51Z",
     "created_at": "2026-12-11T14:53:13Z",
     "draft": false,
     "id": 5777237710,
@@ -13299,9 +13313,250 @@
     ],
     "number": 2119,
     "pull_request": {},
-    "state": "open",
+    "state": "closed",
     "title": "docs(stdlib): Clarify unnest behavior for indexed paths",
-    "updated_at": "2026-12-11T15:02:54Z",
+    "updated_at": "2026-12-11T15:54:00Z",
+    "user": {
+      "login": "pront"
+    }
+  },
+  {
+    "closed_at": "2026-12-11T16:02:15Z",
+    "created_at": "2026-12-11T15:33:01Z",
+    "draft": false,
+    "id": 5777926538,
+    "issue_type": null,
+    "labels": [
+      {
+        "color": "4FC887",
+        "description": "Changes in this PR do not need user-facing explanations in the release changelog",
+        "id": 405647549714097197,
+        "name": "no-changelog"
+      }
+    ],
+    "number": 2120,
+    "pull_request": {},
+    "state": "closed",
+    "title": "chore(compiler): move functions into expression adapters",
+    "updated_at": "2026-12-11T16:02:16Z",
+    "user": {
+      "login": "pront"
+    }
+  },
+  {
+    "closed_at": "2026-12-11T17:13:45Z",
+    "created_at": "2026-12-11T15:56:06Z",
+    "draft": false,
+    "id": 5778305743,
+    "issue_type": null,
+    "labels": [
+      {
+        "color": "4FC887",
+        "description": "Changes in this PR do not need user-facing explanations in the release changelog",
+        "id": 405647549714097197,
+        "name": "no-changelog"
+      }
+    ],
+    "number": 2121,
+    "pull_request": {},
+    "state": "closed",
+    "title": "chore(compiler): declare unused-result policy on functions",
+    "updated_at": "2026-12-11T17:13:47Z",
+    "user": {
+      "login": "pront"
+    }
+  },
+  {
+    "closed_at": "2026-12-11T17:30:16Z",
+    "created_at": "2026-12-11T16:08:46Z",
+    "draft": false,
+    "id": 5778517339,
+    "issue_type": null,
+    "labels": [
+      {
+        "color": "4FC887",
+        "description": "Changes in this PR do not need user-facing explanations in the release changelog",
+        "id": 405647549714097197,
+        "name": "no-changelog"
+      }
+    ],
+    "number": 2122,
+    "pull_request": {},
+    "state": "closed",
+    "title": "chore(compiler): simplify function argument access",
+    "updated_at": "2026-12-11T17:30:17Z",
+    "user": {
+      "login": "pront"
+    }
+  },
+  {
+    "closed_at": "2026-12-14T15:38:52Z",
+    "created_at": "2026-12-14T15:28:07Z",
+    "draft": false,
+    "id": 5824686815,
+    "issue_type": null,
+    "labels": [
+      {
+        "color": "4FC887",
+        "description": "Changes in this PR do not need user-facing explanations in the release changelog",
+        "id": 405647549714097197,
+        "name": "no-changelog"
+      }
+    ],
+    "number": 2123,
+    "pull_request": {},
+    "state": "closed",
+    "title": "chore(releasing): prepare v0.41.0",
+    "updated_at": "2026-12-14T15:38:54Z",
+    "user": {
+      "login": "vectordotdev-bot"
+    }
+  },
+  {
+    "closed_at": null,
+    "created_at": "2026-12-14T18:37:24Z",
+    "draft": false,
+    "id": 5828153328,
+    "issue_type": null,
+    "labels": [],
+    "number": 2124,
+    "pull_request": {},
+    "state": "open",
+    "title": "perf(stdlib): skip the copy and per-char loop for plain strings in encode_key_value",
+    "updated_at": "2026-12-14T18:39:18Z",
+    "user": {
+      "login": "felipe1fan"
+    }
+  },
+  {
+    "closed_at": "2026-12-14T20:50:16Z",
+    "created_at": "2026-12-14T20:33:41Z",
+    "draft": false,
+    "id": 5830089814,
+    "issue_type": null,
+    "labels": [
+      {
+        "color": "4FC887",
+        "description": "Changes in this PR do not need user-facing explanations in the release changelog",
+        "id": 405647549714097197,
+        "name": "no-changelog"
+      }
+    ],
+    "number": 2125,
+    "pull_request": {},
+    "state": "closed",
+    "title": "chore(releasing): remove release issue input",
+    "updated_at": "2026-12-14T20:50:18Z",
+    "user": {
+      "login": "JinchengCao"
+    }
+  },
+  {
+    "closed_at": "2026-12-15T14:27:11Z",
+    "created_at": "2026-12-15T01:25:25Z",
+    "draft": false,
+    "id": 5834115305,
+    "issue_type": null,
+    "labels": [
+      {
+        "color": "4FC887",
+        "description": "Changes in this PR do not need user-facing explanations in the release changelog",
+        "id": 405647549714097197,
+        "name": "no-changelog"
+      }
+    ],
+    "number": 2126,
+    "pull_request": {},
+    "state": "closed",
+    "title": "chore(deps): upgrade mlua to 0.12.3",
+    "updated_at": "2026-12-15T14:27:12Z",
+    "user": {
+      "login": "notpeter"
+    }
+  },
+  {
+    "closed_at": "2026-12-15T16:44:53Z",
+    "created_at": "2026-12-15T15:02:44Z",
+    "draft": false,
+    "id": 5846044141,
+    "issue_type": null,
+    "labels": [
+      {
+        "color": "4FC887",
+        "description": "Changes in this PR do not need user-facing explanations in the release changelog",
+        "id": 405647549714097197,
+        "name": "no-changelog"
+      }
+    ],
+    "number": 2127,
+    "pull_request": {},
+    "state": "closed",
+    "title": "chore(deps): upgrade serde to 1.0.230",
+    "updated_at": "2026-12-15T16:57:40Z",
+    "user": {
+      "login": "notpeter"
+    }
+  },
+  {
+    "closed_at": null,
+    "created_at": "2026-12-15T16:58:11Z",
+    "draft": false,
+    "id": 5848209595,
+    "issue_type": null,
+    "labels": [],
+    "number": 2128,
+    "pull_request": {},
+    "state": "open",
+    "title": "fix(stdlib)!: mark to_float fallible for timestamp arguments",
+    "updated_at": "2026-12-15T19:44:21Z",
+    "user": {
+      "login": "arpitjain099"
+    }
+  },
+  {
+    "closed_at": null,
+    "created_at": "2026-12-16T05:53:09Z",
+    "draft": false,
+    "id": 5858859792,
+    "issue_type": null,
+    "labels": [],
+    "number": 2129,
+    "pull_request": {},
+    "state": "open",
+    "title": "fix(stdlib)!: mark uuid_v7 fallible for an explicit timestamp",
+    "updated_at": "2026-12-16T19:42:54Z",
+    "user": {
+      "login": "arpitjain099"
+    }
+  },
+  {
+    "closed_at": "2026-12-17T14:38:49Z",
+    "created_at": "2026-12-17T14:19:42Z",
+    "draft": false,
+    "id": 5888431854,
+    "issue_type": null,
+    "labels": [],
+    "number": 2130,
+    "pull_request": {},
+    "state": "closed",
+    "title": "fix(stdlib): return an error when decrypt fails authentication",
+    "updated_at": "2026-12-17T14:38:50Z",
+    "user": {
+      "login": "JinchengCao"
+    }
+  },
+  {
+    "closed_at": null,
+    "created_at": "2026-12-17T17:31:22Z",
+    "draft": true,
+    "id": 5892006797,
+    "issue_type": null,
+    "labels": [],
+    "number": 2131,
+    "pull_request": {},
+    "state": "open",
+    "title": "feat(compiler): add native for loops",
+    "updated_at": "2026-12-17T17:31:23Z",
     "user": {
       "login": "pront"
     }

@@ -1,22 +1,10 @@
 {
-  "collectedAt": "2026-12-11T15:04:03.312100+00:00",
-  "excludedAwaitingAuthorPrs": 24,
+  "collectedAt": "2026-12-17T18:04:24.461409+00:00",
+  "excludedAwaitingAuthorPrs": 25,
   "excludedBotPrs": 0,
-  "excludedDrafts": 19,
+  "excludedDrafts": 18,
   "openPrs": 50,
   "prs": [
-    {
-      "createdAt": "2026-10-31T17:17:21+00:00",
-      "number": 2032,
-      "title": "perf(compiler): cache structurally-constant object literals",
-      "updatedAt": "2026-12-11T14:45:02+00:00"
-    },
-    {
-      "createdAt": "2026-11-23T02:24:45+00:00",
-      "number": 2076,
-      "title": "enhancement(stdlib): Optimize `unnest` to avoid redundant clones and map/key churn",
-      "updatedAt": "2026-12-11T14:36:54+00:00"
-    },
     {
       "createdAt": "2026-11-26T11:12:24+00:00",
       "number": 2088,
@@ -24,20 +12,14 @@
       "updatedAt": "2026-12-04T14:44:46+00:00"
     },
     {
-      "createdAt": "2026-11-29T21:42:48+00:00",
-      "number": 2089,
-      "title": "enhancement(stdlib): use lz4rip for encode_lz4 and decode_lz4",
-      "updatedAt": "2026-11-29T21:46:03+00:00"
-    },
-    {
-      "createdAt": "2026-12-11T14:53:13+00:00",
-      "number": 2119,
-      "title": "docs(stdlib): Clarify unnest behavior for indexed paths",
-      "updatedAt": "2026-12-11T15:02:54+00:00"
+      "createdAt": "2026-12-14T18:37:24+00:00",
+      "number": 2124,
+      "title": "perf(stdlib): skip the copy and per-char loop for plain strings in encode_key_value",
+      "updatedAt": "2026-12-14T18:39:18+00:00"
     }
   ],
   "repository": "vectordotdev/vrl",
-  "reviewedPrs": 2,
+  "reviewedPrs": 5,
   "schemaVersion": 1,
   "unknownPrs": 0
 }
