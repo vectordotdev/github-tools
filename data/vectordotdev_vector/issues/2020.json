@@ -713,6 +713,12 @@
     "issue_type": "Feature",
     "labels": [
       {
+        "color": "8FB5DE",
+        "description": "Anything `aws_s3` sink related",
+        "id": 1963617647073758968,
+        "name": "sink:aws_s3"
+      },
+      {
         "color": "94A3B8",
         "description": "Anything related to Vector's internal tests",
         "id": 5489522564843688803,
@@ -729,12 +735,18 @@
         "description": "Anything related to Vector's sinks",
         "id": 6524463192304363030,
         "name": "domain:sinks"
+      },
+      {
+        "color": "94A3B8",
+        "description": "Anything related to Vector's external, public documentation",
+        "id": 5210716293491119031,
+        "name": "domain:external docs"
       }
     ],
     "number": 1498,
     "state": "open",
     "title": "Officially support `ceph` object storage as possible sink",
-    "updated_at": "2026-02-23T14:32:14Z",
+    "updated_at": "2026-12-16T23:07:14Z",
     "user": {
       "login": null
     }
@@ -1121,7 +1133,7 @@
     "number": 1516,
     "state": "open",
     "title": "AWS authentication for the kafka source and sink",
-    "updated_at": "2026-07-06T10:19:37Z",
+    "updated_at": "2026-12-16T23:07:13Z",
     "user": {
       "login": "binarylogic"
     }
@@ -1536,7 +1548,7 @@
     "number": 1536,
     "state": "open",
     "title": "New `gcp_big_query` sink",
-    "updated_at": "2026-02-23T14:32:16Z",
+    "updated_at": "2026-12-16T23:07:13Z",
     "user": {
       "login": "binarylogic"
     }
@@ -1757,6 +1769,12 @@
       },
       {
         "color": "85BFAF",
+        "description": "Anything `docker_logs` source related",
+        "id": 4263998904825639934,
+        "name": "source:docker_logs"
+      },
+      {
+        "color": "85BFAF",
         "description": "Request or implementation of a new source",
         "id": 2516345231450418203,
         "name": "source:new"
@@ -1765,7 +1783,7 @@
     "number": 1545,
     "state": "open",
     "title": "Add runtime metrics collection to the docker source",
-    "updated_at": "2026-09-09T00:19:21Z",
+    "updated_at": "2026-12-16T23:07:13Z",
     "user": {
       "login": "binarylogic"
     }
@@ -1802,6 +1820,12 @@
       },
       {
         "color": "85BFAF",
+        "description": "Anything `docker_logs` source related",
+        "id": 4263998904825639934,
+        "name": "source:docker_logs"
+      },
+      {
+        "color": "85BFAF",
         "description": "Request or implementation of a new source",
         "id": 2516345231450418203,
         "name": "source:new"
@@ -1810,7 +1834,7 @@
     "number": 1546,
     "state": "open",
     "title": "Collect docker events",
-    "updated_at": "2026-02-23T14:32:19Z",
+    "updated_at": "2026-12-16T23:07:17Z",
     "user": {
       "login": "binarylogic"
     }
@@ -2383,7 +2407,7 @@
     "number": 1572,
     "state": "open",
     "title": "New `socket` transform",
-    "updated_at": "2026-06-12T20:24:52Z",
+    "updated_at": "2026-12-16T23:07:13Z",
     "user": {
       "login": null
     }
@@ -2853,7 +2877,7 @@
     "number": 1593,
     "state": "open",
     "title": "Automatically comment on relevant pull requests and issues when a version is released",
-    "updated_at": "2026-02-21T20:45:02Z",
+    "updated_at": "2026-12-16T23:07:14Z",
     "user": {
       "login": "binarylogic"
     }
@@ -3069,7 +3093,7 @@
     "number": 1602,
     "state": "open",
     "title": "Polish and release `tracing-limit` as its own crate",
-    "updated_at": "2026-02-21T20:45:03Z",
+    "updated_at": "2026-12-16T23:07:16Z",
     "user": {
       "login": "LucioFranco"
     }
@@ -3394,7 +3418,7 @@
     "number": 1615,
     "state": "open",
     "title": "Run tests across different time zones",
-    "updated_at": "2026-02-21T20:45:28Z",
+    "updated_at": "2026-12-16T23:07:12Z",
     "user": {
       "login": "binarylogic"
     }
@@ -3433,7 +3457,7 @@
     "number": 1616,
     "state": "open",
     "title": "Full integration tests with `journalctl`",
-    "updated_at": "2026-02-21T20:45:29Z",
+    "updated_at": "2026-12-16T23:07:12Z",
     "user": {
       "login": "binarylogic"
     }
@@ -3597,7 +3621,7 @@
     "number": 1624,
     "state": "open",
     "title": "New source: IPMI Log input",
-    "updated_at": "2026-02-23T14:32:23Z",
+    "updated_at": "2026-12-16T23:07:12Z",
     "user": {
       "login": "mhf-ir"
     }
@@ -3642,7 +3666,7 @@
     "number": 1625,
     "state": "open",
     "title": "New source: SMART logs",
-    "updated_at": "2026-02-23T14:32:25Z",
+    "updated_at": "2026-12-16T23:07:12Z",
     "user": {
       "login": "mhf-ir"
     }
@@ -4359,6 +4383,12 @@
     "issue_type": "Task",
     "labels": [
       {
+        "color": "D3A6BF",
+        "description": "Anything `debian` platform related",
+        "id": 4144380383188086185,
+        "name": "platform:debian"
+      },
+      {
         "color": "D7B38E",
         "description": "This feature is nice to have. It is low priority.",
         "id": 1298089048407485492,
@@ -4386,7 +4416,7 @@
     "number": 1658,
     "state": "open",
     "title": "Generate & distribute man pages",
-    "updated_at": "2026-02-21T20:45:30Z",
+    "updated_at": "2026-12-16T23:04:49Z",
     "user": {
       "login": "Hoverbear"
     }
@@ -4744,7 +4774,7 @@
     "number": 1672,
     "state": "open",
     "title": "Ability to store sub-second precision in ClickHouse",
-    "updated_at": "2026-06-01T20:51:28Z",
+    "updated_at": "2026-12-16T23:04:48Z",
     "user": {
       "login": "binarylogic"
     }
@@ -4822,6 +4852,12 @@
         "name": "sink:datadog_metrics"
       },
       {
+        "color": "94A3B8",
+        "description": "Anything related to Vector's sinks",
+        "id": 6524463192304363030,
+        "name": "domain:sinks"
+      },
+      {
         "color": "8FB5DE",
         "description": "Anything `aws_kinesis_firehose` sink related",
         "id": 7242721237715356211,
@@ -4834,6 +4870,12 @@
         "name": "meta:feedback"
       },
       {
+        "color": "8DC2CF",
+        "description": "Anything `aws` service provider related",
+        "id": 7964646415162525070,
+        "name": "provider:aws"
+      },
+      {
         "color": "8FB5DE",
         "description": "Anything `splunk_hec_metrics` sink related",
         "id": 2729017698418463843,
@@ -4843,7 +4885,7 @@
     "number": 1673,
     "state": "open",
     "title": "Allow headers to be set for all HTTP based sinks",
-    "updated_at": "2026-06-12T20:24:51Z",
+    "updated_at": "2026-12-16T23:04:52Z",
     "user": {
       "login": "binarylogic"
     }
@@ -4870,7 +4912,7 @@
     "number": 1674,
     "state": "open",
     "title": "Make Vector builds fully reproducible",
-    "updated_at": "2026-02-21T20:45:32Z",
+    "updated_at": "2026-12-16T23:04:51Z",
     "user": {
       "login": null
     }
@@ -5196,7 +5238,7 @@
     "number": 1687,
     "state": "open",
     "title": "Make `vector generate` output documentation",
-    "updated_at": "2026-06-01T20:51:38Z",
+    "updated_at": "2026-12-16T23:04:47Z",
     "user": {
       "login": "Hoverbear"
     }
@@ -5334,7 +5376,7 @@
     "number": 1692,
     "state": "open",
     "title": "Fallback values for templated fields",
-    "updated_at": "2026-06-01T20:51:41Z",
+    "updated_at": "2026-12-16T23:04:47Z",
     "user": {
       "login": "lukesteensen"
     }
@@ -5406,7 +5448,7 @@
     "number": 1694,
     "state": "open",
     "title": "Interpolate tags in the AWS S3 sink",
-    "updated_at": "2026-06-12T20:24:50Z",
+    "updated_at": "2026-12-16T23:04:48Z",
     "user": {
       "login": "bruceg"
     }
@@ -6035,7 +6077,7 @@
     "number": 1719,
     "state": "open",
     "title": "Merge partial events at `journald` source",
-    "updated_at": "2026-06-01T20:51:53Z",
+    "updated_at": "2026-12-16T23:04:47Z",
     "user": {
       "login": "MOZGIII"
     }
@@ -6505,7 +6547,7 @@
     "number": 1738,
     "state": "open",
     "title": "Target a different default config location on Windows",
-    "updated_at": "2026-06-01T20:51:57Z",
+    "updated_at": "2026-12-16T23:04:48Z",
     "user": {
       "login": "Jeffail"
     }
@@ -6661,7 +6703,7 @@
     "number": 1743,
     "state": "open",
     "title": "Time formats in sinks should be derived from events",
-    "updated_at": "2026-06-01T20:52:02Z",
+    "updated_at": "2026-12-16T23:04:48Z",
     "user": {
       "login": "anton-ryzhov"
     }
@@ -7496,7 +7538,7 @@
     "number": 1782,
     "state": "open",
     "title": "New `wasabi` sink",
-    "updated_at": "2026-02-23T14:32:26Z",
+    "updated_at": "2026-12-16T23:04:49Z",
     "user": {
       "login": "zsherman"
     }
@@ -7829,7 +7871,7 @@
     "number": 1797,
     "state": "open",
     "title": "Compress release Vector binaries with UPX",
-    "updated_at": "2026-02-21T20:45:34Z",
+    "updated_at": "2026-12-16T23:04:50Z",
     "user": {
       "login": null
     }
@@ -7914,6 +7956,12 @@
     "labels": [
       {
         "color": "94A3B8",
+        "description": "Anything related to Vector's dependencies, including build, test and CI tool versions",
+        "id": 7735142015044067771,
+        "name": "domain:deps"
+      },
+      {
+        "color": "94A3B8",
         "description": "Anything related to Vector's CI environment",
         "id": 6526936644602743638,
         "name": "domain:ci"
@@ -7928,7 +7976,7 @@
     "number": 1801,
     "state": "open",
     "title": "Publish source tarballs containing vendored dependencies",
-    "updated_at": "2026-02-21T20:45:35Z",
+    "updated_at": "2026-12-16T23:04:49Z",
     "user": {
       "login": null
     }
@@ -8304,7 +8352,7 @@
     "number": 1815,
     "state": "open",
     "title": "Support reloading when global options change ",
-    "updated_at": "2026-06-12T20:24:49Z",
+    "updated_at": "2026-12-16T23:04:47Z",
     "user": {
       "login": "ktff"
     }
@@ -8476,12 +8524,18 @@
         "description": "Anything `docker` platform related",
         "id": 7462033205188313656,
         "name": "platform:docker"
+      },
+      {
+        "color": "85BFAF",
+        "description": "Anything `docker_logs` source related",
+        "id": 4263998904825639934,
+        "name": "source:docker_logs"
       }
     ],
     "number": 1823,
     "state": "open",
     "title": "Update `docker` source to use `docker_namespace` from `log_schema`",
-    "updated_at": "2026-02-21T20:45:36Z",
+    "updated_at": "2026-12-16T23:04:48Z",
     "user": {
       "login": "LucioFranco"
     }
@@ -9555,7 +9609,7 @@
     "number": 1876,
     "state": "open",
     "title": "Ensure that container images used for Docker integration tests have minimal supported version",
-    "updated_at": "2026-02-21T20:45:38Z",
+    "updated_at": "2026-12-16T23:04:47Z",
     "user": {
       "login": null
     }
@@ -10065,7 +10119,7 @@
     "number": 1897,
     "state": "open",
     "title": "Default `file.multiline.mode` to `halt_before`",
-    "updated_at": "2026-06-01T20:52:50Z",
+    "updated_at": "2026-12-16T23:04:47Z",
     "user": {
       "login": "binarylogic"
     }
@@ -10485,7 +10539,7 @@
     "number": 1919,
     "state": "open",
     "title": "Add source/sink metadata logs produced by `rdkafka`",
-    "updated_at": "2026-02-21T19:33:44Z",
+    "updated_at": "2026-12-16T23:02:24Z",
     "user": {
       "login": null
     }
@@ -10774,7 +10828,7 @@
     "number": 1930,
     "state": "open",
     "title": "Add fuzz and/or model based tests for nested path parser",
-    "updated_at": "2026-02-21T20:45:39Z",
+    "updated_at": "2026-12-16T23:02:25Z",
     "user": {
       "login": null
     }
@@ -10793,6 +10847,12 @@
       },
       {
         "color": "94A3B8",
+        "description": "Anything related to Vector's dependencies, including build, test and CI tool versions",
+        "id": 7735142015044067771,
+        "name": "domain:deps"
+      },
+      {
+        "color": "94A3B8",
         "description": "Anything related to Vector's performance",
         "id": 7501419672228520413,
         "name": "domain:performance"
@@ -10802,12 +10862,18 @@
         "description": "Anything related to Vector's codecs (encoding/decoding)",
         "id": 24217296173635418,
         "name": "domain:codecs"
+      },
+      {
+        "color": "A5B4E3",
+        "description": "Anything related to Vector's JSON encoding/decoding",
+        "id": 1759373018116436666,
+        "name": "codec:json"
       }
     ],
     "number": 1931,
     "state": "open",
     "title": "Benchmark `simd_json` versus `serde_json` for encoding",
-    "updated_at": "2026-06-12T20:24:48Z",
+    "updated_at": "2026-12-16T23:02:24Z",
     "user": {
       "login": "LucioFranco"
     }
@@ -11093,7 +11159,7 @@
     "number": 1942,
     "state": "open",
     "title": "Ability to control flow from programmable transforms",
-    "updated_at": "2026-06-01T20:52:56Z",
+    "updated_at": "2026-12-16T23:02:25Z",
     "user": {
       "login": "binarylogic"
     }
@@ -11142,7 +11208,7 @@
     "number": 1944,
     "state": "open",
     "title": "Tremor sink",
-    "updated_at": "2026-02-23T14:32:28Z",
+    "updated_at": "2026-12-16T23:02:24Z",
     "user": {
       "login": "Licenser"
     }
@@ -11218,12 +11284,24 @@
         "description": "Needs review & approval before work can begin.",
         "id": 389285363867189610,
         "name": "needs:approval"
+      },
+      {
+        "color": "85BFAF",
+        "description": "Anything `kubernetes_logs` source related",
+        "id": 8380833141092437707,
+        "name": "source:kubernetes_logs"
+      },
+      {
+        "color": "D3A6BF",
+        "description": "Anything `kubernetes` platform related",
+        "id": 5891925229468674031,
+        "name": "platform:kubernetes"
       }
     ],
     "number": 1948,
     "state": "open",
     "title": "Add unique path fingeprinting strategy",
-    "updated_at": "2026-06-01T20:52:58Z",
+    "updated_at": "2026-12-16T23:02:28Z",
     "user": {
       "login": "ktff"
     }
@@ -11634,7 +11712,7 @@
     "number": 1966,
     "state": "open",
     "title": "Expand `vector generate` pipeline syntax to accept arguments",
-    "updated_at": "2026-06-01T20:53:01Z",
+    "updated_at": "2026-12-16T23:02:25Z",
     "user": {
       "login": "binarylogic"
     }
@@ -12953,7 +13031,7 @@
     "number": 2017,
     "state": "open",
     "title": "Auth between Vectors",
-    "updated_at": "2026-06-01T20:53:16Z",
+    "updated_at": "2026-12-16T23:02:26Z",
     "user": {
       "login": "afoninsky"
     }
@@ -13334,7 +13412,7 @@
     "number": 2031,
     "state": "open",
     "title": "Save tag_cardinality_limit cache to disk before shutdown",
-    "updated_at": "2026-06-01T20:53:24Z",
+    "updated_at": "2026-12-16T23:02:25Z",
     "user": {
       "login": "binarylogic"
     }
@@ -13367,7 +13445,7 @@
     "number": 2032,
     "state": "open",
     "title": "Support multiple targets with load balancing for all HTTP-based sinks",
-    "updated_at": "2026-06-01T20:53:26Z",
+    "updated_at": "2026-12-16T23:02:26Z",
     "user": {
       "login": null
     }
@@ -13637,7 +13715,7 @@
     "number": 2042,
     "state": "open",
     "title": "Add `connect` mode to the `socket` source",
-    "updated_at": "2026-06-12T20:24:47Z",
+    "updated_at": "2026-12-16T23:02:24Z",
     "user": {
       "login": null
     }
@@ -13766,6 +13844,12 @@
         "name": "domain:networking"
       },
       {
+        "color": "94A3B8",
+        "description": "Anything related to Vector's sources",
+        "id": 2021938762883471635,
+        "name": "domain:sources"
+      },
+      {
         "color": "BDC3CD",
         "description": "Anything related to customer/user feedback.",
         "id": 3034880794230890330,
@@ -13799,7 +13883,7 @@
     "number": 2048,
     "state": "open",
     "title": "Consider limiting the lifetime of incoming socket connections",
-    "updated_at": "2026-06-01T20:53:38Z",
+    "updated_at": "2026-12-16T23:02:27Z",
     "user": {
       "login": "lukesteensen"
     }
@@ -14126,7 +14210,7 @@
     "number": 2063,
     "state": "open",
     "title": "Filters/macros/function for Vector's template syntax",
-    "updated_at": "2026-06-01T20:53:43Z",
+    "updated_at": "2026-12-16T23:02:22Z",
     "user": {
       "login": "binarylogic"
     }
@@ -14207,7 +14291,7 @@
     "number": 2066,
     "state": "open",
     "title": "Improve error when a table is passed for a single key",
-    "updated_at": "2026-06-01T20:53:44Z",
+    "updated_at": "2026-12-16T23:02:24Z",
     "user": {
       "login": "binarylogic"
     }
@@ -16717,7 +16801,7 @@
     "number": 2173,
     "state": "open",
     "title": "Add an option for limiting the included time period to `file` sink",
-    "updated_at": "2026-06-01T20:54:22Z",
+    "updated_at": "2026-12-16T23:02:23Z",
     "user": {
       "login": null
     }
@@ -16756,7 +16840,7 @@
     "number": 2174,
     "state": "open",
     "title": "Add an option for setting maximal flush interval to the `file` sink",
-    "updated_at": "2026-06-01T20:54:23Z",
+    "updated_at": "2026-12-16T23:02:24Z",
     "user": {
       "login": null
     }
@@ -16904,7 +16988,7 @@
     "number": 2182,
     "state": "open",
     "title": "Explore embedded Vector in language specific packages",
-    "updated_at": "2026-02-21T20:45:42Z",
+    "updated_at": "2026-12-16T23:02:24Z",
     "user": {
       "login": "binarylogic"
     }
@@ -17331,12 +17415,24 @@
         "description": "Anything related to Vector's sources",
         "id": 2021938762883471635,
         "name": "domain:sources"
+      },
+      {
+        "color": "85BFAF",
+        "description": "Anything `kubernetes_logs` source related",
+        "id": 8380833141092437707,
+        "name": "source:kubernetes_logs"
+      },
+      {
+        "color": "D3A6BF",
+        "description": "Anything `kubernetes` platform related",
+        "id": 5891925229468674031,
+        "name": "platform:kubernetes"
       }
     ],
     "number": 2199,
     "state": "open",
     "title": "Support `journald` as a Kubernetes log source",
-    "updated_at": "2026-06-12T20:24:45Z",
+    "updated_at": "2026-12-16T22:59:58Z",
     "user": {
       "login": "LucioFranco"
     }
@@ -17991,12 +18087,18 @@
         "description": "Anything related to internal Vector event schemas",
         "id": 4596251544776676826,
         "name": "domain:schemas"
+      },
+      {
+        "color": "B8A5D6",
+        "description": "Request or implementation of a new transform",
+        "id": 7585563506872185314,
+        "name": "transform:new"
       }
     ],
     "number": 2227,
     "state": "open",
     "title": "A schema transform that can build and guarantee consistent types",
-    "updated_at": "2026-10-22T19:55:56Z",
+    "updated_at": "2026-12-16T22:59:58Z",
     "user": {
       "login": "binarylogic"
     }
@@ -18307,6 +18409,12 @@
       },
       {
         "color": "94A3B8",
+        "description": "Anything related to setting up or installing Vector",
+        "id": 5738710469980156706,
+        "name": "domain:setup"
+      },
+      {
+        "color": "94A3B8",
         "description": "Anything related to Vector's external, public documentation",
         "id": 5210716293491119031,
         "name": "domain:external docs"
@@ -18315,7 +18423,7 @@
     "number": 2241,
     "state": "open",
     "title": "Document how to produce release artifacts locally from source",
-    "updated_at": "2026-02-21T20:45:43Z",
+    "updated_at": "2026-12-16T23:00:01Z",
     "user": {
       "login": null
     }
@@ -18710,10 +18818,22 @@
         "name": "needs:approval"
       },
       {
+        "color": "94A3B8",
+        "description": "Anything related to Vector's sources",
+        "id": 2021938762883471635,
+        "name": "domain:sources"
+      },
+      {
         "color": "D7B38E",
         "description": "We should have this feature, but is not required. It is medium priority.",
         "id": 6848739542623159481,
         "name": "have:should"
+      },
+      {
+        "color": "94A3B8",
+        "description": "Anything related to Vector's log events",
+        "id": 1603740098990692642,
+        "name": "domain:logs"
       },
       {
         "color": "94A3B8",
@@ -18725,7 +18845,7 @@
     "number": 2255,
     "state": "open",
     "title": "Automatic timestamp extraction",
-    "updated_at": "2026-02-23T14:32:30Z",
+    "updated_at": "2026-12-16T22:59:58Z",
     "user": {
       "login": "binarylogic"
     }
@@ -18818,7 +18938,7 @@
     "number": 2258,
     "state": "open",
     "title": "New `warp10` sink",
-    "updated_at": "2026-06-12T20:24:44Z",
+    "updated_at": "2026-12-16T22:59:58Z",
     "user": {
       "login": "KannarFr"
     }
@@ -18954,6 +19074,12 @@
     "issue_type": "Enhancement",
     "labels": [
       {
+        "color": "94A3B8",
+        "description": "Anything related to Vector's CLI",
+        "id": 1567260423419290724,
+        "name": "domain:cli"
+      },
+      {
         "color": "BDC3CD",
         "description": "Anything in the idea phase. Needs further discussion and consensus before work can begin.",
         "id": 2532840815751579171,
@@ -18975,7 +19101,7 @@
     "number": 2264,
     "state": "open",
     "title": "Support autocompletion when editing Vector's configs in popular text editors",
-    "updated_at": "2026-06-01T20:54:43Z",
+    "updated_at": "2026-12-16T22:59:58Z",
     "user": {
       "login": null
     }
@@ -19071,6 +19197,12 @@
         "name": "needs:approval"
       },
       {
+        "color": "8DC2CF",
+        "description": "Anything `splunk` service provider related",
+        "id": 7494142469098352203,
+        "name": "provider:splunk"
+      },
+      {
         "color": "D7B38E",
         "description": "We should have this feature, but is not required. It is medium priority.",
         "id": 6848739542623159481,
@@ -19080,7 +19212,7 @@
     "number": 2268,
     "state": "open",
     "title": "Map `source` field in `splunk_hec` sink",
-    "updated_at": "2026-06-01T20:54:46Z",
+    "updated_at": "2026-12-16T22:59:59Z",
     "user": {
       "login": "binarylogic"
     }
@@ -19307,12 +19439,18 @@
         "description": "Anything `gcp` service provider related",
         "id": 5970174565153215818,
         "name": "provider:gcp"
+      },
+      {
+        "color": "94A3B8",
+        "description": "Anything related to authentication/authorization",
+        "id": 3972542105040702966,
+        "name": "domain:auth"
       }
     ],
     "number": 2275,
     "state": "open",
     "title": "Add support in gcp_cloud_storage sink to use signed url to upload files",
-    "updated_at": "2026-06-01T20:54:56Z",
+    "updated_at": "2026-12-16T22:59:59Z",
     "user": {
       "login": "gfrankliu"
     }
@@ -20631,7 +20769,7 @@
     "number": 2339,
     "state": "open",
     "title": "Add support for field path notation in Lua scripts",
-    "updated_at": "2026-06-01T20:55:15Z",
+    "updated_at": "2026-12-16T22:59:58Z",
     "user": {
       "login": null
     }
@@ -21083,12 +21221,18 @@
         "description": "Anything related to Vector's CI environment",
         "id": 6526936644602743638,
         "name": "domain:ci"
+      },
+      {
+        "color": "94A3B8",
+        "description": "Anything related to Vector's external, public documentation",
+        "id": 5210716293491119031,
+        "name": "domain:external docs"
       }
     ],
     "number": 2357,
     "state": "open",
     "title": "Adopt documentation style guide for Vector website",
-    "updated_at": "2026-02-21T20:45:44Z",
+    "updated_at": "2026-12-16T22:59:59Z",
     "user": {
       "login": "binarylogic"
     }
@@ -21227,12 +21371,18 @@
         "description": "Anything `gcp` service provider related",
         "id": 5970174565153215818,
         "name": "provider:gcp"
+      },
+      {
+        "color": "94A3B8",
+        "description": "Anything related to authentication/authorization",
+        "id": 3972542105040702966,
+        "name": "domain:auth"
       }
     ],
     "number": 2361,
     "state": "open",
     "title": "GCP token generation can fail with obscure error message",
-    "updated_at": "2026-02-21T19:35:01Z",
+    "updated_at": "2026-12-16T23:00:00Z",
     "user": {
       "login": "bruceg"
     }
@@ -21830,7 +21980,7 @@
     "number": 2388,
     "state": "open",
     "title": "Add support for file data to generator source",
-    "updated_at": "2026-06-12T20:24:43Z",
+    "updated_at": "2026-12-16T22:59:59Z",
     "user": {
       "login": "bruceg"
     }
@@ -21869,7 +22019,7 @@
     "number": 2389,
     "state": "open",
     "title": "Add support for templated text to generator source",
-    "updated_at": "2026-06-12T20:24:43Z",
+    "updated_at": "2026-12-16T22:59:59Z",
     "user": {
       "login": "bruceg"
     }
@@ -21908,7 +22058,7 @@
     "number": 2390,
     "state": "open",
     "title": "Add support to generator source for non-fixed event intervals",
-    "updated_at": "2026-06-12T20:24:42Z",
+    "updated_at": "2026-12-16T23:00:03Z",
     "user": {
       "login": "bruceg"
     }
@@ -22196,7 +22346,7 @@
     "number": 2401,
     "state": "open",
     "title": "Error when invalid root key is set in `lua` transform",
-    "updated_at": "2026-06-01T20:55:31Z",
+    "updated_at": "2026-12-16T22:59:58Z",
     "user": {
       "login": "binarylogic"
     }
@@ -22789,6 +22939,12 @@
     "issue_type": "Enhancement",
     "labels": [
       {
+        "color": "8FB5DE",
+        "description": "Anything `elasticsearch` sink related",
+        "id": 3276119148680691006,
+        "name": "sink:elasticsearch"
+      },
+      {
         "color": "BDC3CD",
         "description": "Anything in the idea phase. Needs further discussion and consensus before work can begin.",
         "id": 2532840815751579171,
@@ -22828,7 +22984,7 @@
     "number": 2423,
     "state": "open",
     "title": "ECS log schema support",
-    "updated_at": "2026-06-01T20:55:40Z",
+    "updated_at": "2026-12-16T23:00:01Z",
     "user": {
       "login": "raghu999"
     }
@@ -23023,12 +23179,18 @@
         "description": "We should have this feature, but is not required. It is medium priority.",
         "id": 6848739542623159481,
         "name": "have:should"
+      },
+      {
+        "color": "94A3B8",
+        "description": "Anything related to Vector's reliability",
+        "id": 5669051342270066101,
+        "name": "domain:reliability"
       }
     ],
     "number": 2432,
     "state": "open",
     "title": "Possible event loss with write race in `socket` sink",
-    "updated_at": "2026-02-21T19:35:49Z",
+    "updated_at": "2026-12-16T22:59:57Z",
     "user": {
       "login": "LucioFranco"
     }
@@ -23100,7 +23262,7 @@
     "number": 2434,
     "state": "open",
     "title": "New `azure_event_hubs` sink",
-    "updated_at": "2026-10-05T08:31:12Z",
+    "updated_at": "2026-12-16T22:57:37Z",
     "user": {
       "login": "binarylogic"
     }
@@ -24417,7 +24579,7 @@
     "number": 2492,
     "state": "open",
     "title": "Enable having octal and hexadecimal escape characters in `toml` config",
-    "updated_at": "2026-06-12T20:24:41Z",
+    "updated_at": "2026-12-16T22:57:35Z",
     "user": {
       "login": "ktff"
     }
@@ -24461,6 +24623,12 @@
     "issue_type": "Enhancement",
     "labels": [
       {
+        "color": "94A3B8",
+        "description": "Anything related to Vector's topology code",
+        "id": 1103341506812725494,
+        "name": "domain:topology"
+      },
+      {
         "color": "BDC3CD",
         "description": "Anything in the idea phase. Needs further discussion and consensus before work can begin.",
         "id": 2532840815751579171,
@@ -24486,6 +24654,12 @@
       },
       {
         "color": "94A3B8",
+        "description": "Anything related to Vector's healthchecks",
+        "id": 247640566794965911,
+        "name": "domain:healthchecks"
+      },
+      {
+        "color": "94A3B8",
         "description": "Anything related to Vector's reliability",
         "id": 5669051342270066101,
         "name": "domain:reliability"
@@ -24494,7 +24668,7 @@
     "number": 2495,
     "state": "open",
     "title": "Add healthchecks for transforms",
-    "updated_at": "2026-06-01T20:55:51Z",
+    "updated_at": "2026-12-16T22:57:36Z",
     "user": {
       "login": "LucioFranco"
     }
@@ -24812,7 +24986,7 @@
     "number": 2508,
     "state": "open",
     "title": "Add IPv6-related options to the `http` sink",
-    "updated_at": "2026-06-01T20:55:54Z",
+    "updated_at": "2026-12-16T22:57:38Z",
     "user": {
       "login": null
     }
@@ -25976,7 +26150,7 @@
     "number": 2561,
     "state": "open",
     "title": "New `signalfx_metrics` sink",
-    "updated_at": "2026-06-12T20:24:40Z",
+    "updated_at": "2026-12-16T22:57:35Z",
     "user": {
       "login": "apestel"
     }
@@ -26977,12 +27151,18 @@
         "description": "Anything related to Vector's metrics events",
         "id": 3968334348399022300,
         "name": "domain:metrics"
+      },
+      {
+        "color": "B8A5D6",
+        "description": "Anything `aggregate` transform related",
+        "id": 2331044872657461066,
+        "name": "transform:aggregate"
       }
     ],
     "number": 2609,
     "state": "open",
     "title": "Support configurable metrics aggregations with percentile/histograms transformation",
-    "updated_at": "2026-02-23T14:32:36Z",
+    "updated_at": "2026-12-16T22:57:38Z",
     "user": {
       "login": "szibis"
     }
@@ -28698,7 +28878,7 @@
     "number": 2681,
     "state": "open",
     "title": "file-source: support incremental read from files with preallocated size",
-    "updated_at": "2026-06-12T20:24:39Z",
+    "updated_at": "2026-12-16T22:57:35Z",
     "user": {
       "login": "dmitryikh"
     }
@@ -29061,7 +29241,7 @@
     "number": 2695,
     "state": "open",
     "title": "New `aws_cloudwatch_logs` source",
-    "updated_at": "2026-02-23T14:32:38Z",
+    "updated_at": "2026-12-16T22:57:37Z",
     "user": {
       "login": "binarylogic"
     }
@@ -29401,7 +29581,7 @@
     "number": 2708,
     "state": "open",
     "title": "Healthcheck/Uptime source",
-    "updated_at": "2026-02-23T14:32:40Z",
+    "updated_at": "2026-12-16T22:57:36Z",
     "user": {
       "login": "lukesteensen"
     }
@@ -30300,6 +30480,12 @@
         "name": "needs:approval"
       },
       {
+        "color": "8DC2CF",
+        "description": "Anything `aws` service provider related",
+        "id": 7964646415162525070,
+        "name": "provider:aws"
+      },
+      {
         "color": "D7B38E",
         "description": "We should have this feature, but is not required. It is medium priority.",
         "id": 6848739542623159481,
@@ -30309,7 +30495,7 @@
     "number": 2746,
     "state": "open",
     "title": "The `aws_cloudwatch_logs` sink rate limits should align with streams, not groups",
-    "updated_at": "2026-06-01T20:56:45Z",
+    "updated_at": "2026-12-16T22:57:35Z",
     "user": {
       "login": "binarylogic"
     }
@@ -31778,7 +31964,7 @@
     "number": 2807,
     "state": "open",
     "title": "Improve partial message detection heuristics at docker source",
-    "updated_at": "2026-06-01T20:56:52Z",
+    "updated_at": "2026-12-16T22:57:35Z",
     "user": {
       "login": "MOZGIII"
     }
@@ -33468,16 +33654,28 @@
         "name": "have:should"
       },
       {
+        "color": "94A3B8",
+        "description": "Anything related to setting up or installing Vector",
+        "id": 5738710469980156706,
+        "name": "domain:setup"
+      },
+      {
         "color": "85BFAF",
         "description": "Anything `heroku_logs` source related",
         "id": 3962069667396443356,
         "name": "source:heroku_logs"
+      },
+      {
+        "color": "94A3B8",
+        "description": "Anything related to deploying Vector",
+        "id": 3216514824952099497,
+        "name": "domain:deployment"
       }
     ],
     "number": 2887,
     "state": "open",
     "title": "Heroku Integration / Heroku Button",
-    "updated_at": "2026-10-16T20:37:28Z",
+    "updated_at": "2026-12-16T22:57:39Z",
     "user": {
       "login": "binarylogic"
     }
@@ -33688,7 +33886,7 @@
     "number": 2894,
     "state": "open",
     "title": "Support for AWS ECS Task Metadata",
-    "updated_at": "2026-02-23T14:32:43Z",
+    "updated_at": "2026-12-16T22:57:36Z",
     "user": {
       "login": "neoeinstein"
     }
@@ -34209,7 +34407,7 @@
     "number": 2914,
     "state": "open",
     "title": "The `socket` source docs do not include the `peer_path` field",
-    "updated_at": "2026-02-21T20:45:45Z",
+    "updated_at": "2026-12-16T22:57:35Z",
     "user": {
       "login": "binarylogic"
     }
@@ -34944,6 +35142,12 @@
         "name": "domain:topology"
       },
       {
+        "color": "C5A7D5",
+        "description": "A code change that does not add user value.",
+        "id": 2473344330675535720,
+        "name": "type:tech debt"
+      },
+      {
         "color": "BDC3CD",
         "description": "Anything that is blocked to the point where it cannot be worked on.",
         "id": 3508736057168924534,
@@ -34953,7 +35157,7 @@
     "number": 2943,
     "state": "open",
     "title": "Move building of transforms and sinks into tasks to a compiler stage",
-    "updated_at": "2026-06-01T20:57:27Z",
+    "updated_at": "2026-12-16T22:57:35Z",
     "user": {
       "login": "lukesteensen"
     }
@@ -35412,6 +35616,12 @@
     "issue_type": "Enhancement",
     "labels": [
       {
+        "color": "94A3B8",
+        "description": "Anything related to Vector's sinks",
+        "id": 6524463192304363030,
+        "name": "domain:sinks"
+      },
+      {
         "color": "D7B38E",
         "description": "This feature is nice to have. It is low priority.",
         "id": 1298089048407485492,
@@ -35427,7 +35637,7 @@
     "number": 2960,
     "state": "open",
     "title": "Add lz4 support to compression option",
-    "updated_at": "2026-06-01T20:57:33Z",
+    "updated_at": "2026-12-16T22:57:37Z",
     "user": {
       "login": "fanatid"
     }
@@ -36294,6 +36504,12 @@
         "name": "domain:releasing"
       },
       {
+        "color": "85BFAF",
+        "description": "Anything `kubernetes_logs` source related",
+        "id": 8380833141092437707,
+        "name": "source:kubernetes_logs"
+      },
+      {
         "color": "D3A6BF",
         "description": "Anything `kubernetes` platform related",
         "id": 5891925229468674031,
@@ -36303,7 +36519,7 @@
     "number": 2997,
     "state": "open",
     "title": "Kubernetes: Windows nodes support",
-    "updated_at": "2026-02-23T14:32:45Z",
+    "updated_at": "2026-12-16T22:57:37Z",
     "user": {
       "login": "MOZGIII"
     }
@@ -36677,15 +36893,33 @@
     "labels": [
       {
         "color": "94A3B8",
+        "description": "Anything related to Vector's supported platforms",
+        "id": 9158268324614743307,
+        "name": "domain:platforms"
+      },
+      {
+        "color": "94A3B8",
         "description": "Anything related to releasing Vector",
         "id": 843604899509384131,
         "name": "domain:releasing"
+      },
+      {
+        "color": "94A3B8",
+        "description": "Anything related to setting up or installing Vector",
+        "id": 5738710469980156706,
+        "name": "domain:setup"
+      },
+      {
+        "color": "94A3B8",
+        "description": "Anything related to Vector's external, public documentation",
+        "id": 5210716293491119031,
+        "name": "domain:external docs"
       }
     ],
     "number": 3014,
     "state": "open",
     "title": "Officially list FreeBSD",
-    "updated_at": "2026-06-12T20:24:38Z",
+    "updated_at": "2026-12-16T22:55:15Z",
     "user": {
       "login": "Hoverbear"
     }
@@ -36771,6 +37005,12 @@
     "issue_type": "Feature",
     "labels": [
       {
+        "color": "94A3B8",
+        "description": "Anything related to configuring Vector",
+        "id": 4606596601252306592,
+        "name": "domain:config"
+      },
+      {
         "color": "E3C785",
         "description": "Needs an RFC before work can begin.",
         "id": 3966424988425531626,
@@ -36792,7 +37032,7 @@
     "number": 3018,
     "state": "open",
     "title": "Managing Vector configuration in Kubernetes environment via CRDs",
-    "updated_at": "2026-02-23T14:32:47Z",
+    "updated_at": "2026-12-16T22:55:16Z",
     "user": {
       "login": "MOZGIII"
     }
@@ -37043,12 +37283,18 @@
         "description": "Anything related to Vector's performance",
         "id": 7501419672228520413,
         "name": "domain:performance"
+      },
+      {
+        "color": "94A3B8",
+        "description": "Anything memory related",
+        "id": 8831865801865022400,
+        "name": "domain:memory"
       }
     ],
     "number": 3027,
     "state": "open",
     "title": "Safeguard `reduce` transform memory use",
-    "updated_at": "2026-07-30T03:20:43Z",
+    "updated_at": "2026-12-16T22:55:14Z",
     "user": {
       "login": "lukesteensen"
     }
@@ -38348,7 +38594,7 @@
     "number": 3077,
     "state": "open",
     "title": "New `aws_cloudtrail_logs` source",
-    "updated_at": "2026-02-23T14:32:48Z",
+    "updated_at": "2026-12-16T22:55:15Z",
     "user": {
       "login": "binarylogic"
     }
@@ -41764,12 +42010,18 @@
         "description": "Anything `kubernetes` platform related",
         "id": 5891925229468674031,
         "name": "platform:kubernetes"
+      },
+      {
+        "color": "94A3B8",
+        "description": "Anything related to deploying Vector",
+        "id": 3216514824952099497,
+        "name": "domain:deployment"
       }
     ],
     "number": 3229,
     "state": "open",
     "title": "Deploy Vector as a system collector in Kubernetes",
-    "updated_at": "2026-06-02T14:36:36Z",
+    "updated_at": "2026-12-16T22:55:17Z",
     "user": {
       "login": "binarylogic"
     }
@@ -42719,7 +42971,7 @@
     "number": 3273,
     "state": "open",
     "title": "Better error message when topology components don't match supported types",
-    "updated_at": "2026-06-02T14:36:55Z",
+    "updated_at": "2026-12-16T22:55:14Z",
     "user": {
       "login": "binarylogic"
     }
@@ -43999,7 +44251,7 @@
     "number": 3332,
     "state": "open",
     "title": "Send timezone of timestamps to Humio",
-    "updated_at": "2026-06-02T14:37:14Z",
+    "updated_at": "2026-12-16T22:55:14Z",
     "user": {
       "login": "jszwedko"
     }
@@ -44018,6 +44270,12 @@
       },
       {
         "color": "94A3B8",
+        "description": "Anything related to Vector's internal data model",
+        "id": 444458867583176237,
+        "name": "domain:data model"
+      },
+      {
+        "color": "94A3B8",
         "description": "Anything related to parsing within Vector",
         "id": 7393695933927345914,
         "name": "domain:parsing"
@@ -44026,7 +44284,7 @@
     "number": 3333,
     "state": "open",
     "title": "Encode timezone of parsed timestamps",
-    "updated_at": "2026-06-02T14:37:17Z",
+    "updated_at": "2026-12-16T22:55:14Z",
     "user": {
       "login": "jszwedko"
     }
@@ -44984,6 +45242,12 @@
         "name": "domain:networking"
       },
       {
+        "color": "94A3B8",
+        "description": "Anything related to Vector's sinks",
+        "id": 6524463192304363030,
+        "name": "domain:sinks"
+      },
+      {
         "color": "D7B38E",
         "description": "We should have this feature, but is not required. It is medium priority.",
         "id": 6848739542623159481,
@@ -44993,7 +45257,7 @@
     "number": 3375,
     "state": "open",
     "title": "Support `unlimited` valud for `request.retry_attempts`",
-    "updated_at": "2026-06-02T14:37:39Z",
+    "updated_at": "2026-12-16T22:55:15Z",
     "user": {
       "login": "binarylogic"
     }
@@ -45026,7 +45290,7 @@
     "number": 3376,
     "state": "open",
     "title": "Consider automatically handling HTTP redirects",
-    "updated_at": "2026-06-02T14:37:41Z",
+    "updated_at": "2026-12-16T22:55:13Z",
     "user": {
       "login": "jszwedko"
     }
@@ -45081,7 +45345,7 @@
     "number": 3378,
     "state": "open",
     "title": "Controlling batch format for HTTP sink",
-    "updated_at": "2026-06-02T14:37:43Z",
+    "updated_at": "2026-12-16T22:55:14Z",
     "user": {
       "login": "jszwedko"
     }
@@ -45188,7 +45452,7 @@
     "number": 3381,
     "state": "open",
     "title": "add support for cassandra sink and source",
-    "updated_at": "2026-02-23T14:32:50Z",
+    "updated_at": "2026-12-16T22:55:14Z",
     "user": {
       "login": "clojurians-org"
     }
@@ -45251,7 +45515,7 @@
     "number": 3382,
     "state": "open",
     "title": "add support for sftp source and sink",
-    "updated_at": "2026-02-23T14:32:52Z",
+    "updated_at": "2026-12-16T22:55:14Z",
     "user": {
       "login": "clojurians-org"
     }
@@ -45290,7 +45554,7 @@
     "number": 3383,
     "state": "open",
     "title": "New `aws_cloudwatch_metrics` source",
-    "updated_at": "2026-06-02T14:37:45Z",
+    "updated_at": "2026-12-16T22:55:13Z",
     "user": {
       "login": "binarylogic"
     }
@@ -46148,7 +46412,7 @@
     "number": 3420,
     "state": "open",
     "title": "Document dev environment specs in CONTRIBUTING.md",
-    "updated_at": "2026-02-21T20:45:51Z",
+    "updated_at": "2026-12-16T22:55:14Z",
     "user": {
       "login": "binarylogic"
     }
@@ -46521,7 +46785,7 @@
     "number": 3435,
     "state": "open",
     "title": "could clickhouse sink support metrics ?",
-    "updated_at": "2026-11-19T01:47:11Z",
+    "updated_at": "2026-12-16T22:55:18Z",
     "user": {
       "login": "thomasdba"
     }
@@ -47078,6 +47342,12 @@
     "issue_type": "Enhancement",
     "labels": [
       {
+        "color": "94A3B8",
+        "description": "Anything related to Vector's CLI",
+        "id": 1567260423419290724,
+        "name": "domain:cli"
+      },
+      {
         "color": "BDC3CD",
         "description": "Anything in the idea phase. Needs further discussion and consensus before work can begin.",
         "id": 2532840815751579171,
@@ -47106,12 +47376,18 @@
         "description": "Anything related to setting up or installing Vector",
         "id": 5738710469980156706,
         "name": "domain:setup"
+      },
+      {
+        "color": "94A3B8",
+        "description": "Anything related to Vector's unit testing feature",
+        "id": 4694064283960431932,
+        "name": "domain:unit tests"
       }
     ],
     "number": 3455,
     "state": "open",
     "title": "Smoke testing Vector pipelines",
-    "updated_at": "2026-06-02T14:39:31Z",
+    "updated_at": "2026-12-16T22:55:19Z",
     "user": {
       "login": "binarylogic"
     }
@@ -47380,7 +47656,7 @@
     "number": 3465,
     "state": "open",
     "title": "feat: Add sink partition time interval support",
-    "updated_at": "2026-06-02T14:39:41Z",
+    "updated_at": "2026-12-16T22:52:52Z",
     "user": {
       "login": "gfrankliu"
     }
@@ -48921,12 +49197,24 @@
         "description": "We should have this feature, but is not required. It is medium priority.",
         "id": 6848739542623159481,
         "name": "have:should"
+      },
+      {
+        "color": "94A3B8",
+        "description": "Anything related to Vector's metrics events",
+        "id": 3968334348399022300,
+        "name": "domain:metrics"
+      },
+      {
+        "color": "85BFAF",
+        "description": "Anything `internal_metrics` source related",
+        "id": 5016304788044877220,
+        "name": "source:internal_metrics"
       }
     ],
     "number": 3530,
     "state": "open",
     "title": "Include resource usage metrics as part of the `internal_metrics` source",
-    "updated_at": "2026-06-02T14:40:40Z",
+    "updated_at": "2026-12-16T22:52:48Z",
     "user": {
       "login": "binarylogic"
     }
@@ -49083,6 +49371,12 @@
     "labels": [
       {
         "color": "94A3B8",
+        "description": "Anything related to Vector's supported platforms",
+        "id": 9158268324614743307,
+        "name": "domain:platforms"
+      },
+      {
+        "color": "94A3B8",
         "description": "Anything related to releasing Vector",
         "id": 843604899509384131,
         "name": "domain:releasing"
@@ -49091,7 +49385,7 @@
     "number": 3537,
     "state": "open",
     "title": "Support cross-compiling for MIPS",
-    "updated_at": "2026-06-02T14:40:42Z",
+    "updated_at": "2026-12-16T22:52:51Z",
     "user": {
       "login": "nazar554"
     }
@@ -49687,6 +49981,12 @@
     "issue_type": "Enhancement",
     "labels": [
       {
+        "color": "94A3B8",
+        "description": "Anything related to configuring Vector",
+        "id": 4606596601252306592,
+        "name": "domain:config"
+      },
+      {
         "color": "E3C785",
         "description": "Needs review & approval before work can begin.",
         "id": 389285363867189610,
@@ -49714,7 +50014,7 @@
     "number": 3563,
     "state": "open",
     "title": "Reduce global scraping interval",
-    "updated_at": "2026-06-02T14:41:03Z",
+    "updated_at": "2026-12-16T22:52:50Z",
     "user": {
       "login": "binarylogic"
     }
@@ -49807,7 +50107,7 @@
     "number": 3567,
     "state": "open",
     "title": "Should vector be maintaining open file handles to `ignore_older` files older than the cutoff?",
-    "updated_at": "2026-09-09T13:21:11Z",
+    "updated_at": "2026-12-16T22:52:49Z",
     "user": {
       "login": "jszwedko"
     }
@@ -49994,7 +50294,7 @@
     "number": 3575,
     "state": "open",
     "title": "Use labels instead of docker image name at docker source for self-exclusion",
-    "updated_at": "2026-02-23T14:32:55Z",
+    "updated_at": "2026-12-16T22:52:49Z",
     "user": {
       "login": "MOZGIII"
     }
@@ -52335,7 +52635,7 @@
     "number": 3675,
     "state": "open",
     "title": "Reliable Event Logging Protocol (RELP) support for syslog source module",
-    "updated_at": "2026-10-08T17:35:41Z",
+    "updated_at": "2026-12-16T22:52:53Z",
     "user": {
       "login": "calvin"
     }
@@ -52429,6 +52729,18 @@
         "name": "needs:approval"
       },
       {
+        "color": "94A3B8",
+        "description": "Anything related to Vector's networking",
+        "id": 7280804221978411925,
+        "name": "domain:networking"
+      },
+      {
+        "color": "94A3B8",
+        "description": "Anything related to Vector's metrics events",
+        "id": 3968334348399022300,
+        "name": "domain:metrics"
+      },
+      {
         "color": "85BFAF",
         "description": "Request or implementation of a new source",
         "id": 2516345231450418203,
@@ -52438,7 +52750,7 @@
     "number": 3679,
     "state": "open",
     "title": "new source: Remote Connections",
-    "updated_at": "2026-06-02T14:41:43Z",
+    "updated_at": "2026-12-16T22:52:48Z",
     "user": {
       "login": "Hoverbear"
     }
@@ -52477,7 +52789,7 @@
     "number": 3680,
     "state": "open",
     "title": "new source: dmesg",
-    "updated_at": "2026-06-12T20:24:37Z",
+    "updated_at": "2026-12-16T22:52:47Z",
     "user": {
       "login": "Hoverbear"
     }
@@ -52521,7 +52833,7 @@
     "number": 3682,
     "state": "open",
     "title": "Add HashiCorp Vault source for monitoring and logs",
-    "updated_at": "2026-06-02T14:41:45Z",
+    "updated_at": "2026-12-16T22:52:50Z",
     "user": {
       "login": "otisg"
     }
@@ -52542,7 +52854,7 @@
     "number": 3683,
     "state": "open",
     "title": "Add HashiCorp Consul source for monitoring and logs",
-    "updated_at": "2026-06-02T14:41:47Z",
+    "updated_at": "2026-12-16T22:52:49Z",
     "user": {
       "login": "otisg"
     }
@@ -53073,16 +53385,28 @@
     "issue_type": "Bug",
     "labels": [
       {
+        "color": "8FB5DE",
+        "description": "Anything `aws_cloudwatch_logs` sink related",
+        "id": 7130733453807572296,
+        "name": "sink:aws_cloudwatch_logs"
+      },
+      {
         "color": "85BFAF",
         "description": "Anything `journald` source related",
         "id": 5703283064965190939,
         "name": "source:journald"
+      },
+      {
+        "color": "8DC2CF",
+        "description": "Anything `aws` service provider related",
+        "id": 7964646415162525070,
+        "name": "provider:aws"
       }
     ],
     "number": 3707,
     "state": "open",
     "title": "Cloudwatch: Value '[]' at 'logEvents' failed to satisfy constraint",
-    "updated_at": "2026-02-21T19:45:04Z",
+    "updated_at": "2026-12-16T22:52:55Z",
     "user": {
       "login": "gtie"
     }
@@ -53735,7 +54059,7 @@
     "number": 3735,
     "state": "open",
     "title": "Add Apache Flink metrics source",
-    "updated_at": "2026-02-23T14:32:59Z",
+    "updated_at": "2026-12-16T22:52:48Z",
     "user": {
       "login": "otisg"
     }
@@ -56073,12 +56397,18 @@
         "description": "Needs an RFC before work can begin.",
         "id": 3966424988425531626,
         "name": "needs:rfc"
+      },
+      {
+        "color": "94A3B8",
+        "description": "Anything memory related",
+        "id": 8831865801865022400,
+        "name": "domain:memory"
       }
     ],
     "number": 3829,
     "state": "open",
     "title": "Better support for large S3 batches",
-    "updated_at": "2026-06-02T14:42:27Z",
+    "updated_at": "2026-12-16T22:52:49Z",
     "user": {
       "login": "lukesteensen"
     }
@@ -56498,12 +56828,18 @@
         "description": "This feature is nice to have. It is low priority.",
         "id": 1298089048407485492,
         "name": "have:nice"
+      },
+      {
+        "color": "85BFAF",
+        "description": "Request or implementation of a new source",
+        "id": 2516345231450418203,
+        "name": "source:new"
       }
     ],
     "number": 3848,
     "state": "open",
     "title": "Support Splunk \"cooked\" data",
-    "updated_at": "2026-06-12T20:24:37Z",
+    "updated_at": "2026-12-16T22:52:54Z",
     "user": {
       "login": "binarylogic"
     }
@@ -56956,12 +57292,24 @@
         "description": "Anything related to security",
         "id": 7500145560451755196,
         "name": "domain:security"
+      },
+      {
+        "color": "94A3B8",
+        "description": "Anything related to Vector's networking",
+        "id": 7280804221978411925,
+        "name": "domain:networking"
+      },
+      {
+        "color": "8FB5DE",
+        "description": "Anything `gcp_cloud_storage` sink related",
+        "id": 4663635422713484343,
+        "name": "sink:gcp_cloud_storage"
       }
     ],
     "number": 3868,
     "state": "open",
     "title": "\"unable to get local issuer certificate\" from within systemd",
-    "updated_at": "2026-02-21T19:43:03Z",
+    "updated_at": "2026-12-16T22:52:51Z",
     "user": {
       "login": "khionu"
     }
@@ -57012,12 +57360,18 @@
         "description": "Anything related to Vector's codecs (encoding/decoding)",
         "id": 24217296173635418,
         "name": "domain:codecs"
+      },
+      {
+        "color": "94A3B8",
+        "description": "Anything related to templating Vector's configuration values",
+        "id": 443926775612715918,
+        "name": "domain:templating"
       }
     ],
     "number": 3870,
     "state": "open",
     "title": "Template encoding",
-    "updated_at": "2026-02-23T14:33:02Z",
+    "updated_at": "2026-12-16T22:52:49Z",
     "user": {
       "login": "jszwedko"
     }
@@ -57108,7 +57462,7 @@
     "number": 3874,
     "state": "open",
     "title": "Support ingesting data from named pipes",
-    "updated_at": "2026-02-23T14:33:04Z",
+    "updated_at": "2026-12-16T22:50:27Z",
     "user": {
       "login": "jszwedko"
     }
@@ -57462,7 +57816,7 @@
     "number": 3887,
     "state": "open",
     "title": "Explore gradient algorithms for automated concurrency control",
-    "updated_at": "2026-02-23T14:33:05Z",
+    "updated_at": "2026-12-16T22:50:28Z",
     "user": {
       "login": "jszwedko"
     }
@@ -58654,7 +59008,7 @@
     "number": 3940,
     "state": "open",
     "title": "New `auth0_logs` source",
-    "updated_at": "2026-02-23T14:33:07Z",
+    "updated_at": "2026-12-16T22:50:26Z",
     "user": {
       "login": "binarylogic"
     }
@@ -61107,7 +61461,7 @@
     "number": 4046,
     "state": "open",
     "title": "Monit source",
-    "updated_at": "2026-02-23T14:33:09Z",
+    "updated_at": "2026-12-16T22:50:25Z",
     "user": {
       "login": "jszwedko"
     }
@@ -62490,12 +62844,18 @@
         "description": "Anything related to Vector's external, public documentation",
         "id": 5210716293491119031,
         "name": "domain:external docs"
+      },
+      {
+        "color": "85BFAF",
+        "description": "Anything `heroku_logs` source related",
+        "id": 3962069667396443356,
+        "name": "source:heroku_logs"
       }
     ],
     "number": 4107,
     "state": "open",
     "title": "docs: Heroku Logplex endpoint is not prominent",
-    "updated_at": "2026-02-21T20:45:46Z",
+    "updated_at": "2026-12-16T22:50:28Z",
     "user": {
       "login": "Hoverbear"
     }
@@ -62550,15 +62910,27 @@
     "labels": [
       {
         "color": "94A3B8",
+        "description": "Anything related to setting up or installing Vector",
+        "id": 5738710469980156706,
+        "name": "domain:setup"
+      },
+      {
+        "color": "94A3B8",
         "description": "Anything related to Vector's external, public documentation",
         "id": 5210716293491119031,
         "name": "domain:external docs"
+      },
+      {
+        "color": "85BFAF",
+        "description": "Anything `docker_logs` source related",
+        "id": 4263998904825639934,
+        "name": "source:docker_logs"
       }
     ],
     "number": 4111,
     "state": "open",
     "title": "Document `docker` source installation",
-    "updated_at": "2026-02-21T20:45:01Z",
+    "updated_at": "2026-12-16T22:50:27Z",
     "user": {
       "login": "binarylogic"
     }
@@ -62681,6 +63053,12 @@
     "issue_type": "Task",
     "labels": [
       {
+        "color": "8FB5DE",
+        "description": "Anything `file` sink related",
+        "id": 3048281295868473663,
+        "name": "sink:file"
+      },
+      {
         "color": "94A3B8",
         "description": "Anything related to Vector's external, public documentation",
         "id": 5210716293491119031,
@@ -62690,7 +63068,7 @@
     "number": 4122,
     "state": "open",
     "title": "Mention `copytruncate` as the preferred strategy to rotating files in the `file` sink",
-    "updated_at": "2026-02-21T20:45:49Z",
+    "updated_at": "2026-12-16T22:50:26Z",
     "user": {
       "login": "binarylogic"
     }
@@ -62877,6 +63255,12 @@
       },
       {
         "color": "94A3B8",
+        "description": "Anything related to Vector's reliability",
+        "id": 5669051342270066101,
+        "name": "domain:reliability"
+      },
+      {
+        "color": "94A3B8",
         "description": "Anything related to Vector's external, public documentation",
         "id": 5210716293491119031,
         "name": "domain:external docs"
@@ -62885,7 +63269,7 @@
     "number": 4131,
     "state": "open",
     "title": "document when a component is stateful, and the implications this entails",
-    "updated_at": "2026-02-21T20:45:53Z",
+    "updated_at": "2026-12-16T22:50:26Z",
     "user": {
       "login": "JeanMertz"
     }
@@ -63053,7 +63437,7 @@
     "number": 4140,
     "state": "open",
     "title": "Include setup section in reference docs",
-    "updated_at": "2026-02-21T20:45:50Z",
+    "updated_at": "2026-12-16T22:50:29Z",
     "user": {
       "login": "binarylogic"
     }
@@ -63086,6 +63470,12 @@
     "issue_type": "Task",
     "labels": [
       {
+        "color": "B8A5D6",
+        "description": "Anything `aws_ec2_metadata` transform related",
+        "id": 770278436624785366,
+        "name": "transform:aws_ec2_metadata"
+      },
+      {
         "color": "94A3B8",
         "description": "Anything related to Vector's external, public documentation",
         "id": 5210716293491119031,
@@ -63095,7 +63485,7 @@
     "number": 4142,
     "state": "open",
     "title": "Add a simple \"how it works\" explanation for the `aws_ec2_metadata` transform",
-    "updated_at": "2026-02-21T20:45:00Z",
+    "updated_at": "2026-12-16T22:50:26Z",
     "user": {
       "login": "binarylogic"
     }
@@ -63108,15 +63498,27 @@
     "labels": [
       {
         "color": "94A3B8",
+        "description": "Anything related to Vector's CLI",
+        "id": 1567260423419290724,
+        "name": "domain:cli"
+      },
+      {
+        "color": "94A3B8",
         "description": "Anything related to Vector's external, public documentation",
         "id": 5210716293491119031,
         "name": "domain:external docs"
+      },
+      {
+        "color": "94A3B8",
+        "description": "Anything related to Vector's unit testing feature",
+        "id": 4694064283960431932,
+        "name": "domain:unit tests"
       }
     ],
     "number": 4143,
     "state": "open",
     "title": "Add `vector generate` and `vector test` snippets to each component's reference page",
-    "updated_at": "2026-02-21T20:45:33Z",
+    "updated_at": "2026-12-16T22:50:27Z",
     "user": {
       "login": "binarylogic"
     }
@@ -63129,6 +63531,18 @@
     "labels": [
       {
         "color": "94A3B8",
+        "description": "Anything related to security",
+        "id": 7500145560451755196,
+        "name": "domain:security"
+      },
+      {
+        "color": "94A3B8",
+        "description": "Anything related to Vector's networking",
+        "id": 7280804221978411925,
+        "name": "domain:networking"
+      },
+      {
+        "color": "94A3B8",
         "description": "Anything related to Vector's external, public documentation",
         "id": 5210716293491119031,
         "name": "domain:external docs"
@@ -63137,7 +63551,7 @@
     "number": 4144,
     "state": "open",
     "title": "Security guide",
-    "updated_at": "2026-02-21T20:45:40Z",
+    "updated_at": "2026-12-16T22:50:25Z",
     "user": {
       "login": "Hoverbear"
     }
@@ -63510,7 +63924,7 @@
     "number": 4162,
     "state": "open",
     "title": "Prometheus remote_read source",
-    "updated_at": "2026-02-23T14:33:11Z",
+    "updated_at": "2026-12-16T22:50:27Z",
     "user": {
       "login": "binarylogic"
     }
@@ -64102,12 +64516,18 @@
         "description": "We should have this feature, but is not required. It is medium priority.",
         "id": 6848739542623159481,
         "name": "have:should"
+      },
+      {
+        "color": "94A3B8",
+        "description": "Anything related to templating Vector's configuration values",
+        "id": 443926775612715918,
+        "name": "domain:templating"
       }
     ],
     "number": 4189,
     "state": "open",
     "title": "Allow token field to be interpolated from event fields for the humio_logs sink",
-    "updated_at": "2026-02-23T14:33:13Z",
+    "updated_at": "2026-12-16T22:50:26Z",
     "user": {
       "login": "oivindoh"
     }
@@ -64669,7 +65089,7 @@
     "number": 4212,
     "state": "open",
     "title": "Add `multiline` support for the `kafka` source",
-    "updated_at": "2026-06-02T14:43:33Z",
+    "updated_at": "2026-12-16T22:48:01Z",
     "user": {
       "login": "binarylogic"
     }
@@ -64724,12 +65144,18 @@
         "description": "Anything `kubernetes` platform related",
         "id": 5891925229468674031,
         "name": "platform:kubernetes"
+      },
+      {
+        "color": "94A3B8",
+        "description": "Anything related to filtering within Vector",
+        "id": 7876615984427447165,
+        "name": "domain:filtering"
       }
     ],
     "number": 4214,
     "state": "open",
     "title": "Allow excluding all logs from `Namespace`s with certain annotation",
-    "updated_at": "2026-06-02T14:43:37Z",
+    "updated_at": "2026-12-16T22:48:02Z",
     "user": {
       "login": "MOZGIII"
     }
@@ -64805,7 +65231,7 @@
     "number": 4217,
     "state": "open",
     "title": "Automatic decoding in the `http` source",
-    "updated_at": "2026-06-02T14:43:39Z",
+    "updated_at": "2026-12-16T22:48:04Z",
     "user": {
       "login": "binarylogic"
     }
@@ -65575,16 +66001,28 @@
         "name": "domain:internal-observability"
       },
       {
+        "color": "94A3B8",
+        "description": "Anything related to Vector's healthchecks",
+        "id": 247640566794965911,
+        "name": "domain:healthchecks"
+      },
+      {
         "color": "0366d6",
         "description": "Larger, user-centric issue that contains multiple sub-issues",
         "id": 2317352064883706706,
         "name": "Epic"
+      },
+      {
+        "color": "94A3B8",
+        "description": "Anything related to Vector's Observability API",
+        "id": 6628510519989428064,
+        "name": "domain:api"
       }
     ],
     "number": 4250,
     "state": "open",
     "title": "`/health` endpoint improvements",
-    "updated_at": "2026-02-23T14:33:15Z",
+    "updated_at": "2026-12-16T22:48:09Z",
     "user": {
       "login": "jszwedko"
     }
@@ -65851,7 +66289,7 @@
     "number": 4261,
     "state": "open",
     "title": "New `azure_event_hubs` source",
-    "updated_at": "2026-02-23T14:33:16Z",
+    "updated_at": "2026-12-16T22:48:05Z",
     "user": {
       "login": "binarylogic"
     }
@@ -65869,6 +66307,12 @@
         "name": "domain:sources"
       },
       {
+        "color": "8DC2CF",
+        "description": "Anything `azure` service provider related",
+        "id": 7368077849538816034,
+        "name": "provider:azure"
+      },
+      {
         "color": "94A3B8",
         "description": "Anything related to Vector's log events",
         "id": 1603740098990692642,
@@ -65884,7 +66328,7 @@
     "number": 4262,
     "state": "open",
     "title": "New `microsoft_office_365_logs` source",
-    "updated_at": "2026-02-23T14:33:18Z",
+    "updated_at": "2026-12-16T22:48:02Z",
     "user": {
       "login": "binarylogic"
     }
@@ -65963,15 +66407,27 @@
       },
       {
         "color": "94A3B8",
+        "description": "Anything related to Vector's codecs (encoding/decoding)",
+        "id": 24217296173635418,
+        "name": "domain:codecs"
+      },
+      {
+        "color": "94A3B8",
         "description": "Anything related to Vector's internal documentation",
         "id": 5699211646743798198,
         "name": "domain:internal docs"
+      },
+      {
+        "color": "94A3B8",
+        "description": "Anything related to enriching Vector's events with context data",
+        "id": 3652560054893020666,
+        "name": "domain:enriching"
       }
     ],
     "number": 4265,
     "state": "open",
     "title": "Clarify source transforming guidelines (decoding and enriching)",
-    "updated_at": "2026-02-21T20:45:54Z",
+    "updated_at": "2026-12-16T22:48:05Z",
     "user": {
       "login": "binarylogic"
     }
@@ -66690,7 +67146,7 @@
     "number": 4299,
     "state": "open",
     "title": "Remove the `sources.docker.partial_event_marker_field` option",
-    "updated_at": "2026-02-21T20:45:55Z",
+    "updated_at": "2026-12-16T22:48:07Z",
     "user": {
       "login": "binarylogic"
     }
@@ -66805,12 +67261,18 @@
         "description": "Anything related to enriching Vector's events with context data",
         "id": 3652560054893020666,
         "name": "domain:enriching"
+      },
+      {
+        "color": "94A3B8",
+        "description": "Anything related to internal Vector event schemas",
+        "id": 4596251544776676826,
+        "name": "domain:schemas"
       }
     ],
     "number": 4304,
     "state": "open",
     "title": "Cleanup `journald` source context fields",
-    "updated_at": "2026-02-23T14:33:19Z",
+    "updated_at": "2026-12-16T22:48:03Z",
     "user": {
       "login": "binarylogic"
     }
@@ -68204,7 +68666,7 @@
     "number": 4365,
     "state": "open",
     "title": "Sink/Source for Snowflake",
-    "updated_at": "2026-02-23T14:33:21Z",
+    "updated_at": "2026-12-16T22:48:02Z",
     "user": {
       "login": "spencergilbert"
     }
@@ -69215,7 +69677,7 @@
     "number": 4411,
     "state": "open",
     "title": "Change `format_number` function to round instead of truncate decimals",
-    "updated_at": "2026-12-14T16:12:41Z",
+    "updated_at": "2026-12-16T22:48:01Z",
     "user": {
       "login": "JeanMertz"
     }
@@ -69582,7 +70044,7 @@
     "number": 4425,
     "state": "open",
     "title": "eBPF transform",
-    "updated_at": "2026-02-23T14:33:24Z",
+    "updated_at": "2026-12-16T22:48:03Z",
     "user": {
       "login": "MOZGIII"
     }
@@ -71694,7 +72156,7 @@
     "number": 4517,
     "state": "open",
     "title": "Document `reverse_dns` remap function and add local caching",
-    "updated_at": "2026-12-14T16:12:40Z",
+    "updated_at": "2026-12-16T22:48:06Z",
     "user": {
       "login": "binarylogic"
     }
@@ -72498,6 +72960,12 @@
     "issue_type": "Task",
     "labels": [
       {
+        "color": "85BFAF",
+        "description": "Anything `socket` source related",
+        "id": 4862344537635261167,
+        "name": "source:socket"
+      },
+      {
         "color": "E3C785",
         "description": "Needs review & approval before work can begin.",
         "id": 389285363867189610,
@@ -72513,7 +72981,7 @@
     "number": 4554,
     "state": "open",
     "title": "Consider reviving the `tcp`, `udp`, and `unix` sources",
-    "updated_at": "2026-02-21T20:45:57Z",
+    "updated_at": "2026-12-16T15:15:20Z",
     "user": {
       "login": "binarylogic"
     }
@@ -72808,7 +73276,7 @@
     "number": 4567,
     "state": "open",
     "title": "SNMP source",
-    "updated_at": "2026-07-31T18:45:00Z",
+    "updated_at": "2026-12-16T22:48:01Z",
     "user": {
       "login": "jszwedko"
     }
@@ -73142,6 +73610,12 @@
     "labels": [
       {
         "color": "94A3B8",
+        "description": "Anything related to Vector's topology code",
+        "id": 1103341506812725494,
+        "name": "domain:topology"
+      },
+      {
+        "color": "94A3B8",
         "description": "Anything related to monitoring/observing Vector",
         "id": 8902634565218545672,
         "name": "domain:internal-observability"
@@ -73156,7 +73630,7 @@
     "number": 4583,
     "state": "open",
     "title": "Topology stats should be deleted when the component is removed",
-    "updated_at": "2026-02-21T19:43:18Z",
+    "updated_at": "2026-12-16T22:48:08Z",
     "user": {
       "login": "leebenson"
     }
@@ -73295,7 +73769,7 @@
     "number": 4589,
     "state": "open",
     "title": "Vector file input on windows not always able to write checkpoint",
-    "updated_at": "2026-02-21T19:43:37Z",
+    "updated_at": "2026-12-16T22:48:01Z",
     "user": {
       "login": "johnkeates"
     }
@@ -73508,7 +73982,7 @@
     "number": 4600,
     "state": "open",
     "title": "Add Elasticsearch Bulk API, HTTP Server Source",
-    "updated_at": "2026-10-16T21:24:41Z",
+    "updated_at": "2026-12-16T22:48:04Z",
     "user": {
       "login": "rwaweber"
     }
@@ -73530,12 +74004,18 @@
         "description": "We must have this feature, it is critical to the project's success. It is high priority.",
         "id": 8861772676776138749,
         "name": "have:must"
+      },
+      {
+        "color": "94A3B8",
+        "description": "Anything related to delivering events within Vector such as end-to-end acknowledgements",
+        "id": 2699209486595006071,
+        "name": "domain:delivery"
       }
     ],
     "number": 4601,
     "state": "open",
     "title": "File sink should not ack the buffer unless it could successfully write the event out",
-    "updated_at": "2026-02-21T19:45:35Z",
+    "updated_at": "2026-12-16T22:45:42Z",
     "user": {
       "login": "jszwedko"
     }
@@ -73557,12 +74037,18 @@
         "description": "We must have this feature, it is critical to the project's success. It is high priority.",
         "id": 8861772676776138749,
         "name": "have:must"
+      },
+      {
+        "color": "94A3B8",
+        "description": "Anything related to delivering events within Vector such as end-to-end acknowledgements",
+        "id": 2699209486595006071,
+        "name": "domain:delivery"
       }
     ],
     "number": 4602,
     "state": "open",
     "title": "Socket sink should only ack when the event could be sent",
-    "updated_at": "2026-02-21T20:26:26Z",
+    "updated_at": "2026-12-16T22:45:43Z",
     "user": {
       "login": "jszwedko"
     }
@@ -74006,6 +74492,12 @@
     "issue_type": "Task",
     "labels": [
       {
+        "color": "94A3B8",
+        "description": "Anything related to Vector's sinks",
+        "id": 6524463192304363030,
+        "name": "domain:sinks"
+      },
+      {
         "color": "D7B38E",
         "description": "This feature is nice to have. It is low priority.",
         "id": 1298089048407485492,
@@ -74021,7 +74513,7 @@
     "number": 4624,
     "state": "open",
     "title": "Healthcheck request audit",
-    "updated_at": "2026-02-21T20:45:58Z",
+    "updated_at": "2026-12-16T22:45:43Z",
     "user": {
       "login": "binarylogic"
     }
@@ -74064,7 +74556,7 @@
     "number": 4626,
     "state": "open",
     "title": "Audit Lua custom aggregations guide",
-    "updated_at": "2026-02-21T20:45:59Z",
+    "updated_at": "2026-12-16T22:45:42Z",
     "user": {
       "login": "binarylogic"
     }
@@ -74376,6 +74868,12 @@
         "name": "domain:metrics"
       },
       {
+        "color": "85BFAF",
+        "description": "Anything `prometheus_scrape` source related",
+        "id": 8167791065221546555,
+        "name": "source:prometheus_scrape"
+      },
+      {
         "color": "8FB5DE",
         "description": "Anything `prometheus_exporter` sink related",
         "id": 5884848275777734183,
@@ -74385,7 +74883,7 @@
     "number": 4642,
     "state": "open",
     "title": "Support URL Encoding and PARAMS for prometheus config",
-    "updated_at": "2026-02-23T14:33:32Z",
+    "updated_at": "2026-12-16T22:45:43Z",
     "user": {
       "login": "raghu999"
     }
@@ -74580,7 +75078,7 @@
     "number": 4650,
     "state": "open",
     "title": "Add integration test for mongos",
-    "updated_at": "2026-02-21T20:46:00Z",
+    "updated_at": "2026-12-16T22:45:38Z",
     "user": {
       "login": "fanatid"
     }
@@ -74797,6 +75295,12 @@
     "labels": [
       {
         "color": "94A3B8",
+        "description": "Anything related to Vector's CLI",
+        "id": 1567260423419290724,
+        "name": "domain:cli"
+      },
+      {
+        "color": "94A3B8",
         "description": "Anything related to monitoring/observing Vector",
         "id": 8902634565218545672,
         "name": "domain:internal-observability"
@@ -74811,7 +75315,7 @@
     "number": 4660,
     "state": "open",
     "title": "enhancement: diagnostics subcommand",
-    "updated_at": "2026-06-02T14:45:27Z",
+    "updated_at": "2026-12-16T22:45:42Z",
     "user": {
       "login": "lukesteensen"
     }
@@ -76043,6 +76547,18 @@
     "issue_type": "Enhancement",
     "labels": [
       {
+        "color": "94A3B8",
+        "description": "Anything related to Vector's sinks",
+        "id": 6524463192304363030,
+        "name": "domain:sinks"
+      },
+      {
+        "color": "94A3B8",
+        "description": "Anything related to compressing data within Vector",
+        "id": 8511893249099327391,
+        "name": "domain:compression"
+      },
+      {
         "color": "8FB5DE",
         "description": "Anything `new_relic` sink related",
         "id": 6859036421233790357,
@@ -76052,7 +76568,7 @@
     "number": 4716,
     "state": "open",
     "title": "Support counting compressed bytes for batching",
-    "updated_at": "2026-10-16T20:20:32Z",
+    "updated_at": "2026-12-16T22:45:42Z",
     "user": {
       "login": "jszwedko"
     }
@@ -76089,12 +76605,18 @@
         "description": "Anything related to Vector's external, public documentation",
         "id": 5210716293491119031,
         "name": "domain:external docs"
+      },
+      {
+        "color": "94A3B8",
+        "description": "Anything related to Vector's internal documentation",
+        "id": 5699211646743798198,
+        "name": "domain:internal docs"
       }
     ],
     "number": 4718,
     "state": "open",
     "title": "Document how to contribute to the docs",
-    "updated_at": "2026-02-21T20:46:01Z",
+    "updated_at": "2026-12-16T22:45:39Z",
     "user": {
       "login": "jszwedko"
     }
@@ -77326,7 +77848,7 @@
     "number": 4774,
     "state": "open",
     "title": "Better handling of timestamp field for sinks",
-    "updated_at": "2026-06-02T14:46:05Z",
+    "updated_at": "2026-12-16T22:45:44Z",
     "user": {
       "login": "jszwedko"
     }
@@ -78721,6 +79243,12 @@
     "labels": [
       {
         "color": "94A3B8",
+        "description": "Anything related to monitoring/observing Vector",
+        "id": 8902634565218545672,
+        "name": "domain:internal-observability"
+      },
+      {
+        "color": "94A3B8",
         "description": "Anything related to administration/operation",
         "id": 3425676901786670952,
         "name": "domain:administration"
@@ -78736,12 +79264,24 @@
         "description": "Anything `kubernetes` platform related",
         "id": 5891925229468674031,
         "name": "platform:kubernetes"
+      },
+      {
+        "color": "D3A6BF",
+        "description": "Anything `helm` platform related",
+        "id": 6067120918177653670,
+        "name": "platform:helm"
+      },
+      {
+        "color": "94A3B8",
+        "description": "Anything related to deploying Vector",
+        "id": 3216514824952099497,
+        "name": "domain:deployment"
       }
     ],
     "number": 4838,
     "state": "open",
     "title": "Prepare a Grafana Dashboard for `internal_metrics` gathered via Prometheus",
-    "updated_at": "2026-02-21T20:46:03Z",
+    "updated_at": "2026-12-16T22:45:44Z",
     "user": {
       "login": "MOZGIII"
     }
@@ -78828,7 +79368,7 @@
     "number": 4842,
     "state": "open",
     "title": "Add support for batch parameter validation",
-    "updated_at": "2026-06-02T14:46:41Z",
+    "updated_at": "2026-12-16T22:45:42Z",
     "user": {
       "login": "bruceg"
     }
@@ -79137,16 +79677,46 @@
     "issue_type": "Enhancement",
     "labels": [
       {
+        "color": "85BFAF",
+        "description": "Anything `file` source related",
+        "id": 3167616327810328810,
+        "name": "source:file"
+      },
+      {
+        "color": "85BFAF",
+        "description": "Anything `socket` source related",
+        "id": 4862344537635261167,
+        "name": "source:socket"
+      },
+      {
+        "color": "85BFAF",
+        "description": "Anything `statsd` source related",
+        "id": 6326138185091387078,
+        "name": "source:statsd"
+      },
+      {
         "color": "D3A6BF",
         "description": "Anything `windows` platform related",
         "id": 8574809679641896918,
         "name": "platform:windows"
+      },
+      {
+        "color": "85BFAF",
+        "description": "Anything `http_server` source related",
+        "id": 4345892752843924220,
+        "name": "source:http_server"
+      },
+      {
+        "color": "85BFAF",
+        "description": "Anything `aws_s3` source related",
+        "id": 7036930517801581248,
+        "name": "source:aws_s3"
       }
     ],
     "number": 4857,
     "state": "open",
     "title": "Handle Windows line endings",
-    "updated_at": "2026-06-02T14:46:43Z",
+    "updated_at": "2026-12-16T22:45:44Z",
     "user": {
       "login": "jszwedko"
     }
@@ -79289,6 +79859,12 @@
         "name": "needs:requirements"
       },
       {
+        "color": "94A3B8",
+        "description": "Anything related to Vector's metrics events",
+        "id": 3968334348399022300,
+        "name": "domain:metrics"
+      },
+      {
         "color": "85BFAF",
         "description": "Anything `prometheus_scrape` source related",
         "id": 8167791065221546555,
@@ -79298,7 +79874,7 @@
     "number": 4863,
     "state": "open",
     "title": "Parse out `namespace`",
-    "updated_at": "2026-06-02T14:46:46Z",
+    "updated_at": "2026-12-16T22:45:43Z",
     "user": {
       "login": "ktff"
     }
@@ -79370,12 +79946,24 @@
         "description": "Anything `kafka` source related",
         "id": 5855082884786344119,
         "name": "source:kafka"
+      },
+      {
+        "color": "D3A6BF",
+        "description": "Anything `windows` platform related",
+        "id": 8574809679641896918,
+        "name": "platform:windows"
+      },
+      {
+        "color": "94A3B8",
+        "description": "Anything related to authentication/authorization",
+        "id": 3972542105040702966,
+        "name": "domain:auth"
       }
     ],
     "number": 4866,
     "state": "open",
     "title": "Explore Kafka GSSAPI on Windows",
-    "updated_at": "2026-06-02T14:46:50Z",
+    "updated_at": "2026-12-16T22:45:40Z",
     "user": {
       "login": "Hoverbear"
     }
@@ -79578,12 +80166,18 @@
         "description": "Anything `gcp` service provider related",
         "id": 5970174565153215818,
         "name": "provider:gcp"
+      },
+      {
+        "color": "94A3B8",
+        "description": "Anything related to authentication/authorization",
+        "id": 3972542105040702966,
+        "name": "domain:auth"
       }
     ],
     "number": 4874,
     "state": "open",
     "title": "Add warning if cannot read from credentials_path in gcp_pubsub",
-    "updated_at": "2026-06-02T14:47:00Z",
+    "updated_at": "2026-12-16T22:45:43Z",
     "user": {
       "login": "rpaaron"
     }
@@ -80381,6 +80975,12 @@
     "issue_type": "Enhancement",
     "labels": [
       {
+        "color": "94A3B8",
+        "description": "Anything related to compressing data within Vector",
+        "id": 8511893249099327391,
+        "name": "domain:compression"
+      },
+      {
         "color": "85BFAF",
         "description": "Anything `aws_s3` source related",
         "id": 7036930517801581248,
@@ -80390,7 +80990,7 @@
     "number": 4909,
     "state": "open",
     "title": "Handle additional compression formats for the `aws_s3` source",
-    "updated_at": "2026-06-02T14:47:19Z",
+    "updated_at": "2026-12-16T22:45:40Z",
     "user": {
       "login": "jszwedko"
     }
@@ -80402,6 +81002,12 @@
     "issue_type": "Enhancement",
     "labels": [
       {
+        "color": "8DC2CF",
+        "description": "Anything `aws` service provider related",
+        "id": 7964646415162525070,
+        "name": "provider:aws"
+      },
+      {
         "color": "85BFAF",
         "description": "Anything `aws_s3` source related",
         "id": 7036930517801581248,
@@ -80411,7 +81017,7 @@
     "number": 4910,
     "state": "open",
     "title": "Refresh SQS message visibility timeout for `aws_s3` source",
-    "updated_at": "2026-06-02T14:47:21Z",
+    "updated_at": "2026-12-16T22:43:20Z",
     "user": {
       "login": "jszwedko"
     }
@@ -80660,12 +81266,24 @@
         "description": "Anything `windows` platform related",
         "id": 8574809679641896918,
         "name": "platform:windows"
+      },
+      {
+        "color": "94A3B8",
+        "description": "Anything related to Vector's supported platforms",
+        "id": 9158268324614743307,
+        "name": "domain:platforms"
+      },
+      {
+        "color": "94A3B8",
+        "description": "Anything related to releasing Vector",
+        "id": 843604899509384131,
+        "name": "domain:releasing"
       }
     ],
     "number": 4921,
     "state": "open",
     "title": "Add Win32 compilation to pipeline",
-    "updated_at": "2026-06-02T14:47:26Z",
+    "updated_at": "2026-12-16T22:43:24Z",
     "user": {
       "login": "ruimgoncalves"
     }
@@ -80757,7 +81375,7 @@
     "number": 4923,
     "state": "open",
     "title": "Remap driven input filters for segmenting streams & routing",
-    "updated_at": "2026-02-23T14:33:34Z",
+    "updated_at": "2026-12-16T22:43:18Z",
     "user": {
       "login": "binarylogic"
     }
@@ -80925,6 +81543,12 @@
       },
       {
         "color": "94A3B8",
+        "description": "Anything related to Vector's networking",
+        "id": 7280804221978411925,
+        "name": "domain:networking"
+      },
+      {
+        "color": "94A3B8",
         "description": "Anything related to Vector's sinks",
         "id": 6524463192304363030,
         "name": "domain:sinks"
@@ -80933,7 +81557,7 @@
     "number": 4933,
     "state": "open",
     "title": "vector and tcp sink are unable to recover from killed tcp session, try to tcp retransmit forever",
-    "updated_at": "2026-07-16T19:10:36Z",
+    "updated_at": "2026-12-16T22:43:18Z",
     "user": {
       "login": "user318"
     }
@@ -81371,11 +81995,24 @@
     "created_at": "2020-11-10T21:23:21Z",
     "id": 740252248,
     "issue_type": "Enhancement",
-    "labels": [],
+    "labels": [
+      {
+        "color": "94A3B8",
+        "description": "Anything related to parsing within Vector",
+        "id": 7393695933927345914,
+        "name": "domain:parsing"
+      },
+      {
+        "color": "A5B4E3",
+        "description": "Anything related to Vector's JSON encoding/decoding",
+        "id": 1759373018116436666,
+        "name": "codec:json"
+      }
+    ],
     "number": 4952,
     "state": "open",
     "title": "Better support multiline JSON event ingestion",
-    "updated_at": "2026-06-02T14:47:53Z",
+    "updated_at": "2026-12-16T15:15:22Z",
     "user": {
       "login": "jszwedko"
     }
@@ -81471,6 +82108,12 @@
         "name": "domain:networking"
       },
       {
+        "color": "94A3B8",
+        "description": "Anything related to Vector's sources",
+        "id": 2021938762883471635,
+        "name": "domain:sources"
+      },
+      {
         "color": "D7B38E",
         "description": "We should have this feature, but is not required. It is medium priority.",
         "id": 6848739542623159481,
@@ -81480,7 +82123,7 @@
     "number": 4957,
     "state": "open",
     "title": "Add options for TCP keepalive: interval and retries",
-    "updated_at": "2026-06-02T14:47:55Z",
+    "updated_at": "2026-12-16T22:43:17Z",
     "user": {
       "login": "pablosichert"
     }
@@ -83130,6 +83773,18 @@
         "name": "sink:http"
       },
       {
+        "color": "94A3B8",
+        "description": "Anything related to monitoring/observing Vector",
+        "id": 8902634565218545672,
+        "name": "domain:internal-observability"
+      },
+      {
+        "color": "94A3B8",
+        "description": "Anything related to Vector's networking",
+        "id": 7280804221978411925,
+        "name": "domain:networking"
+      },
+      {
         "color": "85BFAF",
         "description": "Anything `http_server` source related",
         "id": 4345892752843924220,
@@ -83139,7 +83794,7 @@
     "number": 5024,
     "state": "open",
     "title": "Add a way to log HTTP request and response bodies for debugging purposes",
-    "updated_at": "2026-06-02T14:49:39Z",
+    "updated_at": "2026-12-16T22:43:18Z",
     "user": {
       "login": "jszwedko"
     }
@@ -83492,6 +84147,12 @@
         "name": "needs:requirements"
       },
       {
+        "color": "94A3B8",
+        "description": "Anything related to Vector's metrics events",
+        "id": 3968334348399022300,
+        "name": "domain:metrics"
+      },
+      {
         "color": "85BFAF",
         "description": "Anything `host_metrics` source related",
         "id": 1086792363740752897,
@@ -83501,7 +84162,7 @@
     "number": 5038,
     "state": "open",
     "title": "Extend `host_metrics` with `syscall_total` via EBPF",
-    "updated_at": "2026-06-02T14:49:47Z",
+    "updated_at": "2026-12-16T22:43:19Z",
     "user": {
       "login": "binarylogic"
     }
@@ -83674,6 +84335,12 @@
     "labels": [
       {
         "color": "94A3B8",
+        "description": "Anything related to Vector's CLI",
+        "id": 1567260423419290724,
+        "name": "domain:cli"
+      },
+      {
+        "color": "94A3B8",
         "description": "Anything related to administration/operation",
         "id": 3425676901786670952,
         "name": "domain:administration"
@@ -83689,12 +84356,18 @@
         "description": "Anything related to Vector's Observability API",
         "id": 6628510519989428064,
         "name": "domain:api"
+      },
+      {
+        "color": "D3A6BF",
+        "description": "Anything `helm` platform related",
+        "id": 6067120918177653670,
+        "name": "platform:helm"
       }
     ],
     "number": 5045,
     "state": "open",
     "title": "Provide a simple integration for `vector top` when running at Kubernetes environment",
-    "updated_at": "2026-02-23T14:33:35Z",
+    "updated_at": "2026-12-16T22:43:18Z",
     "user": {
       "login": "MOZGIII"
     }
@@ -84075,7 +84748,7 @@
     "number": 5061,
     "state": "open",
     "title": "Consider adding a \"noop\" transform",
-    "updated_at": "2026-02-23T14:33:37Z",
+    "updated_at": "2026-12-16T22:43:21Z",
     "user": {
       "login": "njam"
     }
@@ -84194,7 +84867,7 @@
     "number": 5067,
     "state": "open",
     "title": "New `cloudflare` source",
-    "updated_at": "2026-02-23T14:33:39Z",
+    "updated_at": "2026-12-16T22:43:16Z",
     "user": {
       "login": "zsherman"
     }
@@ -84371,16 +85044,28 @@
         "name": "have:must"
       },
       {
+        "color": "94A3B8",
+        "description": "Anything related to enriching Vector's events with context data",
+        "id": 3652560054893020666,
+        "name": "domain:enriching"
+      },
+      {
         "color": "D3A6BF",
         "description": "Anything `kubernetes` platform related",
         "id": 5891925229468674031,
         "name": "platform:kubernetes"
+      },
+      {
+        "color": "B8A5D6",
+        "description": "Request or implementation of a new transform",
+        "id": 7585563506872185314,
+        "name": "transform:new"
       }
     ],
     "number": 5077,
     "state": "open",
     "title": "Add `kubernetes_metadata` transform",
-    "updated_at": "2026-02-23T14:33:41Z",
+    "updated_at": "2026-12-16T22:43:17Z",
     "user": {
       "login": "MOZGIII"
     }
@@ -84530,12 +85215,18 @@
         "description": "A code change that does not add user value.",
         "id": 2473344330675535720,
         "name": "type:tech debt"
+      },
+      {
+        "color": "94A3B8",
+        "description": "Anything related to compressing data within Vector",
+        "id": 8511893249099327391,
+        "name": "domain:compression"
       }
     ],
     "number": 5085,
     "state": "open",
     "title": "Unify compression handling for file fingerprints",
-    "updated_at": "2026-06-02T14:50:07Z",
+    "updated_at": "2026-12-16T22:43:25Z",
     "user": {
       "login": "lukesteensen"
     }
@@ -84604,12 +85295,18 @@
         "description": "Anything `file` source related",
         "id": 3167616327810328810,
         "name": "source:file"
+      },
+      {
+        "color": "94A3B8",
+        "description": "Anything related to Vector's performance",
+        "id": 7501419672228520413,
+        "name": "domain:performance"
       }
     ],
     "number": 5089,
     "state": "open",
     "title": "Move file discovery to separate task",
-    "updated_at": "2026-06-02T14:50:11Z",
+    "updated_at": "2026-12-16T22:43:23Z",
     "user": {
       "login": "lukesteensen"
     }
@@ -84671,7 +85368,7 @@
     "number": 5091,
     "state": "open",
     "title": "Separate file discovery and checkpoint persistence intervals",
-    "updated_at": "2026-06-02T14:50:13Z",
+    "updated_at": "2026-12-16T22:43:17Z",
     "user": {
       "login": "lukesteensen"
     }
@@ -84970,7 +85667,7 @@
     "number": 5102,
     "state": "open",
     "title": "Allow setting max total size for all disk buffers instead of per-sink",
-    "updated_at": "2026-06-02T14:50:25Z",
+    "updated_at": "2026-12-16T22:43:17Z",
     "user": {
       "login": "lukesteensen"
     }
@@ -84996,6 +85693,18 @@
     "issue_type": "Enhancement",
     "labels": [
       {
+        "color": "D3A6BF",
+        "description": "Anything `rpm` platform related",
+        "id": 6620454305878207523,
+        "name": "platform:rpm"
+      },
+      {
+        "color": "D3A6BF",
+        "description": "Anything `debian` platform related",
+        "id": 4144380383188086185,
+        "name": "platform:debian"
+      },
+      {
         "color": "94A3B8",
         "description": "Anything related to setting up or installing Vector",
         "id": 5738710469980156706,
@@ -85005,7 +85714,7 @@
     "number": 5104,
     "state": "open",
     "title": "Package installations should not override existing Vector configs",
-    "updated_at": "2026-06-02T14:50:27Z",
+    "updated_at": "2026-12-16T22:43:18Z",
     "user": {
       "login": "binarylogic"
     }
@@ -85388,7 +86097,7 @@
     "number": 5121,
     "state": "open",
     "title": "file source: Publish as an independent crate",
-    "updated_at": "2026-02-23T14:33:42Z",
+    "updated_at": "2026-12-16T22:43:22Z",
     "user": {
       "login": "Hoverbear"
     }
@@ -85575,12 +86284,18 @@
         "description": "Anything related to Vector's dependencies, including build, test and CI tool versions",
         "id": 7735142015044067771,
         "name": "domain:deps"
+      },
+      {
+        "color": "94A3B8",
+        "description": "Anything related to Vector's CI environment",
+        "id": 6526936644602743638,
+        "name": "domain:ci"
       }
     ],
     "number": 5129,
     "state": "open",
     "title": "Audit dependency licenses",
-    "updated_at": "2026-02-21T20:46:04Z",
+    "updated_at": "2026-12-16T22:40:58Z",
     "user": {
       "login": "jszwedko"
     }
@@ -85844,7 +86559,7 @@
     "number": 5142,
     "state": "open",
     "title": "Time with `internal_metrics` source in shutdown tests",
-    "updated_at": "2026-02-21T20:46:05Z",
+    "updated_at": "2026-12-16T22:40:59Z",
     "user": {
       "login": "ktff"
     }
@@ -86793,7 +87508,7 @@
     "number": 5187,
     "state": "open",
     "title": "Default the `reduce` transform's `group_by` option to `\"source\"`",
-    "updated_at": "2026-06-02T14:50:55Z",
+    "updated_at": "2026-12-16T22:40:54Z",
     "user": {
       "login": "binarylogic"
     }
@@ -87088,7 +87803,7 @@
     "number": 5200,
     "state": "open",
     "title": "Consider adding a source that can capture and analyze network traffic",
-    "updated_at": "2026-02-23T14:33:44Z",
+    "updated_at": "2026-12-16T22:40:54Z",
     "user": {
       "login": "jszwedko"
     }
@@ -87236,12 +87951,18 @@
         "description": "Anything `aws_cloudwatch_metrics` sink related",
         "id": 4295137245507014621,
         "name": "sink:aws_cloudwatch_metrics"
+      },
+      {
+        "color": "8DC2CF",
+        "description": "Anything `aws` service provider related",
+        "id": 7964646415162525070,
+        "name": "provider:aws"
       }
     ],
     "number": 5207,
     "state": "open",
     "title": "Filter out metric tags with no value before sending to CloudWatch",
-    "updated_at": "2026-02-21T19:49:31Z",
+    "updated_at": "2026-12-16T22:40:55Z",
     "user": {
       "login": "jszwedko"
     }
@@ -87801,7 +88522,7 @@
     "number": 5235,
     "state": "open",
     "title": "Tutorial on clickhouse failed",
-    "updated_at": "2026-02-21T19:49:16Z",
+    "updated_at": "2026-12-16T22:40:55Z",
     "user": {
       "login": "brad-freeman"
     }
@@ -87855,7 +88576,7 @@
     "number": 5237,
     "state": "open",
     "title": "Document new Windows service support",
-    "updated_at": "2026-02-21T20:46:07Z",
+    "updated_at": "2026-12-16T22:40:54Z",
     "user": {
       "login": "binarylogic"
     }
@@ -88175,12 +88896,18 @@
         "description": "Anything related to processing Vector's events (parsing, merging, reducing, etc.)",
         "id": 4054706422741175334,
         "name": "domain:processing"
+      },
+      {
+        "color": "B8A5D6",
+        "description": "Request or implementation of a new transform",
+        "id": 7585563506872185314,
+        "name": "transform:new"
       }
     ],
     "number": 5251,
     "state": "open",
     "title": "New `merge_multiline` transform (macro)",
-    "updated_at": "2026-02-23T14:33:46Z",
+    "updated_at": "2026-12-16T22:40:55Z",
     "user": {
       "login": "binarylogic"
     }
@@ -88313,12 +89040,24 @@
         "description": "Anything `kubernetes` platform related",
         "id": 5891925229468674031,
         "name": "platform:kubernetes"
+      },
+      {
+        "color": "94A3B8",
+        "description": "Anything related to authentication/authorization",
+        "id": 3972542105040702966,
+        "name": "domain:auth"
+      },
+      {
+        "color": "94A3B8",
+        "description": "Anything related to deploying Vector",
+        "id": 3216514824952099497,
+        "name": "domain:deployment"
       }
     ],
     "number": 5255,
     "state": "open",
     "title": "Allow collecting logs from Kubernetes `Pod`s when deployed on the host rather than in container",
-    "updated_at": "2026-02-23T14:33:47Z",
+    "updated_at": "2026-12-16T22:40:54Z",
     "user": {
       "login": "MOZGIII"
     }
@@ -88330,22 +89069,40 @@
     "issue_type": "Enhancement",
     "labels": [
       {
+        "color": "94A3B8",
+        "description": "Anything related to configuring Vector",
+        "id": 4606596601252306592,
+        "name": "domain:config"
+      },
+      {
         "color": "D7B38E",
         "description": "We must have this feature, it is critical to the project's success. It is high priority.",
         "id": 8861772676776138749,
         "name": "have:must"
       },
       {
+        "color": "85BFAF",
+        "description": "Anything `kubernetes_logs` source related",
+        "id": 8380833141092437707,
+        "name": "source:kubernetes_logs"
+      },
+      {
         "color": "D3A6BF",
         "description": "Anything `kubernetes` platform related",
         "id": 5891925229468674031,
         "name": "platform:kubernetes"
+      },
+      {
+        "color": "94A3B8",
+        "description": "Anything related to authentication/authorization",
+        "id": 3972542105040702966,
+        "name": "domain:auth"
       }
     ],
     "number": 5256,
     "state": "open",
     "title": "Add the ability to configure the Kubernetes cluster access mode",
-    "updated_at": "2026-06-02T14:51:17Z",
+    "updated_at": "2026-12-16T22:40:54Z",
     "user": {
       "login": "MOZGIII"
     }
@@ -88609,12 +89366,18 @@
         "description": "Anything `prometheus_scrape` source related",
         "id": 8167791065221546555,
         "name": "source:prometheus_scrape"
+      },
+      {
+        "color": "85BFAF",
+        "description": "Anything `prometheus_remote_write` source related",
+        "id": 5895372415808984345,
+        "name": "source:prometheus_remote_write"
       }
     ],
     "number": 5268,
     "state": "open",
     "title": "Add support for query parameters to the prometheus remote_write source",
-    "updated_at": "2026-06-02T14:51:21Z",
+    "updated_at": "2026-12-16T22:40:54Z",
     "user": {
       "login": "bruceg"
     }
@@ -88951,12 +89714,18 @@
         "description": "Anything `socket` sink related",
         "id": 7037849134494532782,
         "name": "sink:socket"
+      },
+      {
+        "color": "94A3B8",
+        "description": "Anything related to the shutdown of Vector",
+        "id": 1495359399782800129,
+        "name": "domain:shutdown"
       }
     ],
     "number": 5284,
     "state": "open",
     "title": "`socket` sink hangs when unable to connect",
-    "updated_at": "2026-02-21T19:49:03Z",
+    "updated_at": "2026-12-16T22:40:57Z",
     "user": {
       "login": "ktff"
     }
@@ -89342,12 +90111,30 @@
         "description": "Anything `file` source related",
         "id": 3167616327810328810,
         "name": "source:file"
+      },
+      {
+        "color": "94A3B8",
+        "description": "Anything related to Vector's reliability",
+        "id": 5669051342270066101,
+        "name": "domain:reliability"
+      },
+      {
+        "color": "85BFAF",
+        "description": "Anything `kubernetes_logs` source related",
+        "id": 8380833141092437707,
+        "name": "source:kubernetes_logs"
+      },
+      {
+        "color": "D3A6BF",
+        "description": "Anything `kubernetes` platform related",
+        "id": 5891925229468674031,
+        "name": "platform:kubernetes"
       }
     ],
     "number": 5302,
     "state": "open",
     "title": "Track container log throttling features as log files are inherently unstable to scrape",
-    "updated_at": "2026-02-21T20:46:09Z",
+    "updated_at": "2026-12-16T22:40:55Z",
     "user": {
       "login": "portante"
     }
@@ -89834,7 +90621,7 @@
     "number": 5326,
     "state": "open",
     "title": "New source: lambda runtime logs",
-    "updated_at": "2026-02-23T14:33:49Z",
+    "updated_at": "2026-12-16T22:40:54Z",
     "user": {
       "login": "ctaintor"
     }
@@ -90026,7 +90813,7 @@
     "number": 5335,
     "state": "open",
     "title": "AWS Timestream sink support?",
-    "updated_at": "2026-02-23T14:33:50Z",
+    "updated_at": "2026-12-16T22:40:53Z",
     "user": {
       "login": "123BLiN"
     }
@@ -90076,6 +90863,12 @@
     "labels": [
       {
         "color": "94A3B8",
+        "description": "Anything related to Vector's internal tests",
+        "id": 5489522564843688803,
+        "name": "domain:tests"
+      },
+      {
+        "color": "94A3B8",
         "description": "Anything related to Vector's supported platforms",
         "id": 9158268324614743307,
         "name": "domain:platforms"
@@ -90085,12 +90878,18 @@
         "description": "Anything related to Vector's performance",
         "id": 7501419672228520413,
         "name": "domain:performance"
+      },
+      {
+        "color": "D3A6BF",
+        "description": "Anything `arm` platform related",
+        "id": 3996083420765767120,
+        "name": "platform:arm"
       }
     ],
     "number": 5338,
     "state": "open",
     "title": "Run benchmarks against different architectures",
-    "updated_at": "2026-06-02T14:51:53Z",
+    "updated_at": "2026-12-16T22:40:54Z",
     "user": {
       "login": "jszwedko"
     }
@@ -90348,6 +91147,18 @@
         "name": "domain:tests"
       },
       {
+        "color": "94A3B8",
+        "description": "Anything related to Vector's CI environment",
+        "id": 6526936644602743638,
+        "name": "domain:ci"
+      },
+      {
+        "color": "85BFAF",
+        "description": "Anything `kubernetes_logs` source related",
+        "id": 8380833141092437707,
+        "name": "source:kubernetes_logs"
+      },
+      {
         "color": "D3A6BF",
         "description": "Anything `kubernetes` platform related",
         "id": 5891925229468674031,
@@ -90357,7 +91168,7 @@
     "number": 5349,
     "state": "open",
     "title": "Add gVisor support to the Kubernetes integration (add it to E2E flow at CI)",
-    "updated_at": "2026-02-21T20:46:11Z",
+    "updated_at": "2026-12-16T22:40:56Z",
     "user": {
       "login": "MOZGIII"
     }
@@ -90659,6 +91470,12 @@
     "issue_type": "Task",
     "labels": [
       {
+        "color": "94A3B8",
+        "description": "Anything related to Vector's metrics events",
+        "id": 3968334348399022300,
+        "name": "domain:metrics"
+      },
+      {
         "color": "D3A6BF",
         "description": "Anything `kubernetes` platform related",
         "id": 5891925229468674031,
@@ -90674,7 +91491,7 @@
     "number": 5363,
     "state": "open",
     "title": "Prepare a Grafana Dashboard for `host_metrics` gathered via Prometheus ",
-    "updated_at": "2026-02-21T20:46:12Z",
+    "updated_at": "2026-12-16T22:38:30Z",
     "user": {
       "login": "MOZGIII"
     }
@@ -91376,6 +92193,18 @@
     "labels": [
       {
         "color": "94A3B8",
+        "description": "Anything related to Vector's internal tests",
+        "id": 5489522564843688803,
+        "name": "domain:tests"
+      },
+      {
+        "color": "94A3B8",
+        "description": "Anything related to Vector's CI environment",
+        "id": 6526936644602743638,
+        "name": "domain:ci"
+      },
+      {
+        "color": "94A3B8",
         "description": "Anything related to Vector's performance",
         "id": 7501419672228520413,
         "name": "domain:performance"
@@ -91384,7 +92213,7 @@
     "number": 5392,
     "state": "open",
     "title": "Run benchmarks against musl",
-    "updated_at": "2026-06-02T14:52:26Z",
+    "updated_at": "2026-12-16T22:38:30Z",
     "user": {
       "login": "jszwedko"
     }
@@ -91397,6 +92226,12 @@
     "labels": [
       {
         "color": "94A3B8",
+        "description": "Anything related to Vector's internal tests",
+        "id": 5489522564843688803,
+        "name": "domain:tests"
+      },
+      {
+        "color": "94A3B8",
         "description": "Anything related to Vector's performance",
         "id": 7501419672228520413,
         "name": "domain:performance"
@@ -91405,7 +92240,7 @@
     "number": 5393,
     "state": "open",
     "title": "Run topology benchmarks against different thread counts",
-    "updated_at": "2026-06-02T14:52:28Z",
+    "updated_at": "2026-12-16T22:38:30Z",
     "user": {
       "login": "jszwedko"
     }
@@ -91439,6 +92274,24 @@
     "labels": [
       {
         "color": "94A3B8",
+        "description": "Anything related to Vector's internal tests",
+        "id": 5489522564843688803,
+        "name": "domain:tests"
+      },
+      {
+        "color": "D3A6BF",
+        "description": "Anything `windows` platform related",
+        "id": 8574809679641896918,
+        "name": "platform:windows"
+      },
+      {
+        "color": "D3A6BF",
+        "description": "Anything `macos` platform related",
+        "id": 5073036331243908899,
+        "name": "platform:macos"
+      },
+      {
+        "color": "94A3B8",
         "description": "Anything related to Vector's performance",
         "id": 7501419672228520413,
         "name": "domain:performance"
@@ -91447,7 +92300,7 @@
     "number": 5395,
     "state": "open",
     "title": "Run benchmarks against different operating system families",
-    "updated_at": "2026-06-02T14:52:30Z",
+    "updated_at": "2026-12-16T22:38:30Z",
     "user": {
       "login": "jszwedko"
     }
@@ -92141,7 +92994,7 @@
     "number": 5423,
     "state": "open",
     "title": "Add an osquery source to Vector",
-    "updated_at": "2026-02-23T14:33:52Z",
+    "updated_at": "2026-12-16T22:38:29Z",
     "user": {
       "login": "lucperkins"
     }
@@ -92191,7 +93044,7 @@
     "number": 5425,
     "state": "open",
     "title": "Official Vector Jsonnet library for configuring Vector",
-    "updated_at": "2026-02-23T14:33:53Z",
+    "updated_at": "2026-12-16T22:38:29Z",
     "user": {
       "login": "binarylogic"
     }
@@ -92321,7 +93174,7 @@
     "number": 5430,
     "state": "open",
     "title": "Continious docker image vulnerability scanning",
-    "updated_at": "2026-02-21T20:46:13Z",
+    "updated_at": "2026-12-16T22:38:31Z",
     "user": {
       "login": "MOZGIII"
     }
@@ -92498,6 +93351,12 @@
     "issue_type": "Enhancement",
     "labels": [
       {
+        "color": "94A3B8",
+        "description": "Anything related to Vector's networking",
+        "id": 7280804221978411925,
+        "name": "domain:networking"
+      },
+      {
         "color": "D7B38E",
         "description": "We must have this feature, it is critical to the project's success. It is high priority.",
         "id": 8861772676776138749,
@@ -92513,7 +93372,7 @@
     "number": 5440,
     "state": "open",
     "title": "Support Accept-Encoding in Vector HTTP client",
-    "updated_at": "2026-06-02T14:52:53Z",
+    "updated_at": "2026-12-16T22:38:33Z",
     "user": {
       "login": "fanatid"
     }
@@ -92847,6 +93706,12 @@
     "labels": [
       {
         "color": "94A3B8",
+        "description": "Anything related to Vector's supported platforms",
+        "id": 9158268324614743307,
+        "name": "domain:platforms"
+      },
+      {
+        "color": "94A3B8",
         "description": "Anything related to releasing Vector",
         "id": 843604899509384131,
         "name": "domain:releasing"
@@ -92855,7 +93720,7 @@
     "number": 5456,
     "state": "open",
     "title": "Embedded version/release of Vector",
-    "updated_at": "2026-02-23T14:33:55Z",
+    "updated_at": "2026-12-16T22:38:29Z",
     "user": {
       "login": "binarylogic"
     }
@@ -93131,7 +93996,7 @@
     "number": 5466,
     "state": "open",
     "title": "Confusing `input` output from vector test command",
-    "updated_at": "2026-02-21T19:48:46Z",
+    "updated_at": "2026-12-16T22:38:34Z",
     "user": {
       "login": "jszwedko"
     }
@@ -93158,7 +94023,7 @@
     "number": 5467,
     "state": "open",
     "title": "Adjust disk buffer to new configuration",
-    "updated_at": "2026-06-02T14:53:11Z",
+    "updated_at": "2026-12-16T22:38:29Z",
     "user": {
       "login": "ktff"
     }
@@ -94098,6 +94963,12 @@
         "name": "meta:idea"
       },
       {
+        "color": "94A3B8",
+        "description": "Anything related to Vector's supported platforms",
+        "id": 9158268324614743307,
+        "name": "domain:platforms"
+      },
+      {
         "color": "D3A6BF",
         "description": "Anything `kubernetes` platform related",
         "id": 5891925229468674031,
@@ -94107,7 +94978,7 @@
     "number": 5514,
     "state": "open",
     "title": "Investigate the possibility of Vector integration into the Bottlerocket OS",
-    "updated_at": "2026-02-21T20:46:15Z",
+    "updated_at": "2026-12-16T22:38:30Z",
     "user": {
       "login": "MOZGIII"
     }
@@ -94262,6 +95133,12 @@
         "name": "needs:approval"
       },
       {
+        "color": "94A3B8",
+        "description": "Anything related to Vector's metrics events",
+        "id": 3968334348399022300,
+        "name": "domain:metrics"
+      },
+      {
         "color": "B8A5D6",
         "description": "Anything `remap` transform related",
         "id": 6529458574801774570,
@@ -94271,7 +95148,7 @@
     "number": 5521,
     "state": "open",
     "title": "Allowing Remap to manipulate Metric values",
-    "updated_at": "2026-12-02T19:04:17Z",
+    "updated_at": "2026-12-16T22:38:30Z",
     "user": {
       "login": "StephenWakely"
     }
@@ -96921,12 +97798,18 @@
         "description": "Anything `vector` sink related",
         "id": 8095085639320294242,
         "name": "sink:vector"
+      },
+      {
+        "color": "94A3B8",
+        "description": "Anything related to templating Vector's configuration values",
+        "id": 443926775612715918,
+        "name": "domain:templating"
       }
     ],
     "number": 5649,
     "state": "open",
     "title": "Allow `vector` sink address to be templateable",
-    "updated_at": "2026-06-02T14:54:01Z",
+    "updated_at": "2026-12-16T22:38:29Z",
     "user": {
       "login": "grahamnicholls"
     }
@@ -98516,7 +99399,7 @@
     "number": 5725,
     "state": "open",
     "title": "Remove the `host_tag` option in the `metric_to_log` transform",
-    "updated_at": "2026-06-02T14:54:38Z",
+    "updated_at": "2026-12-16T22:38:32Z",
     "user": {
       "login": "binarylogic"
     }
@@ -98713,7 +99596,7 @@
     "number": 5733,
     "state": "open",
     "title": "`cargo vendor` fails due to `tracing-tower` from git",
-    "updated_at": "2026-02-21T19:48:51Z",
+    "updated_at": "2026-12-16T22:38:29Z",
     "user": {
       "login": "vobloeb"
     }
@@ -98860,6 +99743,12 @@
         "name": "sink:splunk_hec_logs"
       },
       {
+        "color": "94A3B8",
+        "description": "Anything related to adaptive request concurrency",
+        "id": 7919160555057179118,
+        "name": "domain:ARC"
+      },
+      {
         "color": "8FB5DE",
         "description": "Anything `new_relic` sink related",
         "id": 6859036421233790357,
@@ -98875,7 +99764,7 @@
     "number": 5740,
     "state": "open",
     "title": "Audit HTTP sources for `rate_limit_num` defaults",
-    "updated_at": "2026-10-16T21:04:20Z",
+    "updated_at": "2026-12-16T22:38:35Z",
     "user": {
       "login": "jszwedko"
     }
@@ -99045,6 +99934,12 @@
         "name": "domain:tests"
       },
       {
+        "color": "85BFAF",
+        "description": "Anything `kubernetes_logs` source related",
+        "id": 8380833141092437707,
+        "name": "source:kubernetes_logs"
+      },
+      {
         "color": "D3A6BF",
         "description": "Anything `kubernetes` platform related",
         "id": 5891925229468674031,
@@ -99054,7 +99949,7 @@
     "number": 5748,
     "state": "open",
     "title": "Add E2E Tests for alternatives to `in_cluster` configuration in kubernetes_logs",
-    "updated_at": "2026-02-21T20:46:16Z",
+    "updated_at": "2026-12-16T22:36:07Z",
     "user": {
       "login": "eeyun"
     }

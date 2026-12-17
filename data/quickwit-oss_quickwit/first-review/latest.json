@@ -1,9 +1,9 @@
 {
-  "collectedAt": "2026-12-11T15:04:40.282054+00:00",
+  "collectedAt": "2026-12-17T18:08:42.917149+00:00",
   "excludedAwaitingAuthorPrs": 0,
   "excludedBotPrs": 6,
-  "excludedDrafts": 48,
-  "openPrs": 198,
+  "excludedDrafts": 51,
+  "openPrs": 202,
   "prs": [
     {
       "createdAt": "2023-06-19T08:44:17+00:00",
@@ -174,12 +174,6 @@
       "updatedAt": "2026-10-22T22:49:25+00:00"
     },
     {
-      "createdAt": "2026-08-06T14:33:48+00:00",
-      "number": 6666,
-      "title": "fix: sovereign Azure storage token scopes for managed identity",
-      "updatedAt": "2026-11-04T18:12:40+00:00"
-    },
-    {
       "createdAt": "2026-08-25T13:45:02+00:00",
       "number": 6720,
       "title": "Take into account key size for MemorySizedCache",
@@ -285,7 +279,7 @@
       "createdAt": "2026-09-28T16:42:31+00:00",
       "number": 6831,
       "title": "Make resource_attributes and span_status fast fields in otel-traces index",
-      "updatedAt": "2026-10-22T22:45:58+00:00"
+      "updatedAt": "2026-12-15T13:34:00+00:00"
     },
     {
       "createdAt": "2026-09-29T11:59:19+00:00",
@@ -345,7 +339,7 @@
       "createdAt": "2026-10-17T19:46:49+00:00",
       "number": 6909,
       "title": "feat: metastore recovery cli",
-      "updatedAt": "2026-12-11T14:59:58+00:00"
+      "updatedAt": "2026-12-11T15:08:33+00:00"
     },
     {
       "createdAt": "2026-10-20T10:44:40+00:00",
@@ -387,7 +381,7 @@
       "createdAt": "2026-11-16T13:56:36+00:00",
       "number": 7017,
       "title": "feat(indexers): add vrl support for otel source input ",
-      "updatedAt": "2026-12-11T15:03:12+00:00"
+      "updatedAt": "2026-12-11T15:06:52+00:00"
     },
     {
       "createdAt": "2026-11-17T12:10:19+00:00",
@@ -444,28 +438,10 @@
       "updatedAt": "2026-12-04T00:58:42+00:00"
     },
     {
-      "createdAt": "2026-12-03T06:33:26+00:00",
-      "number": 7105,
-      "title": "docs: add AWS Lambda traces and logs tutorial",
-      "updatedAt": "2026-12-03T07:43:06+00:00"
-    },
-    {
-      "createdAt": "2026-12-03T06:33:28+00:00",
-      "number": 7106,
-      "title": "Docs: add multi-node quick start with Docker Compose",
-      "updatedAt": "2026-12-03T06:36:48+00:00"
-    },
-    {
-      "createdAt": "2026-12-03T19:08:19+00:00",
-      "number": 7112,
-      "title": "Track time to search",
-      "updatedAt": "2026-12-09T15:57:19+00:00"
-    },
-    {
       "createdAt": "2026-12-03T20:56:18+00:00",
       "number": 7113,
       "title": "fix(indexing): cancel Uploader tasks on kill switch and bound upload duration",
-      "updatedAt": "2026-12-10T15:10:47+00:00"
+      "updatedAt": "2026-12-17T16:44:53+00:00"
     },
     {
       "createdAt": "2026-12-04T08:38:20+00:00",
@@ -477,7 +453,7 @@
       "createdAt": "2026-12-05T15:58:22+00:00",
       "number": 7122,
       "title": "fix(compaction): fail pipeline promptly on actor panics and merge errors",
-      "updatedAt": "2026-12-09T20:14:04+00:00"
+      "updatedAt": "2026-12-14T16:11:40+00:00"
     },
     {
       "createdAt": "2026-12-06T16:01:44+00:00",
@@ -513,7 +489,7 @@
       "createdAt": "2026-12-09T15:56:34+00:00",
       "number": 7143,
       "title": "fix(compaction): back off and quarantine repeated compaction failures",
-      "updatedAt": "2026-12-10T15:03:38+00:00"
+      "updatedAt": "2026-12-14T16:13:13+00:00"
     },
     {
       "createdAt": "2026-12-10T18:33:34+00:00",
@@ -540,20 +516,26 @@
       "updatedAt": "2026-12-10T21:50:17+00:00"
     },
     {
-      "createdAt": "2026-12-11T15:01:46+00:00",
-      "number": 7162,
-      "title": "Log error when ready nodes share a gRPC address",
-      "updatedAt": "2026-12-11T15:04:04+00:00"
+      "createdAt": "2026-12-13T20:22:04+00:00",
+      "number": 7167,
+      "title": "docs: explain standalone Docker deployment on a remote host",
+      "updatedAt": "2026-12-13T20:25:20+00:00"
     },
     {
-      "createdAt": "2026-12-11T15:02:20+00:00",
-      "number": 7164,
-      "title": "Key other pools by `NodeId`",
-      "updatedAt": "2026-12-11T15:02:34+00:00"
+      "createdAt": "2026-12-14T08:48:30+00:00",
+      "number": 7168,
+      "title": "Report invalid index ID items when no doc is ingested in ES bulk v2",
+      "updatedAt": "2026-12-14T08:52:57+00:00"
+    },
+    {
+      "createdAt": "2026-12-17T16:05:11+00:00",
+      "number": 7181,
+      "title": "docs: document sovereign Azure storage authentication",
+      "updatedAt": "2026-12-17T16:23:59+00:00"
     }
   ],
   "repository": "quickwit-oss/quickwit",
-  "reviewedPrs": 53,
+  "reviewedPrs": 57,
   "schemaVersion": 1,
   "unknownPrs": 0
 }

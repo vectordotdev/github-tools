@@ -2619,8 +2619,8 @@
     "locked": false,
     "number": 27220,
     "stateReason": "RESOLVED",
-    "title": "Upcoming APT/YUM signing key change (December 8)",
-    "updatedAt": "2026-12-08T21:02:34Z",
+    "title": "APT/YUM signing key changed (December 8)",
+    "updatedAt": "2026-12-11T18:13:57Z",
     "upvoteCount": 2,
     "url": "https://github.com/vectordotdev/vector/discussions/27220"
   },
@@ -2649,5 +2649,60 @@
     "updatedAt": "2026-11-19T11:17:33Z",
     "upvoteCount": 1,
     "url": "https://github.com/vectordotdev/vector/discussions/27261"
+  },
+  {
+    "answerChosenAt": null,
+    "author": {
+      "login": "pront"
+    },
+    "bodyText": "Select your version explicitly\nIf you are using latest or a version alias like 0.64.X, pin those downloads to an exact version by December 31, 2026. Stable release archives and packages on the new host use exact-version URLs, as described in the Vector deprecation notice.\nNew download link\nFor backward compatibility, we’ll also start redirecting exact-version download URLs from packages.timber.io/vector to the matching artifacts on install.datadoghq.com/vector. We recommend updating your scripts to use the new URLs directly, even if you already pin an exact version.\nFor example, here’s the new URL for the Vector 0.64.0 Linux x86_64 archive.\nhttps://install.datadoghq.com/vector/0.64.0/vector-0.64.0-x86_64-unknown-linux-musl.tar.gz\n\nIf you can’t find the version or platform you need, please share the download URL in this discussion.",
+    "category": {
+      "isAnswerable": false,
+      "name": "Announcements"
+    },
+    "closed": false,
+    "closedAt": null,
+    "comments": {
+      "totalCount": 0
+    },
+    "createdAt": "2026-12-16T21:06:23Z",
+    "isAnswered": null,
+    "labels": [],
+    "locked": false,
+    "number": 27596,
+    "stateReason": null,
+    "title": "Changes to Vector package hosting",
+    "updatedAt": "2026-12-16T21:06:23Z",
+    "upvoteCount": 2,
+    "url": "https://github.com/vectordotdev/vector/discussions/27596"
+  },
+  {
+    "answerChosenAt": null,
+    "author": {
+      "login": "graphcareful"
+    },
+    "bodyText": "The buffering API allows one to create a chain of buffers of which one can use either a memory or disk buffer. I don't really see the need for anyone to use this feature where they wouldn't have a memory buffer as the first element of the chain followed by a disk buffer. Furthermore I'm also questioning weather chains > 2 elements are also necessary. I'm curious if anyone is using a complex buffer type if so please chime in here with your current use cases!\nIn either case I propose modifying the API so that when overflow mode is enabled this sets up a memory -> disk setup and the whole concept of a chain of buffers is removed from the API. This should allow us to simplify some of the logic within vector-buffers.",
+    "category": {
+      "isAnswerable": true,
+      "name": "General"
+    },
+    "closed": false,
+    "closedAt": null,
+    "comments": {
+      "totalCount": 1
+    },
+    "createdAt": "2026-12-17T16:20:34Z",
+    "isAnswered": false,
+    "labels": [
+      "domain:buffers",
+      "meta:breaking change"
+    ],
+    "locked": false,
+    "number": 27607,
+    "stateReason": null,
+    "title": "Proposal to simplify the complex overflow buffers API",
+    "updatedAt": "2026-12-17T16:30:56Z",
+    "upvoteCount": 1,
+    "url": "https://github.com/vectordotdev/vector/discussions/27607"
   }
 ]
