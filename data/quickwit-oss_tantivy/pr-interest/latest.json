@@ -1,5 +1,5 @@
 {
-  "collectedAt": "2026-12-17T18:07:52.005738+00:00",
+  "collectedAt": "2026-12-18T15:05:04.362858+00:00",
   "excludedDrafts": 32,
   "openPrs": 211,
   "prs": [
@@ -630,11 +630,11 @@
     {
       "linkedIssues": [],
       "number": 2964,
-      "reactions": 1,
+      "reactions": 2,
       "title": "Fix MoreLikeThis panic on indexes with deleted documents",
       "unattributedComments": 0,
-      "uniqueCommenters": 1,
-      "updatedAt": "2026-08-05T16:47:23+00:00"
+      "uniqueCommenters": 2,
+      "updatedAt": "2026-12-17T22:44:13+00:00"
     },
     {
       "linkedIssues": [],
@@ -725,8 +725,8 @@
       "reactions": 1,
       "title": "Fix nested all-negative boolean clauses matching zero documents",
       "unattributedComments": 0,
-      "uniqueCommenters": 1,
-      "updatedAt": "2026-08-08T21:10:45+00:00"
+      "uniqueCommenters": 2,
+      "updatedAt": "2026-12-17T23:00:34+00:00"
     },
     {
       "linkedIssues": [],
@@ -1095,7 +1095,7 @@
       "title": "aggregation: charge the term dictionary of computed text sources against the memory limit",
       "unattributedComments": 0,
       "uniqueCommenters": 1,
-      "updatedAt": "2026-11-20T19:02:42+00:00"
+      "updatedAt": "2026-12-18T14:30:21+00:00"
     },
     {
       "linkedIssues": [],
@@ -1979,15 +1979,6 @@
     },
     {
       "linkedIssues": [],
-      "number": 3359,
-      "reactions": 1,
-      "title": "jitexpr: deduplicate REGEXP_EXTRACT matches via EvalContext and interned regexes",
-      "unattributedComments": 0,
-      "uniqueCommenters": 1,
-      "updatedAt": "2026-12-17T15:14:28+00:00"
-    },
-    {
-      "linkedIssues": [],
       "number": 3360,
       "reactions": 1,
       "title": "Bump github/codeql-action/upload-sarif from 4.36.1 to 4.39.7",
@@ -1996,13 +1987,42 @@
       "updatedAt": "2026-12-16T20:02:40+00:00"
     },
     {
-      "linkedIssues": [],
-      "number": 3361,
-      "reactions": 1,
-      "title": "jitexpr: strip unused REGEXP_EXTRACT capture groups before compilation",
+      "linkedIssues": [
+        {
+          "number": 1890,
+          "reactions": 0,
+          "repository": "quickwit-oss/tantivy",
+          "state": "OPEN",
+          "title": "min/max value is NaN for empty f64 columns ",
+          "unattributedComments": 0,
+          "uniqueCommenters": 0
+        }
+      ],
+      "number": 3364,
+      "reactions": 2,
+      "title": "Return ordered bounds for empty f64 columns",
       "unattributedComments": 0,
       "uniqueCommenters": 1,
-      "updatedAt": "2026-12-17T16:44:54+00:00"
+      "updatedAt": "2026-12-18T07:51:48+00:00"
+    },
+    {
+      "linkedIssues": [
+        {
+          "number": 3363,
+          "reactions": 0,
+          "repository": "quickwit-oss/tantivy",
+          "state": "OPEN",
+          "title": "MemoryArena::write_at / store writes uninitialized padding bytes, causing UB when read back via slice",
+          "unattributedComments": 0,
+          "uniqueCommenters": 1
+        }
+      ],
+      "number": 3365,
+      "reactions": 1,
+      "title": "[stacker] Make arena write safety contracts explicit",
+      "unattributedComments": 0,
+      "uniqueCommenters": 1,
+      "updatedAt": "2026-12-18T14:59:05+00:00"
     }
   ],
   "repository": "quickwit-oss/tantivy",

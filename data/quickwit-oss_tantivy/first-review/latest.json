@@ -1,5 +1,5 @@
 {
-  "collectedAt": "2026-12-17T18:07:57.042491+00:00",
+  "collectedAt": "2026-12-18T15:05:09.156353+00:00",
   "excludedAwaitingAuthorPrs": 0,
   "excludedBotPrs": 16,
   "excludedDrafts": 32,
@@ -225,7 +225,7 @@
       "createdAt": "2026-06-17T14:52:12+00:00",
       "number": 2964,
       "title": "Fix MoreLikeThis panic on indexes with deleted documents",
-      "updatedAt": "2026-08-05T16:47:23+00:00"
+      "updatedAt": "2026-12-17T22:44:13+00:00"
     },
     {
       "createdAt": "2026-07-10T16:52:27+00:00",
@@ -267,7 +267,7 @@
       "createdAt": "2026-08-03T23:29:05+00:00",
       "number": 3025,
       "title": "Fix nested all-negative boolean clauses matching zero documents",
-      "updatedAt": "2026-08-08T21:10:45+00:00"
+      "updatedAt": "2026-12-17T23:00:34+00:00"
     },
     {
       "createdAt": "2026-08-14T17:21:01+00:00",
@@ -405,7 +405,7 @@
       "createdAt": "2026-10-22T19:04:31+00:00",
       "number": 3205,
       "title": "aggregation: charge the term dictionary of computed text sources against the memory limit",
-      "updatedAt": "2026-11-20T19:02:42+00:00"
+      "updatedAt": "2026-12-18T14:30:21+00:00"
     },
     {
       "createdAt": "2026-10-23T08:20:41+00:00",
@@ -798,16 +798,16 @@
       "updatedAt": "2026-12-16T13:18:31+00:00"
     },
     {
-      "createdAt": "2026-12-16T15:21:57+00:00",
-      "number": 3359,
-      "title": "jitexpr: deduplicate REGEXP_EXTRACT matches via EvalContext and interned regexes",
-      "updatedAt": "2026-12-17T15:14:28+00:00"
+      "createdAt": "2026-12-18T07:49:54+00:00",
+      "number": 3364,
+      "title": "Return ordered bounds for empty f64 columns",
+      "updatedAt": "2026-12-18T07:51:48+00:00"
     },
     {
-      "createdAt": "2026-12-17T14:45:51+00:00",
-      "number": 3361,
-      "title": "jitexpr: strip unused REGEXP_EXTRACT capture groups before compilation",
-      "updatedAt": "2026-12-17T16:44:54+00:00"
+      "createdAt": "2026-12-18T14:55:58+00:00",
+      "number": 3365,
+      "title": "[stacker] Make arena write safety contracts explicit",
+      "updatedAt": "2026-12-18T14:59:05+00:00"
     }
   ],
   "repository": "quickwit-oss/tantivy",

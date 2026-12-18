@@ -1,5 +1,5 @@
 {
-  "collectedAt": "2026-12-17T18:04:26.616757+00:00",
+  "collectedAt": "2026-12-18T15:00:37.174199+00:00",
   "issues": [
     {
       "number": 7,
@@ -2553,6 +2553,13 @@
       "number": 3353,
       "reactions": 0,
       "title": "`ArenaHashMap::read`: produces invalid values of `Copy` types",
+      "unattributedComments": 0,
+      "uniqueCommenters": 1
+    },
+    {
+      "number": 3363,
+      "reactions": 0,
+      "title": "MemoryArena::write_at / store writes uninitialized padding bytes, causing UB when read back via slice",
       "unattributedComments": 0,
       "uniqueCommenters": 1
     }

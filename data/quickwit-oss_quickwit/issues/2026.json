@@ -1010,7 +1010,7 @@
     "pull_request": {},
     "state": "open",
     "title": "fix: Support datetime with timezone and with millis",
-    "updated_at": "2026-12-04T17:07:55Z",
+    "updated_at": "2026-12-18T09:49:51Z",
     "user": {
       "login": "Darkheir"
     }
@@ -20808,7 +20808,7 @@
     "pull_request": {},
     "state": "open",
     "title": "fix(metastore): do not hold the state guard across a lazy index load",
-    "updated_at": "2026-11-04T18:13:11Z",
+    "updated_at": "2026-12-17T18:31:00Z",
     "user": {
       "login": "aayushbaluni"
     }
@@ -21440,9 +21440,9 @@
     }
   },
   {
-    "closed_at": null,
+    "closed_at": "2026-12-17T21:19:30Z",
     "created_at": "2026-10-04T17:27:18Z",
-    "draft": true,
+    "draft": false,
     "id": 4736234639,
     "issue_type": null,
     "labels": [
@@ -21461,9 +21461,9 @@
     ],
     "number": 6868,
     "pull_request": {},
-    "state": "open",
+    "state": "closed",
     "title": "Wait for uploader tasks before actor shutdown",
-    "updated_at": "2026-11-04T18:13:28Z",
+    "updated_at": "2026-12-17T21:19:30Z",
     "user": {
       "login": "fmassot"
     }
@@ -24823,7 +24823,7 @@
     "pull_request": {},
     "state": "open",
     "title": "fix: start shard publication tracking on every ingest router node",
-    "updated_at": "2026-11-04T18:14:02Z",
+    "updated_at": "2026-12-18T14:52:45Z",
     "user": {
       "login": "mvanhorn"
     }
@@ -27633,7 +27633,7 @@
     "pull_request": {},
     "state": "open",
     "title": "build(deps): bump bytestring from 1.5.1 to 1.6.1 in /quickwit",
-    "updated_at": "2026-12-17T00:24:34Z",
+    "updated_at": "2026-12-17T21:13:31Z",
     "user": {
       "login": "dependabot"
     }
@@ -27662,7 +27662,7 @@
     "pull_request": {},
     "state": "open",
     "title": "build(deps): bump reqsign-google from 3.2.0 to 4.0.0 in /quickwit",
-    "updated_at": "2026-12-17T00:25:12Z",
+    "updated_at": "2026-12-17T21:13:58Z",
     "user": {
       "login": "dependabot"
     }
@@ -27749,7 +27749,7 @@
     "pull_request": {},
     "state": "open",
     "title": "build(deps): bump vrl from 0.38.0 to 0.41.0 in /quickwit",
-    "updated_at": "2026-12-17T00:24:53Z",
+    "updated_at": "2026-12-17T21:14:18Z",
     "user": {
       "login": "dependabot"
     }
@@ -28472,7 +28472,7 @@
     "pull_request": {},
     "state": "open",
     "title": "fix(indexing): cancel Uploader tasks on kill switch and bound upload duration",
-    "updated_at": "2026-12-17T16:44:53Z",
+    "updated_at": "2026-12-17T20:40:13Z",
     "user": {
       "login": "viliamgonda"
     }
@@ -29781,7 +29781,7 @@
     }
   },
   {
-    "closed_at": null,
+    "closed_at": "2026-12-17T21:05:16Z",
     "created_at": "2026-12-11T15:01:22Z",
     "id": 6947422696,
     "issue_type": null,
@@ -29806,15 +29806,15 @@
       }
     ],
     "number": 7161,
-    "state": "open",
+    "state": "closed",
     "title": "Detect ready cluster nodes advertising the same gRPC address",
-    "updated_at": "2026-12-11T16:02:55Z",
+    "updated_at": "2026-12-17T21:05:16Z",
     "user": {
       "login": "guilload"
     }
   },
   {
-    "closed_at": null,
+    "closed_at": "2026-12-17T21:05:15Z",
     "created_at": "2026-12-11T15:01:46Z",
     "draft": false,
     "id": 5777385083,
@@ -29835,15 +29835,15 @@
     ],
     "number": 7162,
     "pull_request": {},
-    "state": "open",
+    "state": "closed",
     "title": "Log error when ready nodes share a gRPC address",
-    "updated_at": "2026-12-17T14:57:57Z",
+    "updated_at": "2026-12-17T21:05:17Z",
     "user": {
       "login": "guilload"
     }
   },
   {
-    "closed_at": null,
+    "closed_at": "2026-12-17T21:10:28Z",
     "created_at": "2026-12-11T15:01:51Z",
     "id": 6947432815,
     "issue_type": null,
@@ -29868,15 +29868,15 @@
       }
     ],
     "number": 7163,
-    "state": "open",
+    "state": "closed",
     "title": "Key metastore, control plane, and other client pools by node ID instead of gRPC address",
-    "updated_at": "2026-12-11T15:02:22Z",
+    "updated_at": "2026-12-17T21:10:28Z",
     "user": {
       "login": "guilload"
     }
   },
   {
-    "closed_at": null,
+    "closed_at": "2026-12-17T21:10:26Z",
     "created_at": "2026-12-11T15:02:20Z",
     "draft": false,
     "id": 5777395234,
@@ -29903,9 +29903,9 @@
     ],
     "number": 7164,
     "pull_request": {},
-    "state": "open",
+    "state": "closed",
     "title": "Key other pools by `NodeId`",
-    "updated_at": "2026-12-17T13:57:34Z",
+    "updated_at": "2026-12-17T21:10:28Z",
     "user": {
       "login": "guilload"
     }
@@ -30241,7 +30241,7 @@
     }
   },
   {
-    "closed_at": null,
+    "closed_at": "2026-12-18T00:53:46Z",
     "created_at": "2026-12-17T01:55:55Z",
     "id": 7067522773,
     "issue_type": null,
@@ -30260,15 +30260,15 @@
       }
     ],
     "number": 7176,
-    "state": "open",
+    "state": "closed",
     "title": "Attach node identity to OTLP resource attributes",
-    "updated_at": "2026-12-17T01:56:23Z",
+    "updated_at": "2026-12-18T00:53:46Z",
     "user": {
       "login": "guilload"
     }
   },
   {
-    "closed_at": null,
+    "closed_at": "2026-12-18T00:53:45Z",
     "created_at": "2026-12-17T01:56:21Z",
     "draft": false,
     "id": 5877999165,
@@ -30289,15 +30289,15 @@
     ],
     "number": 7177,
     "pull_request": {},
-    "state": "open",
+    "state": "closed",
     "title": "Attach node identity to OTLP resource attributes",
-    "updated_at": "2026-12-17T09:43:11Z",
+    "updated_at": "2026-12-18T00:53:46Z",
     "user": {
       "login": "guilload"
     }
   },
   {
-    "closed_at": null,
+    "closed_at": "2026-12-17T20:39:40Z",
     "created_at": "2026-12-17T01:56:21Z",
     "draft": false,
     "id": 5877999185,
@@ -30318,9 +30318,9 @@
     ],
     "number": 7178,
     "pull_request": {},
-    "state": "open",
+    "state": "closed",
     "title": "Make the data dir volume size warning readable",
-    "updated_at": "2026-12-17T17:38:48Z",
+    "updated_at": "2026-12-17T20:39:41Z",
     "user": {
       "login": "guilload"
     }
@@ -30352,7 +30352,7 @@
     "pull_request": {},
     "state": "open",
     "title": "Support the plain codec for text fast fields",
-    "updated_at": "2026-12-17T15:20:48Z",
+    "updated_at": "2026-12-18T14:55:04Z",
     "user": {
       "login": "fulmicoton"
     }
@@ -30384,6 +30384,102 @@
     "updated_at": "2026-12-17T16:23:59Z",
     "user": {
       "login": "dayaffe"
+    }
+  },
+  {
+    "closed_at": null,
+    "created_at": "2026-12-17T18:16:03Z",
+    "draft": true,
+    "id": 5892764546,
+    "issue_type": null,
+    "labels": [
+      {
+        "color": "a2eeef",
+        "description": "An improvement to something that exists, or its deprecation or removal",
+        "id": 7469650383003461888,
+        "name": "type:enhancement"
+      },
+      {
+        "color": "c5def5",
+        "description": "Indexing and merge pipelines, compactor",
+        "id": 5746514523672509643,
+        "name": "area:indexing"
+      }
+    ],
+    "number": 7182,
+    "pull_request": {},
+    "state": "open",
+    "title": "Jitter compactor status polling and assign at most one task per RPC",
+    "updated_at": "2026-12-17T19:06:06Z",
+    "user": {
+      "login": "congx4"
+    }
+  },
+  {
+    "closed_at": null,
+    "created_at": "2026-12-17T20:14:36Z",
+    "draft": false,
+    "id": 5894714961,
+    "issue_type": null,
+    "labels": [
+      {
+        "color": "c5def5",
+        "description": "S3, GCS, Azure and local storage",
+        "id": 1907476925564528387,
+        "name": "area:storage"
+      },
+      {
+        "color": "d73a4a",
+        "description": "Fixes something that is broken",
+        "id": 1744160974891855577,
+        "name": "type:bug"
+      },
+      {
+        "color": "c5def5",
+        "description": "Quickwit's own metrics, logs and traces",
+        "id": 6990182148964070640,
+        "name": "area:instrumentation"
+      }
+    ],
+    "number": 7183,
+    "pull_request": {},
+    "state": "open",
+    "title": "Fix throttling class label in GetObject attempt errors metric description",
+    "updated_at": "2026-12-17T20:17:48Z",
+    "user": {
+      "login": "guilload"
+    }
+  },
+  {
+    "closed_at": null,
+    "created_at": "2026-12-18T13:08:15Z",
+    "draft": true,
+    "id": 5907620584,
+    "issue_type": null,
+    "labels": [],
+    "number": 7184,
+    "pull_request": {},
+    "state": "open",
+    "title": "Expose reusable visibility hooks and shared expr compilation cache",
+    "updated_at": "2026-12-18T14:55:08Z",
+    "user": {
+      "login": "loutPhilipps"
+    }
+  },
+  {
+    "closed_at": null,
+    "created_at": "2026-12-18T13:45:29Z",
+    "draft": true,
+    "id": 5908212799,
+    "issue_type": null,
+    "labels": [],
+    "number": 7185,
+    "pull_request": {},
+    "state": "open",
+    "title": "Update tantivy to the tip of main (8909d728)",
+    "updated_at": "2026-12-18T13:45:29Z",
+    "user": {
+      "login": "Mallets"
     }
   }
 ]
