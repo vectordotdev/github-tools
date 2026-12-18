@@ -9537,6 +9537,12 @@
         "name": "meta:awaiting author"
       },
       {
+        "color": "94A3B8",
+        "description": "",
+        "id": 2325732780039486140,
+        "name": "domain:website"
+      },
+      {
         "color": "605f58",
         "description": "The documentation team reviews PRs only after a PR is approved by the COSE team.",
         "id": 6102271970520709555,
@@ -9553,7 +9559,7 @@
     "pull_request": {},
     "state": "open",
     "title": "feat(new sink): new `gcp_bigquery` sink",
-    "updated_at": "2026-12-15T21:27:58Z",
+    "updated_at": "2026-12-18T14:48:48Z",
     "user": {
       "login": "james9909"
     }
@@ -39142,7 +39148,7 @@
     }
   },
   {
-    "closed_at": null,
+    "closed_at": "2026-12-17T21:19:39Z",
     "created_at": "2026-07-01T19:26:36Z",
     "draft": false,
     "id": 3973349782,
@@ -39193,9 +39199,9 @@
     ],
     "number": 25732,
     "pull_request": {},
-    "state": "open",
+    "state": "closed",
     "title": "docs(website): add kubernetes autoscaling guide",
-    "updated_at": "2026-12-16T22:07:05Z",
+    "updated_at": "2026-12-17T21:19:50Z",
     "user": {
       "login": "thomasqueirozb"
     }
@@ -53373,7 +53379,7 @@
     }
   },
   {
-    "closed_at": null,
+    "closed_at": "2026-12-18T01:02:58Z",
     "created_at": "2026-08-26T00:18:38Z",
     "draft": true,
     "id": 4362878085,
@@ -53406,9 +53412,9 @@
     ],
     "number": 26217,
     "pull_request": {},
-    "state": "open",
+    "state": "closed",
     "title": "fix(nats source): defer JetStream acks until delivery",
-    "updated_at": "2026-11-19T21:29:23Z",
+    "updated_at": "2026-12-18T01:03:11Z",
     "user": {
       "login": "horjulf"
     }
@@ -58291,7 +58297,7 @@
     }
   },
   {
-    "closed_at": null,
+    "closed_at": "2026-12-17T21:37:15Z",
     "created_at": "2026-09-14T18:33:53Z",
     "draft": true,
     "id": 4529563969,
@@ -58312,9 +58318,9 @@
     ],
     "number": 26378,
     "pull_request": {},
-    "state": "open",
+    "state": "closed",
     "title": "perf(topology): reuse concurrent transform clones",
-    "updated_at": "2026-11-19T21:37:21Z",
+    "updated_at": "2026-12-17T21:37:26Z",
     "user": {
       "login": "gwenaskell"
     }
@@ -71411,7 +71417,7 @@
     "pull_request": {},
     "state": "open",
     "title": "feat(websocket source): add replay on reconnect support",
-    "updated_at": "2026-12-17T17:49:12Z",
+    "updated_at": "2026-12-18T12:14:45Z",
     "user": {
       "login": "esensar"
     }
@@ -82886,7 +82892,7 @@
     }
   },
   {
-    "closed_at": null,
+    "closed_at": "2026-12-17T20:31:23Z",
     "created_at": "2026-11-14T00:06:33Z",
     "draft": false,
     "id": 5304875729,
@@ -82933,19 +82939,13 @@
         "description": "Changes in this PR do not need user-facing explanations in the release changelog",
         "id": 115157577543356499,
         "name": "no-changelog"
-      },
-      {
-        "color": "605f58",
-        "description": "The documentation team reviews PRs only after a PR is approved by the COSE team.",
-        "id": 6102271970520709555,
-        "name": "docs review on hold"
       }
     ],
     "number": 27197,
     "pull_request": {},
-    "state": "open",
+    "state": "closed",
     "title": "chore(ci): build 64-bit musl natively",
-    "updated_at": "2026-12-17T16:06:04Z",
+    "updated_at": "2026-12-17T20:31:36Z",
     "user": {
       "login": "thomasqueirozb"
     }
@@ -86814,7 +86814,7 @@
     "pull_request": {},
     "state": "open",
     "title": "feat(http sinks): support OAuth 2.0 client credentials in auth",
-    "updated_at": "2026-12-12T15:23:45Z",
+    "updated_at": "2026-12-17T22:13:23Z",
     "user": {
       "login": "andyqvo"
     }
@@ -93652,7 +93652,7 @@
     "pull_request": {},
     "state": "open",
     "title": "feat(opentelemetry sink): export traces over OTLP/gRPC",
-    "updated_at": "2026-12-12T15:41:56Z",
+    "updated_at": "2026-12-17T22:12:16Z",
     "user": {
       "login": "andyqvo"
     }
@@ -93758,7 +93758,7 @@
     "pull_request": {},
     "state": "open",
     "title": "test(opentelemetry sink): add Collector-backed gRPC coverage",
-    "updated_at": "2026-12-08T21:41:21Z",
+    "updated_at": "2026-12-17T23:04:12Z",
     "user": {
       "login": "andyqvo"
     }
@@ -93993,7 +93993,7 @@
     }
   },
   {
-    "closed_at": null,
+    "closed_at": "2026-12-17T21:36:03Z",
     "created_at": "2026-12-09T08:49:26Z",
     "draft": false,
     "id": 5729847992,
@@ -94020,9 +94020,9 @@
     ],
     "number": 27492,
     "pull_request": {},
-    "state": "open",
+    "state": "closed",
     "title": "perf(codecs): deserialize JSON decoder input directly into vrl::Value",
-    "updated_at": "2026-12-09T14:17:46Z",
+    "updated_at": "2026-12-17T21:36:12Z",
     "user": {
       "login": "gwenaskell"
     }
@@ -94715,6 +94715,12 @@
         "name": "domain:metrics"
       },
       {
+        "color": "BDC3CD",
+        "description": "Pull requests that are awaiting their author.",
+        "id": 1951021668007277535,
+        "name": "meta:awaiting author"
+      },
+      {
         "color": "94A3B8",
         "description": "",
         "id": 2325732780039486140,
@@ -94731,7 +94737,7 @@
     "pull_request": {},
     "state": "open",
     "title": "fix(datadog_metrics sink): aggregate COUNTs before batching",
-    "updated_at": "2026-12-15T18:44:36Z",
+    "updated_at": "2026-12-17T19:10:38Z",
     "user": {
       "login": "harrisonchin2523"
     }
@@ -94933,7 +94939,7 @@
     "pull_request": {},
     "state": "open",
     "title": "perf(aggregate): register internal counters once instead of per event",
-    "updated_at": "2026-12-17T16:59:49Z",
+    "updated_at": "2026-12-17T21:08:02Z",
     "user": {
       "login": "armleth"
     }
@@ -95247,7 +95253,7 @@
     "pull_request": {},
     "state": "open",
     "title": "perf(prometheus_exporter sink): batch event ingestion and update metrics in place",
-    "updated_at": "2026-12-11T17:19:49Z",
+    "updated_at": "2026-12-18T10:45:24Z",
     "user": {
       "login": "V3sr"
     }
@@ -96037,7 +96043,7 @@
     "pull_request": {},
     "state": "open",
     "title": "fix(templating): render all strftime parts of a template from one timestamp",
-    "updated_at": "2026-12-15T18:01:55Z",
+    "updated_at": "2026-12-17T18:24:57Z",
     "user": {
       "login": "huryszm"
     }
@@ -96299,7 +96305,7 @@
     }
   },
   {
-    "closed_at": null,
+    "closed_at": "2026-12-17T21:19:39Z",
     "created_at": "2026-12-12T21:51:06Z",
     "draft": false,
     "id": 5797428690,
@@ -96332,9 +96338,9 @@
     ],
     "number": 27553,
     "pull_request": {},
-    "state": "open",
+    "state": "closed",
     "title": "perf(topology): skip utilization messages for zero-length waits",
-    "updated_at": "2026-12-15T19:32:26Z",
+    "updated_at": "2026-12-17T21:19:51Z",
     "user": {
       "login": "gwenaskell"
     }
@@ -96528,7 +96534,7 @@
     "pull_request": {},
     "state": "open",
     "title": "perf(dedupe transform): parse each ignore-mode field name once",
-    "updated_at": "2026-12-17T16:51:49Z",
+    "updated_at": "2026-12-18T13:39:35Z",
     "user": {
       "login": "armleth"
     }
@@ -96911,7 +96917,7 @@
     }
   },
   {
-    "closed_at": null,
+    "closed_at": "2026-12-18T13:48:41Z",
     "created_at": "2026-12-15T12:17:02Z",
     "draft": false,
     "id": 5843043720,
@@ -96944,9 +96950,9 @@
     ],
     "number": 27571,
     "pull_request": {},
-    "state": "open",
+    "state": "closed",
     "title": "chore(core): add standalone typed trace protobuf encoding",
-    "updated_at": "2026-12-15T13:04:09Z",
+    "updated_at": "2026-12-18T13:48:50Z",
     "user": {
       "login": "tessneau"
     }
@@ -97197,7 +97203,7 @@
     "pull_request": {},
     "state": "open",
     "title": "feat(prometheus): add native histogram pass-through for Remote Write v1",
-    "updated_at": "2026-12-17T04:01:54Z",
+    "updated_at": "2026-12-18T05:55:19Z",
     "user": {
       "login": "laflechejonathan"
     }
@@ -97370,7 +97376,7 @@
     }
   },
   {
-    "closed_at": null,
+    "closed_at": "2026-12-17T20:31:25Z",
     "created_at": "2026-12-15T22:53:25Z",
     "draft": false,
     "id": 5853980142,
@@ -97391,15 +97397,15 @@
     ],
     "number": 27582,
     "pull_request": {},
-    "state": "open",
+    "state": "closed",
     "title": "fix(buffers): Drop blocked disk buffer writes when the reader closes",
-    "updated_at": "2026-12-17T17:54:08Z",
+    "updated_at": "2026-12-17T20:31:37Z",
     "user": {
       "login": "bruceg"
     }
   },
   {
-    "closed_at": null,
+    "closed_at": "2026-12-17T22:43:04Z",
     "created_at": "2026-12-15T22:53:29Z",
     "draft": false,
     "id": 5853980941,
@@ -97420,9 +97426,9 @@
     ],
     "number": 27583,
     "pull_request": {},
-    "state": "open",
+    "state": "closed",
     "title": "feat(buffers): Persist disk buffer progress when a reader stops early",
-    "updated_at": "2026-12-16T19:49:42Z",
+    "updated_at": "2026-12-17T22:43:14Z",
     "user": {
       "login": "bruceg"
     }
@@ -97457,7 +97463,7 @@
     "pull_request": {},
     "state": "open",
     "title": "fix(topology): Wait for disk buffer locks before reopening on reload",
-    "updated_at": "2026-12-16T18:31:21Z",
+    "updated_at": "2026-12-17T22:44:18Z",
     "user": {
       "login": "bruceg"
     }
@@ -97812,7 +97818,7 @@
   {
     "closed_at": null,
     "created_at": "2026-12-16T22:24:18Z",
-    "draft": true,
+    "draft": false,
     "id": 5875381296,
     "issue_type": null,
     "labels": [
@@ -97836,6 +97842,18 @@
       },
       {
         "color": "94A3B8",
+        "description": "Anything related to Vector's metrics events",
+        "id": 3968334348399022300,
+        "name": "domain:metrics"
+      },
+      {
+        "color": "B8A5D6",
+        "description": "Anything `remap` transform related",
+        "id": 6529458574801774570,
+        "name": "transform:remap"
+      },
+      {
+        "color": "94A3B8",
         "description": "Anything related to core crates i.e. vector-core, core-common, etc",
         "id": 6154848213855315177,
         "name": "domain:core"
@@ -97851,13 +97869,19 @@
         "description": "The documentation team reviews PRs only after a PR is approved by the COSE team.",
         "id": 6102271970520709555,
         "name": "docs review on hold"
+      },
+      {
+        "color": "A5B4E3",
+        "description": "Anything related to Vector's Vector Remap Language (VRL) decoding",
+        "id": 7098503711341891949,
+        "name": "codec:vrl"
       }
     ],
     "number": 27598,
     "pull_request": {},
     "state": "open",
     "title": "feat(remap transform)!: validate metric edits when the program ends",
-    "updated_at": "2026-12-16T22:24:29Z",
+    "updated_at": "2026-12-17T21:37:40Z",
     "user": {
       "login": "JinchengCao"
     }
@@ -97865,7 +97889,7 @@
   {
     "closed_at": null,
     "created_at": "2026-12-16T22:33:33Z",
-    "draft": true,
+    "draft": false,
     "id": 5875508798,
     "issue_type": null,
     "labels": [
@@ -97904,7 +97928,7 @@
     "pull_request": {},
     "state": "open",
     "title": "fix(topology): Hand off disk buffers from removed sinks on reload",
-    "updated_at": "2026-12-17T17:18:04Z",
+    "updated_at": "2026-12-18T03:45:25Z",
     "user": {
       "login": "bruceg"
     }
@@ -98001,7 +98025,7 @@
     "pull_request": {},
     "state": "open",
     "title": "fix(config): analyze array items in schema flatten eligibility",
-    "updated_at": "2026-12-17T17:19:56Z",
+    "updated_at": "2026-12-18T00:14:32Z",
     "user": {
       "login": "lisaqvu"
     }
@@ -98028,7 +98052,7 @@
     "number": 27604,
     "state": "open",
     "title": "HTTP sink rejects valid percent-encoded URIs (%20) with Invalid strftime item",
-    "updated_at": "2026-12-17T11:11:18Z",
+    "updated_at": "2026-12-18T08:39:14Z",
     "user": {
       "login": "yoelk"
     }
@@ -98095,6 +98119,256 @@
     "updated_at": "2026-12-17T17:01:10Z",
     "user": {
       "login": "graphcareful"
+    }
+  },
+  {
+    "closed_at": "2026-12-17T19:37:37Z",
+    "created_at": "2026-12-17T18:17:30Z",
+    "draft": false,
+    "id": 5892788328,
+    "issue_type": null,
+    "labels": [
+      {
+        "color": "94A3B8",
+        "description": "Anything related to Vector's external, public documentation",
+        "id": 5210716293491119031,
+        "name": "domain:external docs"
+      },
+      {
+        "color": "4FC887",
+        "description": "Changes in this PR do not need user-facing explanations in the release changelog",
+        "id": 115157577543356499,
+        "name": "no-changelog"
+      },
+      {
+        "color": "94A3B8",
+        "description": "",
+        "id": 2325732780039486140,
+        "name": "domain:website"
+      },
+      {
+        "color": "DDA391",
+        "description": "Deploy a vector.dev preview site for this PR",
+        "id": 6258386920796282305,
+        "name": "preview:website"
+      }
+    ],
+    "number": 27608,
+    "pull_request": {},
+    "state": "closed",
+    "title": "docs(blog): credit December highlights contributors",
+    "updated_at": "2026-12-17T19:37:50Z",
+    "user": {
+      "login": "pront"
+    }
+  },
+  {
+    "closed_at": "2026-12-17T20:10:11Z",
+    "created_at": "2026-12-17T19:57:52Z",
+    "draft": false,
+    "id": 5894446697,
+    "issue_type": null,
+    "labels": [
+      {
+        "color": "94A3B8",
+        "description": "Anything related to Vector's external, public documentation",
+        "id": 5210716293491119031,
+        "name": "domain:external docs"
+      },
+      {
+        "color": "4FC887",
+        "description": "Changes in this PR do not need user-facing explanations in the release changelog",
+        "id": 115157577543356499,
+        "name": "no-changelog"
+      },
+      {
+        "color": "94A3B8",
+        "description": "",
+        "id": 2325732780039486140,
+        "name": "domain:website"
+      },
+      {
+        "color": "DDA391",
+        "description": "Deploy a vector.dev preview site for this PR",
+        "id": 6258386920796282305,
+        "name": "preview:website"
+      }
+    ],
+    "number": 27609,
+    "pull_request": {},
+    "state": "closed",
+    "title": "docs(website): publish December 2026 highlights",
+    "updated_at": "2026-12-17T20:10:37Z",
+    "user": {
+      "login": "pront"
+    }
+  },
+  {
+    "closed_at": "2026-12-17T20:39:08Z",
+    "created_at": "2026-12-17T20:20:49Z",
+    "draft": false,
+    "id": 5894816887,
+    "issue_type": null,
+    "labels": [
+      {
+        "color": "D3A6BF",
+        "description": "Anything `rpm` platform related",
+        "id": 6620454305878207523,
+        "name": "platform:rpm"
+      },
+      {
+        "color": "D3A6BF",
+        "description": "Anything `debian` platform related",
+        "id": 4144380383188086185,
+        "name": "platform:debian"
+      },
+      {
+        "color": "94A3B8",
+        "description": "Anything related to setting up or installing Vector",
+        "id": 5738710469980156706,
+        "name": "domain:setup"
+      },
+      {
+        "color": "94A3B8",
+        "description": "Anything related to Vector's external, public documentation",
+        "id": 5210716293491119031,
+        "name": "domain:external docs"
+      },
+      {
+        "color": "4FC887",
+        "description": "Changes in this PR do not need user-facing explanations in the release changelog",
+        "id": 115157577543356499,
+        "name": "no-changelog"
+      },
+      {
+        "color": "94A3B8",
+        "description": "",
+        "id": 2325732780039486140,
+        "name": "domain:website"
+      }
+    ],
+    "number": 27610,
+    "pull_request": {},
+    "state": "closed",
+    "title": "docs: mark the package signing key deprecation as enacted",
+    "updated_at": "2026-12-17T20:39:20Z",
+    "user": {
+      "login": "pront"
+    }
+  },
+  {
+    "closed_at": null,
+    "created_at": "2026-12-18T01:07:42Z",
+    "draft": false,
+    "id": 5898606619,
+    "issue_type": null,
+    "labels": [
+      {
+        "color": "94A3B8",
+        "description": "Anything related to monitoring/observing Vector",
+        "id": 8902634565218545672,
+        "name": "domain:internal-observability"
+      },
+      {
+        "color": "94A3B8",
+        "description": "Anything related to Vector's performance",
+        "id": 7501419672228520413,
+        "name": "domain:performance"
+      }
+    ],
+    "number": 27611,
+    "pull_request": {},
+    "state": "open",
+    "title": "perf(tracing-limit): avoid allocating and formatting untracked fields",
+    "updated_at": "2026-12-18T09:30:17Z",
+    "user": {
+      "login": "mod1e97"
+    }
+  },
+  {
+    "closed_at": null,
+    "created_at": "2026-12-18T13:37:37Z",
+    "draft": false,
+    "id": 5908080856,
+    "issue_type": null,
+    "labels": [
+      {
+        "color": "C5A7D5",
+        "description": "A code change that does not add user value.",
+        "id": 2473344330675535720,
+        "name": "type:tech debt"
+      },
+      {
+        "color": "94A3B8",
+        "description": "Anything related to Vector's sinks",
+        "id": 6524463192304363030,
+        "name": "domain:sinks"
+      },
+      {
+        "color": "94A3B8",
+        "description": "Anything related to templating Vector's configuration values",
+        "id": 443926775612715918,
+        "name": "domain:templating"
+      },
+      {
+        "color": "8FB5DE",
+        "description": "",
+        "id": 378630095736729863,
+        "name": "sink:webhdfs"
+      }
+    ],
+    "number": 27612,
+    "pull_request": {},
+    "state": "open",
+    "title": "chore(webhdfs sink): use Template for the prefix config field",
+    "updated_at": "2026-12-18T13:41:09Z",
+    "user": {
+      "login": "miteshpant"
+    }
+  },
+  {
+    "closed_at": null,
+    "created_at": "2026-12-18T14:43:14Z",
+    "draft": true,
+    "id": 5909157076,
+    "issue_type": null,
+    "labels": [
+      {
+        "color": "94A3B8",
+        "description": "Anything related to Vector's CI environment",
+        "id": 6526936644602743638,
+        "name": "domain:ci"
+      },
+      {
+        "color": "4FC887",
+        "description": "Changes in this PR do not need user-facing explanations in the release changelog",
+        "id": 115157577543356499,
+        "name": "no-changelog"
+      }
+    ],
+    "number": 27613,
+    "pull_request": {},
+    "state": "open",
+    "title": "ci: Announce published blog posts on Discord",
+    "updated_at": "2026-12-18T14:52:54Z",
+    "user": {
+      "login": "pront"
+    }
+  },
+  {
+    "closed_at": null,
+    "created_at": "2026-12-18T15:00:06Z",
+    "draft": true,
+    "id": 5909430792,
+    "issue_type": null,
+    "labels": [],
+    "number": 27614,
+    "pull_request": {},
+    "state": "open",
+    "title": "fix(sources): keep HTTP servers running when accepting a connection fails",
+    "updated_at": "2026-12-18T15:00:06Z",
+    "user": {
+      "login": "dd-sebastien-lb"
     }
   }
 ]

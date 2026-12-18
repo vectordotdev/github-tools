@@ -1,7 +1,7 @@
 {
-  "collectedAt": "2026-12-17T18:08:55.510584+00:00",
-  "excludedDrafts": 132,
-  "openPrs": 547,
+  "collectedAt": "2026-12-18T15:05:02.236149+00:00",
+  "excludedDrafts": 129,
+  "openPrs": 542,
   "prs": [
     {
       "linkedIssues": [],
@@ -1253,11 +1253,11 @@
         }
       ],
       "number": 24770,
-      "reactions": 1,
+      "reactions": 2,
       "title": "feat(new sink): new `gcp_bigquery` sink",
       "unattributedComments": 0,
       "uniqueCommenters": 4,
-      "updatedAt": "2026-12-15T21:27:58+00:00"
+      "updatedAt": "2026-12-18T14:48:48+00:00"
     },
     {
       "linkedIssues": [
@@ -2367,15 +2367,6 @@
       "unattributedComments": 1,
       "uniqueCommenters": 3,
       "updatedAt": "2026-12-15T20:39:28+00:00"
-    },
-    {
-      "linkedIssues": [],
-      "number": 25732,
-      "reactions": 1,
-      "title": "docs(website): add kubernetes autoscaling guide",
-      "unattributedComments": 1,
-      "uniqueCommenters": 2,
-      "updatedAt": "2026-12-16T22:07:05+00:00"
     },
     {
       "linkedIssues": [],
@@ -3603,7 +3594,7 @@
       "title": "feat(websocket source): add replay on reconnect support",
       "unattributedComments": 0,
       "uniqueCommenters": 3,
-      "updatedAt": "2026-12-17T18:07:26+00:00"
+      "updatedAt": "2026-12-18T12:14:45+00:00"
     },
     {
       "linkedIssues": [
@@ -4219,15 +4210,6 @@
       "updatedAt": "2026-12-15T19:08:20+00:00"
     },
     {
-      "linkedIssues": [],
-      "number": 27197,
-      "reactions": 2,
-      "title": "chore(ci): build 64-bit musl natively",
-      "unattributedComments": 0,
-      "uniqueCommenters": 1,
-      "updatedAt": "2026-12-17T18:07:37+00:00"
-    },
-    {
       "linkedIssues": [
         {
           "number": 22046,
@@ -4553,7 +4535,7 @@
       "title": "feat(http sinks): support OAuth 2.0 client credentials in auth",
       "unattributedComments": 0,
       "uniqueCommenters": 1,
-      "updatedAt": "2026-12-12T15:23:45+00:00"
+      "updatedAt": "2026-12-17T22:13:23+00:00"
     },
     {
       "linkedIssues": [],
@@ -5150,7 +5132,7 @@
       "title": "feat(opentelemetry sink): export traces over OTLP/gRPC",
       "unattributedComments": 0,
       "uniqueCommenters": 1,
-      "updatedAt": "2026-12-12T15:41:56+00:00"
+      "updatedAt": "2026-12-17T22:12:16+00:00"
     },
     {
       "linkedIssues": [
@@ -5169,7 +5151,7 @@
       "title": "test(opentelemetry sink): add Collector-backed gRPC coverage",
       "unattributedComments": 0,
       "uniqueCommenters": 1,
-      "updatedAt": "2026-12-08T21:41:21+00:00"
+      "updatedAt": "2026-12-17T23:04:12+00:00"
     },
     {
       "linkedIssues": [],
@@ -5179,15 +5161,6 @@
       "unattributedComments": 0,
       "uniqueCommenters": 2,
       "updatedAt": "2026-12-17T17:11:16+00:00"
-    },
-    {
-      "linkedIssues": [],
-      "number": 27492,
-      "reactions": 2,
-      "title": "perf(codecs): deserialize JSON decoder input directly into vrl::Value",
-      "unattributedComments": 0,
-      "uniqueCommenters": 1,
-      "updatedAt": "2026-12-09T14:17:46+00:00"
     },
     {
       "linkedIssues": [],
@@ -5251,7 +5224,7 @@
       "title": "fix(datadog_metrics sink): aggregate COUNTs before batching",
       "unattributedComments": 0,
       "uniqueCommenters": 3,
-      "updatedAt": "2026-12-15T18:44:36+00:00"
+      "updatedAt": "2026-12-17T19:10:38+00:00"
     },
     {
       "linkedIssues": [
@@ -5279,7 +5252,7 @@
       "title": "perf(aggregate): register internal counters once instead of per event",
       "unattributedComments": 0,
       "uniqueCommenters": 1,
-      "updatedAt": "2026-12-17T16:59:49+00:00"
+      "updatedAt": "2026-12-17T21:08:02+00:00"
     },
     {
       "linkedIssues": [
@@ -5303,11 +5276,11 @@
     {
       "linkedIssues": [],
       "number": 27522,
-      "reactions": 5,
+      "reactions": 4,
       "title": "perf(prometheus_exporter sink): batch event ingestion and update metrics in place",
       "unattributedComments": 0,
       "uniqueCommenters": 3,
-      "updatedAt": "2026-12-11T17:19:49+00:00"
+      "updatedAt": "2026-12-18T10:45:24+00:00"
     },
     {
       "linkedIssues": [],
@@ -5379,7 +5352,7 @@
       "title": "fix(templating): render all strftime parts of a template from one timestamp",
       "unattributedComments": 0,
       "uniqueCommenters": 3,
-      "updatedAt": "2026-12-15T18:01:55+00:00"
+      "updatedAt": "2026-12-17T18:24:57+00:00"
     },
     {
       "linkedIssues": [
@@ -5440,15 +5413,6 @@
     },
     {
       "linkedIssues": [],
-      "number": 27553,
-      "reactions": 2,
-      "title": "perf(topology): skip utilization messages for zero-length waits",
-      "unattributedComments": 0,
-      "uniqueCommenters": 1,
-      "updatedAt": "2026-12-15T19:32:26+00:00"
-    },
-    {
-      "linkedIssues": [],
       "number": 27555,
       "reactions": 3,
       "title": "perf(dnsmsg-parser): format plain domain name labels directly",
@@ -5472,7 +5436,7 @@
       "title": "perf(dedupe transform): parse each ignore-mode field name once",
       "unattributedComments": 0,
       "uniqueCommenters": 3,
-      "updatedAt": "2026-12-17T16:51:49+00:00"
+      "updatedAt": "2026-12-18T13:39:35+00:00"
     },
     {
       "linkedIssues": [],
@@ -5513,15 +5477,6 @@
     },
     {
       "linkedIssues": [],
-      "number": 27571,
-      "reactions": 2,
-      "title": "chore(core): add standalone typed trace protobuf encoding",
-      "unattributedComments": 0,
-      "uniqueCommenters": 1,
-      "updatedAt": "2026-12-15T13:04:09+00:00"
-    },
-    {
-      "linkedIssues": [],
       "number": 27572,
       "reactions": 3,
       "title": "fix(elasticsearch sink): bound pending batches without reducing per-endpoint concurrency",
@@ -5536,25 +5491,7 @@
       "title": "feat(prometheus): add native histogram pass-through for Remote Write v1",
       "unattributedComments": 0,
       "uniqueCommenters": 3,
-      "updatedAt": "2026-12-17T04:01:54+00:00"
-    },
-    {
-      "linkedIssues": [],
-      "number": 27582,
-      "reactions": 1,
-      "title": "fix(buffers): Drop blocked disk buffer writes when the reader closes",
-      "unattributedComments": 0,
-      "uniqueCommenters": 1,
-      "updatedAt": "2026-12-17T17:54:08+00:00"
-    },
-    {
-      "linkedIssues": [],
-      "number": 27583,
-      "reactions": 2,
-      "title": "feat(buffers): Persist disk buffer progress when a reader stops early",
-      "unattributedComments": 0,
-      "uniqueCommenters": 1,
-      "updatedAt": "2026-12-16T19:49:42+00:00"
+      "updatedAt": "2026-12-18T05:55:19+00:00"
     },
     {
       "linkedIssues": [],
@@ -5563,7 +5500,7 @@
       "title": "fix(topology): Wait for disk buffer locks before reopening on reload",
       "unattributedComments": 0,
       "uniqueCommenters": 1,
-      "updatedAt": "2026-12-16T18:31:21+00:00"
+      "updatedAt": "2026-12-17T22:44:18+00:00"
     },
     {
       "linkedIssues": [],
@@ -5593,13 +5530,78 @@
       "updatedAt": "2026-12-16T18:44:58+00:00"
     },
     {
+      "linkedIssues": [
+        {
+          "number": 5521,
+          "reactions": 31,
+          "repository": "vectordotdev/vector",
+          "state": "OPEN",
+          "title": "Allowing Remap to manipulate Metric values",
+          "unattributedComments": 0,
+          "uniqueCommenters": 7
+        }
+      ],
+      "number": 27598,
+      "reactions": 2,
+      "title": "feat(remap transform)!: validate metric edits when the program ends",
+      "unattributedComments": 0,
+      "uniqueCommenters": 1,
+      "updatedAt": "2026-12-17T21:37:40+00:00"
+    },
+    {
+      "linkedIssues": [],
+      "number": 27599,
+      "reactions": 2,
+      "title": "fix(topology): Hand off disk buffers from removed sinks on reload",
+      "unattributedComments": 0,
+      "uniqueCommenters": 1,
+      "updatedAt": "2026-12-18T03:45:25+00:00"
+    },
+    {
       "linkedIssues": [],
       "number": 27603,
       "reactions": 2,
       "title": "fix(config): analyze array items in schema flatten eligibility",
       "unattributedComments": 0,
       "uniqueCommenters": 1,
-      "updatedAt": "2026-12-17T17:19:56+00:00"
+      "updatedAt": "2026-12-18T00:14:32+00:00"
+    },
+    {
+      "linkedIssues": [],
+      "number": 27611,
+      "reactions": 3,
+      "title": "perf(tracing-limit): avoid allocating and formatting untracked fields",
+      "unattributedComments": 0,
+      "uniqueCommenters": 2,
+      "updatedAt": "2026-12-18T09:30:17+00:00"
+    },
+    {
+      "linkedIssues": [],
+      "number": 27612,
+      "reactions": 3,
+      "title": "chore(webhdfs sink): use Template for the prefix config field",
+      "unattributedComments": 0,
+      "uniqueCommenters": 2,
+      "updatedAt": "2026-12-18T13:41:09+00:00"
+    },
+    {
+      "linkedIssues": [
+        {
+          "number": 24705,
+          "reactions": 0,
+          "repository": "vectordotdev/vector",
+          "state": "OPEN",
+          "title": "Incorrect handling of EMFILE in opentelemetry source",
+          "unattributedComments": 0,
+          "uniqueCommenters": 0
+        }
+      ],
+      "number": 27614,
+      "reactions": 2,
+      "title": "fix(sources): keep HTTP servers running when accepting a connection fails",
+      "unattributedComments": 0,
+      "uniqueCommenters": 1,
+      "updatedAt": "2026-12-18T15:02:14+00:00"
     }
   ],
   "repository": "vectordotdev/vector",

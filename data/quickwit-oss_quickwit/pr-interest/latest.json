@@ -1,7 +1,7 @@
 {
-  "collectedAt": "2026-12-17T18:08:37.405285+00:00",
-  "excludedDrafts": 51,
-  "openPrs": 202,
+  "collectedAt": "2026-12-18T15:08:16.770839+00:00",
+  "excludedDrafts": 53,
+  "openPrs": 200,
   "prs": [
     {
       "linkedIssues": [],
@@ -473,15 +473,6 @@
     },
     {
       "linkedIssues": [],
-      "number": 6107,
-      "reactions": 2,
-      "title": "fix: Support datetime with timezone and with millis",
-      "unattributedComments": 0,
-      "uniqueCommenters": 1,
-      "updatedAt": "2026-12-04T17:07:55+00:00"
-    },
-    {
-      "linkedIssues": [],
       "number": 6196,
       "reactions": 0,
       "title": "fix: Properly shutdown quickwit-serve when subcomponents panic or otherwise error.",
@@ -908,7 +899,7 @@
       "title": "fix(metastore): do not hold the state guard across a lazy index load",
       "unattributedComments": 0,
       "uniqueCommenters": 0,
-      "updatedAt": "2026-11-04T18:13:11+00:00"
+      "updatedAt": "2026-12-17T18:31:00+00:00"
     },
     {
       "linkedIssues": [
@@ -1202,8 +1193,8 @@
       "reactions": 2,
       "title": "fix: start shard publication tracking on every ingest router node",
       "unattributedComments": 0,
-      "uniqueCommenters": 1,
-      "updatedAt": "2026-11-04T18:14:02+00:00"
+      "uniqueCommenters": 2,
+      "updatedAt": "2026-12-18T14:52:45+00:00"
     },
     {
       "linkedIssues": [],
@@ -1395,7 +1386,7 @@
       "title": "build(deps): bump bytestring from 1.5.1 to 1.6.1 in /quickwit",
       "unattributedComments": 0,
       "uniqueCommenters": 1,
-      "updatedAt": "2026-12-17T00:24:34+00:00"
+      "updatedAt": "2026-12-17T21:13:31+00:00"
     },
     {
       "linkedIssues": [],
@@ -1404,16 +1395,16 @@
       "title": "build(deps): bump reqsign-google from 3.2.0 to 4.0.0 in /quickwit",
       "unattributedComments": 0,
       "uniqueCommenters": 1,
-      "updatedAt": "2026-12-17T00:25:12+00:00"
+      "updatedAt": "2026-12-17T21:13:58+00:00"
     },
     {
       "linkedIssues": [],
       "number": 7089,
-      "reactions": 3,
+      "reactions": 2,
       "title": "build(deps): bump vrl from 0.38.0 to 0.41.0 in /quickwit",
       "unattributedComments": 0,
       "uniqueCommenters": 1,
-      "updatedAt": "2026-12-17T00:24:53+00:00"
+      "updatedAt": "2026-12-17T21:14:18+00:00"
     },
     {
       "linkedIssues": [],
@@ -1459,7 +1450,7 @@
       "title": "fix(indexing): cancel Uploader tasks on kill switch and bound upload duration",
       "unattributedComments": 0,
       "uniqueCommenters": 2,
-      "updatedAt": "2026-12-17T16:44:53+00:00"
+      "updatedAt": "2026-12-17T20:40:13+00:00"
     },
     {
       "linkedIssues": [],
@@ -1660,44 +1651,6 @@
     {
       "linkedIssues": [
         {
-          "number": 7161,
-          "reactions": 0,
-          "repository": "quickwit-oss/quickwit",
-          "state": "OPEN",
-          "title": "Detect ready cluster nodes advertising the same gRPC address",
-          "unattributedComments": 0,
-          "uniqueCommenters": 0
-        }
-      ],
-      "number": 7162,
-      "reactions": 1,
-      "title": "Log error when ready nodes share a gRPC address",
-      "unattributedComments": 0,
-      "uniqueCommenters": 1,
-      "updatedAt": "2026-12-17T14:57:57+00:00"
-    },
-    {
-      "linkedIssues": [
-        {
-          "number": 7163,
-          "reactions": 0,
-          "repository": "quickwit-oss/quickwit",
-          "state": "OPEN",
-          "title": "Key metastore, control plane, and other client pools by node ID instead of gRPC address",
-          "unattributedComments": 0,
-          "uniqueCommenters": 0
-        }
-      ],
-      "number": 7164,
-      "reactions": 2,
-      "title": "Key other pools by `NodeId`",
-      "unattributedComments": 0,
-      "uniqueCommenters": 1,
-      "updatedAt": "2026-12-17T13:57:34+00:00"
-    },
-    {
-      "linkedIssues": [
-        {
           "number": 7166,
           "reactions": 0,
           "repository": "quickwit-oss/quickwit",
@@ -1734,34 +1687,6 @@
       "updatedAt": "2026-12-14T08:52:57+00:00"
     },
     {
-      "linkedIssues": [
-        {
-          "number": 7176,
-          "reactions": 0,
-          "repository": "quickwit-oss/quickwit",
-          "state": "OPEN",
-          "title": "Attach node identity to OTLP resource attributes",
-          "unattributedComments": 0,
-          "uniqueCommenters": 0
-        }
-      ],
-      "number": 7177,
-      "reactions": 1,
-      "title": "Attach node identity to OTLP resource attributes",
-      "unattributedComments": 0,
-      "uniqueCommenters": 2,
-      "updatedAt": "2026-12-17T09:43:11+00:00"
-    },
-    {
-      "linkedIssues": [],
-      "number": 7178,
-      "reactions": 2,
-      "title": "Make the data dir volume size warning readable",
-      "unattributedComments": 0,
-      "uniqueCommenters": 1,
-      "updatedAt": "2026-12-17T17:38:48+00:00"
-    },
-    {
       "linkedIssues": [],
       "number": 7181,
       "reactions": 2,
@@ -1769,6 +1694,15 @@
       "unattributedComments": 0,
       "uniqueCommenters": 1,
       "updatedAt": "2026-12-17T16:23:59+00:00"
+    },
+    {
+      "linkedIssues": [],
+      "number": 7183,
+      "reactions": 2,
+      "title": "Fix throttling class label in GetObject attempt errors metric description",
+      "unattributedComments": 0,
+      "uniqueCommenters": 1,
+      "updatedAt": "2026-12-17T20:17:48+00:00"
     }
   ],
   "repository": "quickwit-oss/quickwit",

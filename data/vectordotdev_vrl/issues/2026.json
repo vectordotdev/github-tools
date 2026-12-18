@@ -7850,19 +7850,12 @@
     "draft": false,
     "id": 4232043711,
     "issue_type": null,
-    "labels": [
-      {
-        "color": "BDC3CD",
-        "description": "Pull requests that are awaiting their author.",
-        "id": 7173230675418129594,
-        "name": "meta:awaiting author"
-      }
-    ],
+    "labels": [],
     "number": 1895,
     "pull_request": {},
     "state": "open",
     "title": "chore(compiler): perf speedup through type-state sharing",
-    "updated_at": "2026-12-13T06:23:45Z",
+    "updated_at": "2026-12-18T14:37:01Z",
     "user": {
       "login": "klondikedragon"
     }
@@ -9263,7 +9256,7 @@
     }
   },
   {
-    "closed_at": null,
+    "closed_at": "2026-12-17T21:23:14Z",
     "created_at": "2026-09-17T23:27:51Z",
     "draft": false,
     "id": 4563827450,
@@ -9284,9 +9277,9 @@
     ],
     "number": 1952,
     "pull_request": {},
-    "state": "open",
+    "state": "closed",
     "title": "feat(compiler): implement first-class for loops",
-    "updated_at": "2026-12-17T16:16:59Z",
+    "updated_at": "2026-12-17T21:23:14Z",
     "user": {
       "login": "jimmystewpot"
     }
@@ -11471,7 +11464,7 @@
     }
   },
   {
-    "closed_at": null,
+    "closed_at": "2026-12-17T21:38:18Z",
     "created_at": "2026-11-10T09:33:39Z",
     "draft": true,
     "id": 5239021750,
@@ -11486,9 +11479,9 @@
     ],
     "number": 2043,
     "pull_request": {},
-    "state": "open",
+    "state": "closed",
     "title": "enhancement(value): add insert and remove variants with a modification hook",
-    "updated_at": "2026-11-19T18:32:10Z",
+    "updated_at": "2026-12-17T21:38:19Z",
     "user": {
       "login": "gwenaskell"
     }
@@ -12305,19 +12298,12 @@
     "draft": false,
     "id": 5446020186,
     "issue_type": null,
-    "labels": [
-      {
-        "color": "BDC3CD",
-        "description": "Pull requests that are awaiting their author.",
-        "id": 7173230675418129594,
-        "name": "meta:awaiting author"
-      }
-    ],
+    "labels": [],
     "number": 2077,
     "pull_request": {},
     "state": "open",
     "title": "perf(stdlib): avoid full-payload clones and owned path construction in `get`",
-    "updated_at": "2026-12-15T21:05:15Z",
+    "updated_at": "2026-12-18T14:40:47Z",
     "user": {
       "login": "jimmystewpot"
     }
@@ -13556,7 +13542,30 @@
     "pull_request": {},
     "state": "open",
     "title": "feat(compiler): add native for loops",
-    "updated_at": "2026-12-17T17:31:23Z",
+    "updated_at": "2026-12-17T19:35:05Z",
+    "user": {
+      "login": "pront"
+    }
+  },
+  {
+    "closed_at": "2026-12-17T20:03:39Z",
+    "created_at": "2026-12-17T19:33:52Z",
+    "draft": false,
+    "id": 5894047009,
+    "issue_type": null,
+    "labels": [
+      {
+        "color": "4FC887",
+        "description": "Changes in this PR do not need user-facing explanations in the release changelog",
+        "id": 405647549714097197,
+        "name": "no-changelog"
+      }
+    ],
+    "number": 2132,
+    "pull_request": {},
+    "state": "closed",
+    "title": "chore(compiler): add regression tests",
+    "updated_at": "2026-12-17T20:03:40Z",
     "user": {
       "login": "pront"
     }

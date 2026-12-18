@@ -1,9 +1,9 @@
 {
-  "collectedAt": "2026-12-17T18:09:13.297467+00:00",
-  "excludedAwaitingAuthorPrs": 276,
+  "collectedAt": "2026-12-18T15:05:19.929414+00:00",
+  "excludedAwaitingAuthorPrs": 273,
   "excludedBotPrs": 20,
-  "excludedDrafts": 132,
-  "openPrs": 547,
+  "excludedDrafts": 129,
+  "openPrs": 542,
   "prs": [
     {
       "createdAt": "2025-09-17T05:12:14+00:00",
@@ -249,7 +249,7 @@
       "createdAt": "2026-11-23T23:42:16+00:00",
       "number": 27306,
       "title": "feat(http sinks): support OAuth 2.0 client credentials in auth",
-      "updatedAt": "2026-12-12T15:23:45+00:00"
+      "updatedAt": "2026-12-17T22:13:23+00:00"
     },
     {
       "createdAt": "2026-11-24T16:48:10+00:00",
@@ -387,25 +387,19 @@
       "createdAt": "2026-12-08T20:06:28+00:00",
       "number": 27483,
       "title": "feat(opentelemetry sink): export traces over OTLP/gRPC",
-      "updatedAt": "2026-12-12T15:41:56+00:00"
+      "updatedAt": "2026-12-17T22:12:16+00:00"
     },
     {
       "createdAt": "2026-12-08T20:58:18+00:00",
       "number": 27485,
       "title": "test(opentelemetry sink): add Collector-backed gRPC coverage",
-      "updatedAt": "2026-12-08T21:41:21+00:00"
+      "updatedAt": "2026-12-17T23:04:12+00:00"
     },
     {
       "createdAt": "2026-12-09T18:59:03+00:00",
       "number": 27504,
       "title": "fix(sources): share lazily-initialized ListenFd across socket binds",
       "updatedAt": "2026-12-14T05:03:58+00:00"
-    },
-    {
-      "createdAt": "2026-12-09T22:28:37+00:00",
-      "number": 27508,
-      "title": "fix(datadog_metrics sink): aggregate COUNTs before batching",
-      "updatedAt": "2026-12-15T18:44:36+00:00"
     },
     {
       "createdAt": "2026-12-10T07:19:39+00:00",
@@ -429,7 +423,7 @@
       "createdAt": "2026-12-11T18:19:14+00:00",
       "number": 27546,
       "title": "fix(templating): render all strftime parts of a template from one timestamp",
-      "updatedAt": "2026-12-15T18:01:55+00:00"
+      "updatedAt": "2026-12-17T18:24:57+00:00"
     },
     {
       "createdAt": "2026-12-11T19:34:19+00:00",
@@ -456,20 +450,38 @@
       "updatedAt": "2026-12-15T06:23:35+00:00"
     },
     {
-      "createdAt": "2026-12-15T12:17:02+00:00",
-      "number": 27571,
-      "title": "chore(core): add standalone typed trace protobuf encoding",
-      "updatedAt": "2026-12-15T13:04:09+00:00"
-    },
-    {
       "createdAt": "2026-12-15T12:29:02+00:00",
       "number": 27572,
       "title": "fix(elasticsearch sink): bound pending batches without reducing per-endpoint concurrency",
       "updatedAt": "2026-12-17T07:06:47+00:00"
+    },
+    {
+      "createdAt": "2026-12-16T22:24:18+00:00",
+      "number": 27598,
+      "title": "feat(remap transform)!: validate metric edits when the program ends",
+      "updatedAt": "2026-12-17T21:37:40+00:00"
+    },
+    {
+      "createdAt": "2026-12-18T01:07:42+00:00",
+      "number": 27611,
+      "title": "perf(tracing-limit): avoid allocating and formatting untracked fields",
+      "updatedAt": "2026-12-18T09:30:17+00:00"
+    },
+    {
+      "createdAt": "2026-12-18T13:37:37+00:00",
+      "number": 27612,
+      "title": "chore(webhdfs sink): use Template for the prefix config field",
+      "updatedAt": "2026-12-18T13:41:09+00:00"
+    },
+    {
+      "createdAt": "2026-12-18T15:00:06+00:00",
+      "number": 27614,
+      "title": "fix(sources): keep HTTP servers running when accepting a connection fails",
+      "updatedAt": "2026-12-18T15:02:14+00:00"
     }
   ],
   "repository": "vectordotdev/vector",
-  "reviewedPrs": 42,
+  "reviewedPrs": 41,
   "schemaVersion": 1,
   "unknownPrs": 0
 }

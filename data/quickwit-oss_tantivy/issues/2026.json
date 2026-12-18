@@ -3036,7 +3036,7 @@
     "pull_request": {},
     "state": "open",
     "title": "Fix MoreLikeThis panic on indexes with deleted documents",
-    "updated_at": "2026-08-05T16:47:23Z",
+    "updated_at": "2026-12-17T22:44:13Z",
     "user": {
       "login": "stumpylog"
     }
@@ -4176,7 +4176,7 @@
     "pull_request": {},
     "state": "open",
     "title": "Fix nested all-negative boolean clauses matching zero documents",
-    "updated_at": "2026-08-08T21:10:45Z",
+    "updated_at": "2026-12-17T23:00:34Z",
     "user": {
       "login": "stumpylog"
     }
@@ -7324,7 +7324,7 @@
     "pull_request": {},
     "state": "open",
     "title": "aggregation: charge the term dictionary of computed text sources against the memory limit",
-    "updated_at": "2026-11-20T19:02:42Z",
+    "updated_at": "2026-12-18T14:30:21Z",
     "user": {
       "login": "0xamlab"
     }
@@ -9851,7 +9851,7 @@
     }
   },
   {
-    "closed_at": null,
+    "closed_at": "2026-12-18T11:53:08Z",
     "created_at": "2026-12-16T15:21:57Z",
     "draft": false,
     "id": 5868123493,
@@ -9859,9 +9859,9 @@
     "labels": [],
     "number": 3359,
     "pull_request": {},
-    "state": "open",
+    "state": "closed",
     "title": "jitexpr: deduplicate REGEXP_EXTRACT matches via EvalContext and interned regexes",
-    "updated_at": "2026-12-17T15:14:28Z",
+    "updated_at": "2026-12-18T11:53:11Z",
     "user": {
       "login": "Mallets"
     }
@@ -9896,7 +9896,7 @@
     }
   },
   {
-    "closed_at": null,
+    "closed_at": "2026-12-18T12:04:39Z",
     "created_at": "2026-12-17T14:45:51Z",
     "draft": false,
     "id": 5888925529,
@@ -9904,11 +9904,57 @@
     "labels": [],
     "number": 3361,
     "pull_request": {},
-    "state": "open",
+    "state": "closed",
     "title": "jitexpr: strip unused REGEXP_EXTRACT capture groups before compilation",
-    "updated_at": "2026-12-17T16:44:54Z",
+    "updated_at": "2026-12-18T12:04:41Z",
     "user": {
       "login": "Mallets"
+    }
+  },
+  {
+    "closed_at": null,
+    "created_at": "2026-12-18T03:19:39Z",
+    "id": 7093585591,
+    "issue_type": null,
+    "labels": [],
+    "number": 3363,
+    "state": "open",
+    "title": "MemoryArena::write_at / store writes uninitialized padding bytes, causing UB when read back via slice",
+    "updated_at": "2026-12-18T14:25:44Z",
+    "user": {
+      "login": "yilin0518"
+    }
+  },
+  {
+    "closed_at": null,
+    "created_at": "2026-12-18T07:49:54Z",
+    "draft": false,
+    "id": 5903033063,
+    "issue_type": null,
+    "labels": [],
+    "number": 3364,
+    "pull_request": {},
+    "state": "open",
+    "title": "Return ordered bounds for empty f64 columns",
+    "updated_at": "2026-12-18T07:51:48Z",
+    "user": {
+      "login": "jaideeppyne"
+    }
+  },
+  {
+    "closed_at": null,
+    "created_at": "2026-12-18T14:55:58Z",
+    "draft": false,
+    "id": 5909365214,
+    "issue_type": null,
+    "labels": [],
+    "number": 3365,
+    "pull_request": {},
+    "state": "open",
+    "title": "[stacker] Make arena write safety contracts explicit",
+    "updated_at": "2026-12-18T14:59:05Z",
+    "user": {
+      "login": "0xamlab"
     }
   }
 ]
