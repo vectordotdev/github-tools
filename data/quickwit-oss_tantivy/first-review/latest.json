@@ -1,8 +1,8 @@
 {
-  "collectedAt": "2026-12-18T15:05:09.156353+00:00",
+  "collectedAt": "2026-12-23T13:44:58.734890+00:00",
   "excludedAwaitingAuthorPrs": 0,
   "excludedBotPrs": 16,
-  "excludedDrafts": 32,
+  "excludedDrafts": 33,
   "openPrs": 211,
   "prs": [
     {
@@ -190,12 +190,6 @@
       "number": 2921,
       "title": "fix(query-grammar): handle set_field(None) on Exists without panic",
       "updatedAt": "2026-05-04T02:34:09+00:00"
-    },
-    {
-      "createdAt": "2026-05-17T13:14:24+00:00",
-      "number": 2934,
-      "title": "postings: add a basic test for TermFrequencyRecorder",
-      "updatedAt": "2026-05-17T13:14:24+00:00"
     },
     {
       "createdAt": "2026-05-19T19:34:09+00:00",
@@ -603,7 +597,7 @@
       "createdAt": "2026-11-23T11:04:06+00:00",
       "number": 3280,
       "title": "Align stop word and stemmer language coverage at 41 languages",
-      "updatedAt": "2026-12-12T11:41:48+00:00"
+      "updatedAt": "2026-12-22T10:44:25+00:00"
     },
     {
       "createdAt": "2026-11-23T21:21:19+00:00",
@@ -768,16 +762,10 @@
       "updatedAt": "2026-12-11T15:13:04+00:00"
     },
     {
-      "createdAt": "2026-12-12T02:07:32+00:00",
-      "number": 3350,
-      "title": "Propagate real errors from BooleanWeight::explain",
-      "updatedAt": "2026-12-12T02:09:42+00:00"
-    },
-    {
       "createdAt": "2026-12-13T03:37:13+00:00",
       "number": 3352,
       "title": "Reduce retained heap memory for Boolean term intersections",
-      "updatedAt": "2026-12-13T03:39:08+00:00"
+      "updatedAt": "2026-12-21T05:33:36+00:00"
     },
     {
       "createdAt": "2026-12-14T14:46:00+00:00",
@@ -807,11 +795,23 @@
       "createdAt": "2026-12-18T14:55:58+00:00",
       "number": 3365,
       "title": "[stacker] Make arena write safety contracts explicit",
-      "updatedAt": "2026-12-18T14:59:05+00:00"
+      "updatedAt": "2026-12-18T21:41:05+00:00"
+    },
+    {
+      "createdAt": "2026-12-21T00:11:38+00:00",
+      "number": 3367,
+      "title": "fix(indexer): recover from orphan delete file left by interrupted commit",
+      "updatedAt": "2026-12-21T07:36:06+00:00"
+    },
+    {
+      "createdAt": "2026-12-23T02:50:25+00:00",
+      "number": 3369,
+      "title": "Document that doc_freq includes deleted documents",
+      "updatedAt": "2026-12-23T02:51:38+00:00"
     }
   ],
   "repository": "quickwit-oss/tantivy",
-  "reviewedPrs": 29,
+  "reviewedPrs": 28,
   "schemaVersion": 1,
   "unknownPrs": 0
 }

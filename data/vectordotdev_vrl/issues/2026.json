@@ -7855,7 +7855,7 @@
     "pull_request": {},
     "state": "open",
     "title": "chore(compiler): perf speedup through type-state sharing",
-    "updated_at": "2026-12-18T14:37:01Z",
+    "updated_at": "2026-12-23T02:20:16Z",
     "user": {
       "login": "klondikedragon"
     }
@@ -12162,19 +12162,12 @@
     "draft": false,
     "id": 5367426137,
     "issue_type": null,
-    "labels": [
-      {
-        "color": "BDC3CD",
-        "description": "Pull requests that are awaiting their author.",
-        "id": 7173230675418129594,
-        "name": "meta:awaiting author"
-      }
-    ],
+    "labels": [],
     "number": 2071,
     "pull_request": {},
     "state": "open",
     "title": "chore(deps): replace serde_yaml_ng with serde-saphyr",
-    "updated_at": "2026-12-03T14:39:51Z",
+    "updated_at": "2026-12-19T14:36:15Z",
     "user": {
       "login": "shrey-aria"
     }
@@ -12303,7 +12296,7 @@
     "pull_request": {},
     "state": "open",
     "title": "perf(stdlib): avoid full-payload clones and owned path construction in `get`",
-    "updated_at": "2026-12-18T14:40:47Z",
+    "updated_at": "2026-12-22T22:21:20Z",
     "user": {
       "login": "jimmystewpot"
     }
@@ -12974,7 +12967,7 @@
     "pull_request": {},
     "state": "open",
     "title": "fix(stdlib): return the all-zero mask for a /0 subnet in ip_subnet",
-    "updated_at": "2026-12-15T14:40:18Z",
+    "updated_at": "2026-12-22T14:42:04Z",
     "user": {
       "login": "arpitjain099"
     }
@@ -13505,12 +13498,19 @@
     "draft": false,
     "id": 5858859792,
     "issue_type": null,
-    "labels": [],
+    "labels": [
+      {
+        "color": "BDC3CD",
+        "description": "Pull requests that are awaiting their author.",
+        "id": 7173230675418129594,
+        "name": "meta:awaiting author"
+      }
+    ],
     "number": 2129,
     "pull_request": {},
     "state": "open",
     "title": "fix(stdlib)!: mark uuid_v7 fallible for an explicit timestamp",
-    "updated_at": "2026-12-16T19:42:54Z",
+    "updated_at": "2026-12-22T14:47:04Z",
     "user": {
       "login": "arpitjain099"
     }
@@ -13537,12 +13537,19 @@
     "draft": true,
     "id": 5892006797,
     "issue_type": null,
-    "labels": [],
+    "labels": [
+      {
+        "color": "BDC3CD",
+        "description": "Pull requests that are awaiting their author.",
+        "id": 7173230675418129594,
+        "name": "meta:awaiting author"
+      }
+    ],
     "number": 2131,
     "pull_request": {},
     "state": "open",
     "title": "feat(compiler): add native for loops",
-    "updated_at": "2026-12-17T19:35:05Z",
+    "updated_at": "2026-12-18T15:04:13Z",
     "user": {
       "login": "pront"
     }
@@ -13568,6 +13575,59 @@
     "updated_at": "2026-12-17T20:03:40Z",
     "user": {
       "login": "pront"
+    }
+  },
+  {
+    "closed_at": "2026-12-21T15:23:50Z",
+    "created_at": "2026-12-21T15:01:38Z",
+    "draft": false,
+    "id": 5954594615,
+    "issue_type": null,
+    "labels": [
+      {
+        "color": "4FC887",
+        "description": "Changes in this PR do not need user-facing explanations in the release changelog",
+        "id": 405647549714097197,
+        "name": "no-changelog"
+      }
+    ],
+    "number": 2133,
+    "pull_request": {},
+    "state": "closed",
+    "title": "chore(ci): use Datadog Workload Identity Federation for API keys",
+    "updated_at": "2026-12-21T15:23:52Z",
+    "user": {
+      "login": "arnaudpy"
+    }
+  },
+  {
+    "closed_at": null,
+    "created_at": "2026-12-22T12:14:35Z",
+    "draft": false,
+    "id": 5975521095,
+    "issue_type": null,
+    "labels": [],
+    "number": 2134,
+    "pull_request": {},
+    "state": "open",
+    "title": "perf(compiler): skip type state snapshots when later arguments cannot observe side effects",
+    "updated_at": "2026-12-23T01:35:33Z",
+    "user": {
+      "login": "myh315"
+    }
+  },
+  {
+    "closed_at": null,
+    "created_at": "2026-12-23T02:20:19Z",
+    "id": 7203566578,
+    "issue_type": null,
+    "labels": [],
+    "number": 2135,
+    "state": "open",
+    "title": "perf(compiler): reduce redundant type merges and type re-traversal in large VRL programs",
+    "updated_at": "2026-12-23T02:20:19Z",
+    "user": {
+      "login": "myh315"
     }
   }
 ]

@@ -13,7 +13,7 @@ use serde_json::{Value, json};
 use std::{collections::HashMap, path::Path};
 
 const ISSUE: &str = r#"fragment InterestIssue on Issue {
-  id issueNumber: number title state repository { nameWithOwner isPrivate }
+  id issueNumber: number title state repository { nameWithOwner visibility }
   reactions { totalCount }
   comments(first:100) { nodes { id author { login } } pageInfo { hasNextPage endCursor } }
 }"#;
@@ -125,15 +125,19 @@ fn engagement(
     }
     Ok(commenters.finish(reactions))
 }
+fn is_public_linked_issue(issue: &Value) -> Result<bool> {
+    let repository = gql::required(issue, "repository")?;
+    match gql::string(repository, "visibility")? {
+        "PUBLIC" => Ok(true),
+        "PRIVATE" | "INTERNAL" => Ok(false),
+        _ => anyhow::bail!("Unknown linked issue repository visibility"),
+    }
+}
 fn linked_issue(
     issue: &Value,
     fetch: &mut impl FnMut(&str, Value) -> Result<Value>,
 ) -> Result<LinkedIssue> {
     let repository = gql::required(issue, "repository")?;
-    ensure!(
-        gql::required(repository, "isPrivate")?.as_bool() == Some(false),
-        "Private or unknown linked issue repository"
-    );
     let state = gql::string(issue, "state")?;
     ensure!(
         matches!(state, "OPEN" | "CLOSED"),
@@ -201,6 +205,9 @@ fn collect(
         )?;
         let mut linked_issues = vec![];
         for issue in linked {
+            if !is_public_linked_issue(&issue)? {
+                continue;
+            }
             let id = gql::string(&issue, "id")?.to_owned();
             if !cache.contains_key(&id) {
                 cache.insert(id.clone(), linked_issue(&issue, &mut fetch)?);
@@ -281,10 +288,12 @@ fn recover_closing_links(
             if !cache.contains_key(&key) {
                 let (owner, name) = key.0.split_once('/').context("Invalid linked repository")?;
                 let data = fetch(&query, json!({"owner":owner,"name":name,"number":key.1}))?;
-                let issue = linked_issue(
-                    gql::required(gql::required(&data, "repository")?, "issue")?,
-                    fetch,
-                )?;
+                let issue = gql::required(gql::required(&data, "repository")?, "issue")?;
+                ensure!(
+                    is_public_linked_issue(issue)?,
+                    "Public Development panel returned a non-public linked issue"
+                );
+                let issue = linked_issue(issue, fetch)?;
                 ensure!(
                     issue.repository.eq_ignore_ascii_case(&key.0) && issue.number == key.1,
                     "Linked issue identity mismatch"
@@ -344,7 +353,7 @@ mod tests {
         )
     }
     fn issue(repo: &str, n: u64) -> Value {
-        json!({"id":format!("{repo}-{n}"),"issueNumber":n,"title":"Demand","state":"CLOSED","repository":{"nameWithOwner":repo,"isPrivate":false},
+        json!({"id":format!("{repo}-{n}"),"issueNumber":n,"title":"Demand","state":"CLOSED","repository":{"nameWithOwner":repo,"visibility":"PUBLIC"},
             "reactions":{"totalCount":7},"comments":comments(true)})
     }
     fn pr(n: u64, draft: bool, linked: Value) -> Value {
@@ -437,8 +446,6 @@ mod tests {
                         .map(|n| pr(n, n == 4, page(vec![], None)))
                         .collect();
                     Ok(json!({"repository": {"pullRequests": page(prs, None)}}))
-                } else if query.contains("visibility") {
-                    Ok(json!({"repository": {"nameWithOwner": "example/project", "visibility": "PUBLIC"}}))
                 } else if query.contains("issue(number:") {
                     let number = variables["number"].as_u64().unwrap();
                     hydrated.push(number);
@@ -448,7 +455,8 @@ mod tests {
                     linked["comments"] = comments(false);
                     Ok(json!({"repository": {"issue": linked}}))
                 } else {
-                    panic!("Unexpected query: {query}")
+                    assert!(query.contains("visibility"));
+                    Ok(json!({"repository": {"nameWithOwner": "example/project", "visibility": "PUBLIC"}}))
                 }
             },
             |repo, number| {
@@ -551,13 +559,50 @@ mod tests {
     }
 
     #[test]
+    fn omits_non_public_links_before_reading_their_details() {
+        let dir = TempDir::new();
+        let mut public = issue("public/repo", 7);
+        public["comments"] = comments(false);
+        let links = page(
+            vec![
+                json!({"id": "private", "repository": {"visibility": "PRIVATE"}}),
+                public,
+                json!({"id": "internal", "repository": {"visibility": "INTERNAL"}}),
+            ],
+            None,
+        );
+        run_with_fetch(
+            &config(),
+            dir.path(),
+            |query, _| {
+                assert!(query.contains("pullRequests("));
+                Ok(json!({"repository": {
+                    "pullRequests": page(vec![pr(1, false, links.clone())], None)
+                }}))
+            },
+            |_, _| panic!("Unexpected panel lookup"),
+        )
+        .unwrap();
+        let path = dir.path().join("latest.json");
+        let saved: Value = serde_json::from_slice(&fs::read(path).unwrap()).unwrap();
+        assert_eq!(
+            saved["prs"][0]["linkedIssues"],
+            json!([{
+                "repository": "public/repo", "number": 7, "title": "Demand",
+                "state": "CLOSED", "reactions": 7, "uniqueCommenters": 1,
+                "unattributedComments": 1
+            }])
+        );
+    }
+
+    #[test]
     fn failed_or_invalid_nested_pages_leave_previous_snapshot_intact() {
         for bad in [
             json!(null),
             page(
                 vec![{
-                    let mut issue = issue("private/repo", 7);
-                    issue["repository"]["isPrivate"] = json!(true);
+                    let mut issue = issue("other/repo", 7);
+                    issue["repository"]["visibility"] = Value::Null;
                     issue
                 }],
                 None,

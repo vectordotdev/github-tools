@@ -1,5 +1,5 @@
 {
-  "collectedAt": "2026-12-18T15:04:37.687415+00:00",
+  "collectedAt": "2026-12-23T14:11:42.073766+00:00",
   "issues": [
     {
       "number": 33,
@@ -8725,7 +8725,7 @@
     },
     {
       "number": 18249,
-      "reactions": 76,
+      "reactions": 77,
       "title": "Client side load balancing",
       "unattributedComments": 0,
       "uniqueCommenters": 2
@@ -9596,7 +9596,7 @@
       "reactions": 45,
       "title": "Get avro schema from registry",
       "unattributedComments": 0,
-      "uniqueCommenters": 1
+      "uniqueCommenters": 2
     },
     {
       "number": 19585,
@@ -11567,7 +11567,7 @@
     },
     {
       "number": 22940,
-      "reactions": 3,
+      "reactions": 4,
       "title": "JSON Support for opentelemetry source",
       "unattributedComments": 0,
       "uniqueCommenters": 1
@@ -11679,7 +11679,7 @@
     },
     {
       "number": 23017,
-      "reactions": 12,
+      "reactions": 13,
       "title": "Feature request - Generic gNMI source receiver",
       "unattributedComments": 0,
       "uniqueCommenters": 0
@@ -12172,7 +12172,7 @@
       "reactions": 0,
       "title": "Rewrite host_metrics",
       "unattributedComments": 0,
-      "uniqueCommenters": 7
+      "uniqueCommenters": 8
     },
     {
       "number": 23651,
@@ -12652,7 +12652,7 @@
     },
     {
       "number": 24349,
-      "reactions": 6,
+      "reactions": 7,
       "title": "file sink: Rotation of output files doesn't work",
       "unattributedComments": 0,
       "uniqueCommenters": 0
@@ -12900,7 +12900,7 @@
       "reactions": 1,
       "title": "vector_component_discarded_events_total metric not showing/incrementing for gcp_pubsub sink when disk buffer is full (drop_newest)",
       "unattributedComments": 0,
-      "uniqueCommenters": 0
+      "uniqueCommenters": 1
     },
     {
       "number": 24617,
@@ -13995,13 +13995,6 @@
       "uniqueCommenters": 1
     },
     {
-      "number": 26728,
-      "reactions": 0,
-      "title": "Make websocket source consume message-id and support last_received URL values",
-      "unattributedComments": 0,
-      "uniqueCommenters": 0
-    },
-    {
       "number": 26737,
       "reactions": 0,
       "title": "Elasticsearch sink loses backpressure during retries and can OOM",
@@ -14412,7 +14405,7 @@
       "reactions": 0,
       "title": "`character_delimited` / `newline_delimited` framing: `max_length` is not enforced until a delimiter arrives, so one TCP connection can grow memory without bound",
       "unattributedComments": 0,
-      "uniqueCommenters": 0
+      "uniqueCommenters": 1
     },
     {
       "number": 27423,
@@ -14447,7 +14440,7 @@
       "reactions": 0,
       "title": "splunk_hec source: `channel` metadata is written to `%splunk_hec.splunk_channel` but the schema declares `%splunk_hec.channel` (Vector log namespace)",
       "unattributedComments": 0,
-      "uniqueCommenters": 0
+      "uniqueCommenters": 1
     },
     {
       "number": 27474,
@@ -14532,6 +14525,41 @@
       "title": "HTTP sink rejects valid percent-encoded URIs (%20) with Invalid strftime item",
       "unattributedComments": 0,
       "uniqueCommenters": 1
+    },
+    {
+      "number": 27618,
+      "reactions": 0,
+      "title": "opentelemetry sink: support GCP authentication (access token from service account / external_account credentials) for Google Cloud's OTLP endpoint",
+      "unattributedComments": 0,
+      "uniqueCommenters": 2
+    },
+    {
+      "number": 27622,
+      "reactions": 0,
+      "title": "OpenTelemetry source: add `grpc.headers` to enrich events with gRPC request metadata",
+      "unattributedComments": 0,
+      "uniqueCommenters": 0
+    },
+    {
+      "number": 27635,
+      "reactions": 0,
+      "title": "Introduce option to exclude virtual filesystems in host_metrics",
+      "unattributedComments": 0,
+      "uniqueCommenters": 2
+    },
+    {
+      "number": 27649,
+      "reactions": 0,
+      "title": "file source: skip opening stale files and close inactive FDs (28k–60k stale Pod logs cause 1.6C / 793MiB RSS)",
+      "unattributedComments": 0,
+      "uniqueCommenters": 0
+    },
+    {
+      "number": 27666,
+      "reactions": 0,
+      "title": "windows_event_log source drops `&`, `<` and `>` from event_data and string_inserts",
+      "unattributedComments": 0,
+      "uniqueCommenters": 0
     }
   ],
   "repository": "vectordotdev/vector",

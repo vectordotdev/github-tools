@@ -1,5 +1,5 @@
 {
-  "collectedAt": "2026-12-18T15:01:02.543853+00:00",
+  "collectedAt": "2026-12-23T14:22:39.488363+00:00",
   "issues": [
     {
       "number": 103,
@@ -4629,25 +4629,11 @@
       "uniqueCommenters": 1
     },
     {
-      "number": 6840,
-      "reactions": 0,
-      "title": "[bug] File-backed metastore holds the global state lock across a lazy index load, stalling unrelated metadata operations",
-      "unattributedComments": 0,
-      "uniqueCommenters": 0
-    },
-    {
       "number": 6841,
       "reactions": 0,
       "title": "[bug] control plane: create_index never replies while a Ready indexer's ApplyIndexingPlan RPC is pending",
       "unattributedComments": 0,
       "uniqueCommenters": 1
-    },
-    {
-      "number": 6842,
-      "reactions": 0,
-      "title": "[bug] ingest v2: `commit=wait_for` and `force` requests hang indefinitely when all documents are rejected, because the publish tracker waits for an already published position",
-      "unattributedComments": 0,
-      "uniqueCommenters": 0
     },
     {
       "number": 6846,
@@ -4788,6 +4774,13 @@
       "title": "Replace hardcoded personal path with dynamic repo root in fmt skill",
       "unattributedComments": 0,
       "uniqueCommenters": 0
+    },
+    {
+      "number": 7201,
+      "reactions": 0,
+      "title": "Delete task with `start_timestamp`/`end_timestamp` also deletes matching documents outside the range",
+      "unattributedComments": 0,
+      "uniqueCommenters": 2
     }
   ],
   "repository": "quickwit-oss/quickwit",
