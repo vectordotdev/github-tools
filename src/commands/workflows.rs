@@ -14,9 +14,6 @@ use std::path::Path;
 fn dockerhub_nightly_repo() -> String {
     std::env::var("DOCKERHUB_NIGHTLY_REPO").unwrap_or_else(|_| "timberio/vector".to_string())
 }
-fn dockerhub_vector_dev_repo() -> String {
-    std::env::var("DOCKERHUB_VECTOR_DEV_REPO").unwrap_or_else(|_| "timberio/vector-dev".to_string())
-}
 
 /// Fetches issues and discussions for a single repo.
 pub fn fetch_all(repo_str: &str, since: Option<&str>) -> Result<()> {
@@ -109,7 +106,7 @@ pub fn generate_all(repo_str: &str, start: Option<&str>) -> Result<()> {
     Ok(())
 }
 
-/// Ports purge_all.sh: runs all three purge variants.
+/// Purge old nightlies from both registries and untagged GitHub versions.
 pub fn purge_all(older_than: u32, dry_run: bool, yes: bool) -> Result<()> {
     use anyhow::Context;
     let client = Client::new();
@@ -147,19 +144,6 @@ pub fn purge_all(older_than: u32, dry_run: bool, yes: bool) -> Result<()> {
         older_than,
         dry_run,
         yes,
-    )?;
-
-    println!("\n=== Purge vector-dev (Docker Hub) ===");
-    purge::purge_dockerhub_images(
-        &client,
-        &dockerhub_vector_dev_repo(),
-        &docker_username,
-        &docker_password,
-        Path::new("out/purge/vector_dev_dockerhub.jsonl"),
-        older_than,
-        dry_run,
-        yes,
-        |_| true,
     )?;
 
     println!("\nAll purge operations completed.");

@@ -96,10 +96,10 @@ Pipeline:
   generate-charts    Render HTML dashboards into docs/ from out/summaries/
 
 Purge:
-  purge-all          Run all purge operations (workflow)
-  purge nightly      Purge old nightly images from GitHub and Docker Hub
-  purge untagged     Purge untagged GitHub container images
-  purge vector-dev   Purge old vector-dev images from Docker Hub
+  purge-all                Run all purge operations (workflow)
+  purge github nightly     Purge old nightly images from GitHub
+  purge dockerhub nightly  Purge old nightly images from Docker Hub
+  purge github untagged    Purge untagged GitHub container images
 
 AI review:
   automated-review-stats  Count review bot comments by reaction (liked / disliked / no signal)
