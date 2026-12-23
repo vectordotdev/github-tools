@@ -2467,7 +2467,7 @@
     }
   },
   {
-    "closed_at": null,
+    "closed_at": "2026-12-18T22:18:15Z",
     "created_at": "2026-05-17T13:14:24Z",
     "draft": false,
     "id": 3697335292,
@@ -2475,9 +2475,9 @@
     "labels": [],
     "number": 2934,
     "pull_request": {},
-    "state": "open",
+    "state": "closed",
     "title": "postings: add a basic test for TermFrequencyRecorder",
-    "updated_at": "2026-05-17T13:14:24Z",
+    "updated_at": "2026-12-18T22:18:15Z",
     "user": {
       "login": "c-tonneslan"
     }
@@ -8495,7 +8495,7 @@
     "number": 3276,
     "state": "open",
     "title": "`save_metas` does not sync the directory after writing `meta.json`",
-    "updated_at": "2026-11-21T11:41:06Z",
+    "updated_at": "2026-12-18T18:11:17Z",
     "user": {
       "login": "hcrosse"
     }
@@ -8559,7 +8559,7 @@
     "pull_request": {},
     "state": "open",
     "title": "Align stop word and stemmer language coverage at 41 languages",
-    "updated_at": "2026-12-12T11:41:48Z",
+    "updated_at": "2026-12-22T10:44:25Z",
     "user": {
       "login": "emarks-eyevi"
     }
@@ -8749,7 +8749,7 @@
     }
   },
   {
-    "closed_at": null,
+    "closed_at": "2026-12-23T08:17:06Z",
     "created_at": "2026-11-25T21:39:40Z",
     "draft": false,
     "id": 5499624999,
@@ -8757,9 +8757,9 @@
     "labels": [],
     "number": 3291,
     "pull_request": {},
-    "state": "open",
-    "title": "Optimize SSTable lookups with lazy TermInfo decoding",
-    "updated_at": "2026-12-13T01:17:57Z",
+    "state": "closed",
+    "title": "Optimize SSTable lookups",
+    "updated_at": "2026-12-23T08:17:06Z",
     "user": {
       "login": "PSeitz"
     }
@@ -9711,7 +9711,7 @@
     }
   },
   {
-    "closed_at": null,
+    "closed_at": "2026-12-23T06:25:10Z",
     "created_at": "2026-12-12T02:07:32Z",
     "draft": false,
     "id": 5786516503,
@@ -9719,9 +9719,9 @@
     "labels": [],
     "number": 3350,
     "pull_request": {},
-    "state": "open",
+    "state": "closed",
     "title": "Propagate real errors from BooleanWeight::explain",
-    "updated_at": "2026-12-12T02:09:42Z",
+    "updated_at": "2026-12-23T06:25:20Z",
     "user": {
       "login": "DylanSYHoh"
     }
@@ -9751,7 +9751,7 @@
     "pull_request": {},
     "state": "open",
     "title": "Reduce retained heap memory for Boolean term intersections",
-    "updated_at": "2026-12-13T03:39:08Z",
+    "updated_at": "2026-12-21T05:33:36Z",
     "user": {
       "login": "vadelma-agent"
     }
@@ -9952,9 +9952,71 @@
     "pull_request": {},
     "state": "open",
     "title": "[stacker] Make arena write safety contracts explicit",
-    "updated_at": "2026-12-18T14:59:05Z",
+    "updated_at": "2026-12-18T21:41:05Z",
     "user": {
       "login": "0xamlab"
+    }
+  },
+  {
+    "closed_at": null,
+    "created_at": "2026-12-20T15:57:16Z",
+    "id": 7139105255,
+    "issue_type": null,
+    "labels": [],
+    "number": 3366,
+    "state": "open",
+    "title": "A commit that stops before `meta.json` leaves `<segment>.<opstamp>.del` on disk; the next commit at that opstamp fails with `FileAlreadyExists`",
+    "updated_at": "2026-12-20T15:57:16Z",
+    "user": {
+      "login": "intojhanurag"
+    }
+  },
+  {
+    "closed_at": null,
+    "created_at": "2026-12-21T00:11:38Z",
+    "draft": false,
+    "id": 5942498253,
+    "issue_type": null,
+    "labels": [],
+    "number": 3367,
+    "pull_request": {},
+    "state": "open",
+    "title": "fix(indexer): recover from orphan delete file left by interrupted commit",
+    "updated_at": "2026-12-21T07:36:06Z",
+    "user": {
+      "login": "wangentong50-cmyk"
+    }
+  },
+  {
+    "closed_at": null,
+    "created_at": "2026-12-22T15:37:58Z",
+    "draft": true,
+    "id": 5979870392,
+    "issue_type": null,
+    "labels": [],
+    "number": 3368,
+    "pull_request": {},
+    "state": "open",
+    "title": "jitexpr: decode full SSTable dictionary blocks on miss to avoid repeated Zstd decompression",
+    "updated_at": "2026-12-23T09:54:23Z",
+    "user": {
+      "login": "Mallets"
+    }
+  },
+  {
+    "closed_at": null,
+    "created_at": "2026-12-23T02:50:25Z",
+    "draft": false,
+    "id": 5992208149,
+    "issue_type": null,
+    "labels": [],
+    "number": 3369,
+    "pull_request": {},
+    "state": "open",
+    "title": "Document that doc_freq includes deleted documents",
+    "updated_at": "2026-12-23T02:51:38Z",
+    "user": {
+      "login": "Ali-Karaki"
     }
   }
 ]

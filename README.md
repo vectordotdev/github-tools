@@ -461,11 +461,13 @@ It runs in `fetch-all`, including with `--since`, and accepts `GITHUB_TOKEN` or
 existing authenticated `gh`. Every open non-draft PR contributes its reactions
 and distinct conversation commenters. GitHub `closingIssuesReferences` supplies
 explicit closing links, including manual links, closed issues, and cross-repository
-issues; arbitrary mentions are excluded. Each linked issue contributes the same
-counts and is included once per PR. Linked issues shared by PRs reuse one collected
-result. Commenters include authors and bots, matching issue interest; unavailable
-authors are counted separately. Inline review comments, review bodies, and comment
-reactions are excluded.
+issues; arbitrary mentions are excluded. The collector omits references to private
+and internal repositories. If GitHub does not provide a recognized visibility,
+the prior snapshot stays in place. Each linked issue from a public repository
+contributes the same counts and is included once per PR. Linked issues shared by
+PRs reuse one collected result. Commenters include authors and bots, matching
+issue interest; unavailable authors are counted separately. Inline review
+comments, review bodies, and comment reactions are excluded.
 
 If GitHub returns zero closing links across all eligible PRs after an earlier
 snapshot recorded links, the collector checks the Development panel on every

@@ -1,9 +1,9 @@
 {
-  "collectedAt": "2026-12-18T15:04:32.778098+00:00",
+  "collectedAt": "2026-12-23T14:22:45.328414+00:00",
   "excludedAwaitingAuthorPrs": 0,
-  "excludedBotPrs": 6,
-  "excludedDrafts": 53,
-  "openPrs": 200,
+  "excludedBotPrs": 0,
+  "excludedDrafts": 48,
+  "openPrs": 192,
   "prs": [
     {
       "createdAt": "2023-06-19T08:44:17+00:00",
@@ -282,12 +282,6 @@
       "updatedAt": "2026-12-15T13:34:00+00:00"
     },
     {
-      "createdAt": "2026-09-30T10:11:36+00:00",
-      "number": 6850,
-      "title": "fix(ingest): do not track a persist that appended no record",
-      "updatedAt": "2026-11-04T18:13:17+00:00"
-    },
-    {
       "createdAt": "2026-09-30T11:41:57+00:00",
       "number": 6851,
       "title": "fix: Accept empty OTLP logs exports as a no-op",
@@ -360,12 +354,6 @@
       "updatedAt": "2026-11-02T14:31:04+00:00"
     },
     {
-      "createdAt": "2026-11-03T11:29:50+00:00",
-      "number": 6985,
-      "title": "Reduce Memory Consumption - Streaming Coalescing in Quickwit ",
-      "updatedAt": "2026-11-18T15:21:14+00:00"
-    },
-    {
       "createdAt": "2026-11-16T13:56:36+00:00",
       "number": 7017,
       "title": "feat(indexers): add vrl support for otel source input ",
@@ -410,14 +398,8 @@
     {
       "createdAt": "2026-11-29T22:14:58+00:00",
       "number": 7067,
-      "title": "fix: clarify aggregation shape in Swagger schema",
-      "updatedAt": "2026-12-01T19:35:31+00:00"
-    },
-    {
-      "createdAt": "2026-11-30T12:19:16+00:00",
-      "number": 7070,
-      "title": "stop double counting miss in partial request cache",
-      "updatedAt": "2026-11-30T18:24:14+00:00"
+      "title": "fix: accept aggs in the query string of GET search requests",
+      "updatedAt": "2026-12-23T09:51:52+00:00"
     },
     {
       "createdAt": "2026-12-02T12:51:51+00:00",
@@ -429,7 +411,7 @@
       "createdAt": "2026-12-03T20:56:18+00:00",
       "number": 7113,
       "title": "fix(indexing): cancel Uploader tasks on kill switch and bound upload duration",
-      "updatedAt": "2026-12-17T20:40:13+00:00"
+      "updatedAt": "2026-12-22T19:52:45+00:00"
     },
     {
       "createdAt": "2026-12-04T08:38:20+00:00",
@@ -462,12 +444,6 @@
       "updatedAt": "2026-12-07T20:56:23+00:00"
     },
     {
-      "createdAt": "2026-12-08T20:20:14+00:00",
-      "number": 7134,
-      "title": "emit predicate cache stats in root_resource_stats",
-      "updatedAt": "2026-12-09T10:08:29+00:00"
-    },
-    {
       "createdAt": "2026-12-09T10:07:14+00:00",
       "number": 7137,
       "title": "Fix panic in range query on fast text field with long string bound",
@@ -484,12 +460,6 @@
       "number": 7154,
       "title": "Exclude splits \"by\" doc mapping UID(s)",
       "updatedAt": "2026-12-10T19:59:13+00:00"
-    },
-    {
-      "createdAt": "2026-12-10T18:36:52+00:00",
-      "number": 7155,
-      "title": "fix(metastore): run polled file-backed metadata load outside index mutex",
-      "updatedAt": "2026-12-10T20:51:55+00:00"
     },
     {
       "createdAt": "2026-12-10T20:14:35+00:00",
@@ -516,14 +486,44 @@
       "updatedAt": "2026-12-14T08:52:57+00:00"
     },
     {
+      "createdAt": "2026-12-15T14:59:46+00:00",
+      "number": 7171,
+      "title": "fix(search): merge retried leaf partial_hits through top-K sorting",
+      "updatedAt": "2026-12-22T09:39:12+00:00"
+    },
+    {
       "createdAt": "2026-12-17T16:05:11+00:00",
       "number": 7181,
       "title": "docs: document sovereign Azure storage authentication",
       "updatedAt": "2026-12-17T16:23:59+00:00"
+    },
+    {
+      "createdAt": "2026-12-18T21:25:28+00:00",
+      "number": 7188,
+      "title": "Disallow more `bool`, `Option`, and `Result` methods",
+      "updatedAt": "2026-12-18T23:40:58+00:00"
+    },
+    {
+      "createdAt": "2026-12-19T12:48:20+00:00",
+      "number": 7191,
+      "title": "docs: use the default tokenizer for full-text search on dynamic fields",
+      "updatedAt": "2026-12-23T00:22:31+00:00"
+    },
+    {
+      "createdAt": "2026-12-21T15:58:12+00:00",
+      "number": 7196,
+      "title": "fix(indexing): exit MergePipeline cleanly on failure or retry during shutdown",
+      "updatedAt": "2026-12-21T16:32:52+00:00"
+    },
+    {
+      "createdAt": "2026-12-22T22:12:03+00:00",
+      "number": 7200,
+      "title": "Fall back to AWS DMI sysfs when cloud IMDS is unreachable",
+      "updatedAt": "2026-12-22T22:37:59+00:00"
     }
   ],
   "repository": "quickwit-oss/quickwit",
-  "reviewedPrs": 55,
+  "reviewedPrs": 58,
   "schemaVersion": 1,
   "unknownPrs": 0
 }

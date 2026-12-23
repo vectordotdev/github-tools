@@ -1,6 +1,6 @@
 {
-  "collectedAt": "2026-12-18T15:05:04.362858+00:00",
-  "excludedDrafts": 32,
+  "collectedAt": "2026-12-23T13:44:53.869885+00:00",
+  "excludedDrafts": 33,
   "openPrs": 211,
   "prs": [
     {
@@ -426,7 +426,7 @@
       "title": "Geo-search",
       "unattributedComments": 0,
       "uniqueCommenters": 4,
-      "updatedAt": "2026-12-16T20:08:21+00:00"
+      "updatedAt": "2026-12-21T10:09:04+00:00"
     },
     {
       "linkedIssues": [],
@@ -562,25 +562,6 @@
       "unattributedComments": 0,
       "uniqueCommenters": 0,
       "updatedAt": "2026-05-04T02:34:09+00:00"
-    },
-    {
-      "linkedIssues": [
-        {
-          "number": 2285,
-          "reactions": 0,
-          "repository": "quickwit-oss/tantivy",
-          "state": "CLOSED",
-          "title": "term_freq in TermFrequencyRecorder is untested",
-          "unattributedComments": 0,
-          "uniqueCommenters": 2
-        }
-      ],
-      "number": 2934,
-      "reactions": 0,
-      "title": "postings: add a basic test for TermFrequencyRecorder",
-      "unattributedComments": 0,
-      "uniqueCommenters": 0,
-      "updatedAt": "2026-05-17T13:14:24+00:00"
     },
     {
       "linkedIssues": [],
@@ -1484,7 +1465,7 @@
           "state": "OPEN",
           "title": "`save_metas` does not sync the directory after writing `meta.json`",
           "unattributedComments": 0,
-          "uniqueCommenters": 0
+          "uniqueCommenters": 1
         }
       ],
       "number": 3277,
@@ -1520,7 +1501,7 @@
       "title": "Align stop word and stemmer language coverage at 41 languages",
       "unattributedComments": 0,
       "uniqueCommenters": 2,
-      "updatedAt": "2026-12-12T11:41:48+00:00"
+      "updatedAt": "2026-12-22T10:44:25+00:00"
     },
     {
       "linkedIssues": [],
@@ -1567,15 +1548,6 @@
       "unattributedComments": 0,
       "uniqueCommenters": 1,
       "updatedAt": "2026-11-25T15:05:24+00:00"
-    },
-    {
-      "linkedIssues": [],
-      "number": 3291,
-      "reactions": 1,
-      "title": "Optimize SSTable lookups with lazy TermInfo decoding",
-      "unattributedComments": 0,
-      "uniqueCommenters": 1,
-      "updatedAt": "2026-12-13T01:17:57+00:00"
     },
     {
       "linkedIssues": [
@@ -1895,25 +1867,6 @@
     {
       "linkedIssues": [
         {
-          "number": 3237,
-          "reactions": 0,
-          "repository": "quickwit-oss/tantivy",
-          "state": "OPEN",
-          "title": "BooleanWeight::explain suppresses real errors from matching child weights",
-          "unattributedComments": 0,
-          "uniqueCommenters": 0
-        }
-      ],
-      "number": 3350,
-      "reactions": 2,
-      "title": "Propagate real errors from BooleanWeight::explain",
-      "unattributedComments": 0,
-      "uniqueCommenters": 1,
-      "updatedAt": "2026-12-12T02:09:42+00:00"
-    },
-    {
-      "linkedIssues": [
-        {
           "number": 3351,
           "reactions": 0,
           "repository": "quickwit-oss/tantivy",
@@ -1928,7 +1881,7 @@
       "title": "Reduce retained heap memory for Boolean term intersections",
       "unattributedComments": 0,
       "uniqueCommenters": 1,
-      "updatedAt": "2026-12-13T03:39:08+00:00"
+      "updatedAt": "2026-12-21T05:33:36+00:00"
     },
     {
       "linkedIssues": [
@@ -2022,7 +1975,45 @@
       "title": "[stacker] Make arena write safety contracts explicit",
       "unattributedComments": 0,
       "uniqueCommenters": 1,
-      "updatedAt": "2026-12-18T14:59:05+00:00"
+      "updatedAt": "2026-12-18T21:41:05+00:00"
+    },
+    {
+      "linkedIssues": [
+        {
+          "number": 3366,
+          "reactions": 0,
+          "repository": "quickwit-oss/tantivy",
+          "state": "OPEN",
+          "title": "A commit that stops before `meta.json` leaves `<segment>.<opstamp>.del` on disk; the next commit at that opstamp fails with `FileAlreadyExists`",
+          "unattributedComments": 0,
+          "uniqueCommenters": 0
+        }
+      ],
+      "number": 3367,
+      "reactions": 1,
+      "title": "fix(indexer): recover from orphan delete file left by interrupted commit",
+      "unattributedComments": 0,
+      "uniqueCommenters": 2,
+      "updatedAt": "2026-12-21T07:36:06+00:00"
+    },
+    {
+      "linkedIssues": [
+        {
+          "number": 798,
+          "reactions": 0,
+          "repository": "quickwit-oss/tantivy",
+          "state": "OPEN",
+          "title": "document that doc_freq() includes deletes",
+          "unattributedComments": 0,
+          "uniqueCommenters": 1
+        }
+      ],
+      "number": 3369,
+      "reactions": 2,
+      "title": "Document that doc_freq includes deleted documents",
+      "unattributedComments": 0,
+      "uniqueCommenters": 1,
+      "updatedAt": "2026-12-23T02:51:38+00:00"
     }
   ],
   "repository": "quickwit-oss/tantivy",

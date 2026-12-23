@@ -1,7 +1,7 @@
 {
-  "collectedAt": "2026-12-18T15:08:16.770839+00:00",
-  "excludedDrafts": 53,
-  "openPrs": 200,
+  "collectedAt": "2026-12-23T14:22:20.289321+00:00",
+  "excludedDrafts": 48,
+  "openPrs": 192,
   "prs": [
     {
       "linkedIssues": [],
@@ -579,7 +579,7 @@
       "title": "feat(storage): add per-bucket S3 configuration via storage.s3.buckets",
       "unattributedComments": 0,
       "uniqueCommenters": 4,
-      "updatedAt": "2026-12-11T16:15:52+00:00"
+      "updatedAt": "2026-12-21T16:39:08+00:00"
     },
     {
       "linkedIssues": [],
@@ -883,44 +883,6 @@
       "updatedAt": "2026-11-03T09:19:51+00:00"
     },
     {
-      "linkedIssues": [
-        {
-          "number": 6840,
-          "reactions": 0,
-          "repository": "quickwit-oss/quickwit",
-          "state": "OPEN",
-          "title": "[bug] File-backed metastore holds the global state lock across a lazy index load, stalling unrelated metadata operations",
-          "unattributedComments": 0,
-          "uniqueCommenters": 0
-        }
-      ],
-      "number": 6845,
-      "reactions": 1,
-      "title": "fix(metastore): do not hold the state guard across a lazy index load",
-      "unattributedComments": 0,
-      "uniqueCommenters": 0,
-      "updatedAt": "2026-12-17T18:31:00+00:00"
-    },
-    {
-      "linkedIssues": [
-        {
-          "number": 6842,
-          "reactions": 0,
-          "repository": "quickwit-oss/quickwit",
-          "state": "OPEN",
-          "title": "[bug] ingest v2: `commit=wait_for` and `force` requests hang indefinitely when all documents are rejected, because the publish tracker waits for an already published position",
-          "unattributedComments": 0,
-          "uniqueCommenters": 0
-        }
-      ],
-      "number": 6850,
-      "reactions": 1,
-      "title": "fix(ingest): do not track a persist that appended no record",
-      "unattributedComments": 0,
-      "uniqueCommenters": 0,
-      "updatedAt": "2026-11-04T18:13:17+00:00"
-    },
-    {
       "linkedIssues": [],
       "number": 6851,
       "reactions": 1,
@@ -1194,16 +1156,7 @@
       "title": "fix: start shard publication tracking on every ingest router node",
       "unattributedComments": 0,
       "uniqueCommenters": 2,
-      "updatedAt": "2026-12-18T14:52:45+00:00"
-    },
-    {
-      "linkedIssues": [],
-      "number": 6985,
-      "reactions": 1,
-      "title": "Reduce Memory Consumption - Streaming Coalescing in Quickwit ",
-      "unattributedComments": 0,
-      "uniqueCommenters": 2,
-      "updatedAt": "2026-11-18T15:21:14+00:00"
+      "updatedAt": "2026-12-21T15:57:19+00:00"
     },
     {
       "linkedIssues": [],
@@ -1239,7 +1192,7 @@
       "title": "search: add counting download bytes by data type",
       "unattributedComments": 0,
       "uniqueCommenters": 4,
-      "updatedAt": "2026-12-09T08:34:26+00:00"
+      "updatedAt": "2026-12-23T11:57:59+00:00"
     },
     {
       "linkedIssues": [],
@@ -1340,7 +1293,7 @@
       "title": "Replace caching onion",
       "unattributedComments": 0,
       "uniqueCommenters": 1,
-      "updatedAt": "2026-12-02T14:06:49+00:00"
+      "updatedAt": "2026-12-23T13:26:54+00:00"
     },
     {
       "linkedIssues": [
@@ -1356,10 +1309,10 @@
       ],
       "number": 7067,
       "reactions": 3,
-      "title": "fix: clarify aggregation shape in Swagger schema",
+      "title": "fix: accept aggs in the query string of GET search requests",
       "unattributedComments": 0,
       "uniqueCommenters": 2,
-      "updatedAt": "2026-12-01T19:35:31+00:00"
+      "updatedAt": "2026-12-23T09:51:52+00:00"
     },
     {
       "linkedIssues": [],
@@ -1367,62 +1320,8 @@
       "reactions": 2,
       "title": "stop double counting miss in partial request cache",
       "unattributedComments": 0,
-      "uniqueCommenters": 1,
-      "updatedAt": "2026-11-30T18:24:14+00:00"
-    },
-    {
-      "linkedIssues": [],
-      "number": 7084,
-      "reactions": 2,
-      "title": "build(deps): bump the github-actions group with 6 updates",
-      "unattributedComments": 0,
-      "uniqueCommenters": 1,
-      "updatedAt": "2026-12-01T22:37:51+00:00"
-    },
-    {
-      "linkedIssues": [],
-      "number": 7085,
-      "reactions": 2,
-      "title": "build(deps): bump bytestring from 1.5.1 to 1.6.1 in /quickwit",
-      "unattributedComments": 0,
-      "uniqueCommenters": 1,
-      "updatedAt": "2026-12-17T21:13:31+00:00"
-    },
-    {
-      "linkedIssues": [],
-      "number": 7086,
-      "reactions": 1,
-      "title": "build(deps): bump reqsign-google from 3.2.0 to 4.0.0 in /quickwit",
-      "unattributedComments": 0,
-      "uniqueCommenters": 1,
-      "updatedAt": "2026-12-17T21:13:58+00:00"
-    },
-    {
-      "linkedIssues": [],
-      "number": 7089,
-      "reactions": 2,
-      "title": "build(deps): bump vrl from 0.38.0 to 0.41.0 in /quickwit",
-      "unattributedComments": 0,
-      "uniqueCommenters": 1,
-      "updatedAt": "2026-12-17T21:14:18+00:00"
-    },
-    {
-      "linkedIssues": [],
-      "number": 7094,
-      "reactions": 2,
-      "title": "build(deps): bump serde_with from 3.24.0 to 3.25.0 in /quickwit",
-      "unattributedComments": 0,
-      "uniqueCommenters": 1,
-      "updatedAt": "2026-12-01T22:38:08+00:00"
-    },
-    {
-      "linkedIssues": [],
-      "number": 7095,
-      "reactions": 1,
-      "title": "build(deps): bump the npm-dependencies group across 1 directory with 19 updates",
-      "unattributedComments": 0,
-      "uniqueCommenters": 1,
-      "updatedAt": "2026-12-17T17:50:24+00:00"
+      "uniqueCommenters": 3,
+      "updatedAt": "2026-12-23T11:20:43+00:00"
     },
     {
       "linkedIssues": [],
@@ -1450,7 +1349,7 @@
       "title": "fix(indexing): cancel Uploader tasks on kill switch and bound upload duration",
       "unattributedComments": 0,
       "uniqueCommenters": 2,
-      "updatedAt": "2026-12-17T20:40:13+00:00"
+      "updatedAt": "2026-12-22T19:52:45+00:00"
     },
     {
       "linkedIssues": [],
@@ -1543,7 +1442,7 @@
       "title": "emit predicate cache stats in root_resource_stats",
       "unattributedComments": 0,
       "uniqueCommenters": 2,
-      "updatedAt": "2026-12-09T10:08:29+00:00"
+      "updatedAt": "2026-12-23T10:57:25+00:00"
     },
     {
       "linkedIssues": [
@@ -1600,25 +1499,6 @@
       "unattributedComments": 0,
       "uniqueCommenters": 1,
       "updatedAt": "2026-12-10T19:59:13+00:00"
-    },
-    {
-      "linkedIssues": [
-        {
-          "number": 7003,
-          "reactions": 0,
-          "repository": "quickwit-oss/quickwit",
-          "state": "OPEN",
-          "title": "[bug] File-backed metastore blocks index reads during each metadata polling reload",
-          "unattributedComments": 0,
-          "uniqueCommenters": 0
-        }
-      ],
-      "number": 7155,
-      "reactions": 3,
-      "title": "fix(metastore): run polled file-backed metadata load outside index mutex",
-      "unattributedComments": 0,
-      "uniqueCommenters": 1,
-      "updatedAt": "2026-12-10T20:51:55+00:00"
     },
     {
       "linkedIssues": [
@@ -1688,6 +1568,15 @@
     },
     {
       "linkedIssues": [],
+      "number": 7171,
+      "reactions": 2,
+      "title": "fix(search): merge retried leaf partial_hits through top-K sorting",
+      "unattributedComments": 0,
+      "uniqueCommenters": 1,
+      "updatedAt": "2026-12-22T09:39:12+00:00"
+    },
+    {
+      "linkedIssues": [],
       "number": 7181,
       "reactions": 2,
       "title": "docs: document sovereign Azure storage authentication",
@@ -1697,12 +1586,86 @@
     },
     {
       "linkedIssues": [],
-      "number": 7183,
-      "reactions": 2,
-      "title": "Fix throttling class label in GetObject attempt errors metric description",
+      "number": 7182,
+      "reactions": 3,
+      "title": "fix uneven compactor CPU usage",
       "unattributedComments": 0,
       "uniqueCommenters": 1,
-      "updatedAt": "2026-12-17T20:17:48+00:00"
+      "updatedAt": "2026-12-21T22:20:46+00:00"
+    },
+    {
+      "linkedIssues": [],
+      "number": 7188,
+      "reactions": 2,
+      "title": "Disallow more `bool`, `Option`, and `Result` methods",
+      "unattributedComments": 0,
+      "uniqueCommenters": 1,
+      "updatedAt": "2026-12-18T23:40:58+00:00"
+    },
+    {
+      "linkedIssues": [],
+      "number": 7190,
+      "reactions": 3,
+      "title": "Interleave search job placement by split_id hash instead of sorting by cost",
+      "unattributedComments": 0,
+      "uniqueCommenters": 1,
+      "updatedAt": "2026-12-22T10:06:12+00:00"
+    },
+    {
+      "linkedIssues": [
+        {
+          "number": 3696,
+          "reactions": 0,
+          "repository": "quickwit-oss/quickwit",
+          "state": "OPEN",
+          "title": "Update doc examples/tutorials using the dynamic mappings",
+          "unattributedComments": 0,
+          "uniqueCommenters": 0
+        }
+      ],
+      "number": 7191,
+      "reactions": 3,
+      "title": "docs: use the default tokenizer for full-text search on dynamic fields",
+      "unattributedComments": 0,
+      "uniqueCommenters": 1,
+      "updatedAt": "2026-12-23T00:22:31+00:00"
+    },
+    {
+      "linkedIssues": [
+        {
+          "number": 7063,
+          "reactions": 0,
+          "repository": "quickwit-oss/quickwit",
+          "state": "OPEN",
+          "title": "MergePipeline deadlocks on graceful shutdown if a merge actor fails before or during shutdown",
+          "unattributedComments": 0,
+          "uniqueCommenters": 1
+        }
+      ],
+      "number": 7196,
+      "reactions": 2,
+      "title": "fix(indexing): exit MergePipeline cleanly on failure or retry during shutdown",
+      "unattributedComments": 0,
+      "uniqueCommenters": 2,
+      "updatedAt": "2026-12-21T16:32:52+00:00"
+    },
+    {
+      "linkedIssues": [],
+      "number": 7199,
+      "reactions": 3,
+      "title": "fix(indexing): resolve and validate tag fields against each split schema",
+      "unattributedComments": 0,
+      "uniqueCommenters": 1,
+      "updatedAt": "2026-12-22T23:29:15+00:00"
+    },
+    {
+      "linkedIssues": [],
+      "number": 7200,
+      "reactions": 2,
+      "title": "Fall back to AWS DMI sysfs when cloud IMDS is unreachable",
+      "unattributedComments": 0,
+      "uniqueCommenters": 1,
+      "updatedAt": "2026-12-22T22:37:59+00:00"
     }
   ],
   "repository": "quickwit-oss/quickwit",

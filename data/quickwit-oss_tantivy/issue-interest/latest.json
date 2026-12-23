@@ -1,5 +1,5 @@
 {
-  "collectedAt": "2026-12-18T15:00:37.174199+00:00",
+  "collectedAt": "2026-12-23T13:44:46.164123+00:00",
   "issues": [
     {
       "number": 7,
@@ -2505,7 +2505,7 @@
       "reactions": 0,
       "title": "`save_metas` does not sync the directory after writing `meta.json`",
       "unattributedComments": 0,
-      "uniqueCommenters": 0
+      "uniqueCommenters": 1
     },
     {
       "number": 3287,
@@ -2562,6 +2562,13 @@
       "title": "MemoryArena::write_at / store writes uninitialized padding bytes, causing UB when read back via slice",
       "unattributedComments": 0,
       "uniqueCommenters": 1
+    },
+    {
+      "number": 3366,
+      "reactions": 0,
+      "title": "A commit that stops before `meta.json` leaves `<segment>.<opstamp>.del` on disk; the next commit at that opstamp fails with `FileAlreadyExists`",
+      "unattributedComments": 0,
+      "uniqueCommenters": 0
     }
   ],
   "repository": "quickwit-oss/tantivy",
