@@ -155,7 +155,7 @@ fn linked_issue(
 fn collect(
     config: &Config,
     mut fetch: impl FnMut(&str, Value) -> Result<Value>,
-) -> Result<Snapshot> {
+) -> Result<(Snapshot, bool)> {
     let query = format!("{PRS}\n{ISSUE}");
     let nodes = gql::paginate(
         "open PR interest",
@@ -180,6 +180,7 @@ fn collect(
         prs: vec![],
     };
     let mut cache = HashMap::<String, LinkedIssue>::new();
+    let mut has_closing_references = false;
     for node in nodes {
         ensure!(gql::string(&node, "state")? == "OPEN", "Expected open PR");
         if gql::required(&node, "isDraft")?
@@ -203,6 +204,7 @@ fn collect(
                 )
             },
         )?;
+        has_closing_references |= !linked.is_empty();
         let mut linked_issues = vec![];
         for issue in linked {
             if !is_public_linked_issue(&issue)? {
@@ -228,7 +230,7 @@ fn collect(
         });
     }
     snapshot.prs.sort_by_key(|pr| pr.number);
-    Ok(snapshot)
+    Ok((snapshot, has_closing_references))
 }
 
 // A repository-wide empty connection can be a successful but incomplete API response.
@@ -238,7 +240,7 @@ fn recover_closing_links(
     fetch: &mut impl FnMut(&str, Value) -> Result<Value>,
     mut panel: impl FnMut(&str, u64) -> Result<Vec<(String, u64)>>,
 ) -> Result<()> {
-    if snapshot.prs.is_empty() || snapshot.prs.iter().any(|pr| !pr.linked_issues.is_empty()) {
+    if snapshot.prs.is_empty() {
         return Ok(());
     }
     let bytes = match std::fs::read(directory.join("latest.json")) {
@@ -314,8 +316,10 @@ fn run_with_fetch(
     mut fetch: impl FnMut(&str, Value) -> Result<Value>,
     panel: impl FnMut(&str, u64) -> Result<Vec<(String, u64)>>,
 ) -> Result<()> {
-    let mut snapshot = collect(config, &mut fetch)?;
-    recover_closing_links(&mut snapshot, directory, &mut fetch, panel)?;
+    let (mut snapshot, has_closing_references) = collect(config, &mut fetch)?;
+    if !has_closing_references {
+        recover_closing_links(&mut snapshot, directory, &mut fetch, panel)?;
+    }
     snapshot.collected_at = Utc::now().to_rfc3339();
     snapshots::save_latest(directory, &snapshot)?;
     println!(
@@ -363,7 +367,7 @@ mod tests {
     #[test]
     fn paginates_prs_links_and_comments_and_caches_shared_cross_repo_closed_issues() {
         let mut calls = 0;
-        let result=collect(&config(),|q,v| { calls+=1; Ok(match calls {
+        let (result, has_closing_references)=collect(&config(),|q,v| { calls+=1; Ok(match calls {
             1=>json!({"repository":{"pullRequests":page(vec![pr(1,false,page(vec![issue("one/repo",7)],Some("links-2")))],Some("prs-2"))}}),
             2=>{ assert_eq!(v["after"],"prs-2"); json!({"repository":{"pullRequests":page(vec![pr(2,false,page(vec![issue("one/repo",7)],None)),pr(3,true,page(vec![],None))],None)}}) },
             3=>{ assert!(q.contains("node(id:$id)")); assert_eq!(v["after"],"links-2"); json!({"node":{"closingIssuesReferences":page(vec![issue("two/repo",7)],None)}}) },
@@ -371,6 +375,7 @@ mod tests {
             _=>panic!("Unexpected request"),
         }) }).unwrap();
         assert_eq!(calls, 5);
+        assert!(has_closing_references);
         assert_eq!(result.excluded_drafts, 1);
         assert_eq!(result.prs.len(), 2);
         assert_eq!(result.prs[0].engagement.unique_commenters, 1);
@@ -411,7 +416,7 @@ mod tests {
         );
     }
     fn prior_snapshot(dir: &Path) -> Vec<u8> {
-        let mut previous = collect(&config(), |_, _| {
+        let (mut previous, _) = collect(&config(), |_, _| {
             Ok(json!({"repository":{"pullRequests":page(
             vec![pr(1,false,page(vec![],None))],None)}}))
         })
@@ -442,9 +447,9 @@ mod tests {
             dir.path(),
             |query, variables| {
                 if query.contains("pullRequests(") {
-                    let prs = (1..=4)
-                        .map(|n| pr(n, n == 4, page(vec![], None)))
-                        .collect();
+                    let mut prs: Vec<_> =
+                        (1..=3).map(|n| pr(n, false, page(vec![], None))).collect();
+                    prs.push(pr(4, true, page(vec![issue("other/repo", 9)], None)));
                     Ok(json!({"repository": {"pullRequests": page(prs, None)}}))
                 } else if query.contains("issue(number:") {
                     let number = variables["number"].as_u64().unwrap();
@@ -481,6 +486,43 @@ mod tests {
             assert_eq!(pr.linked_issues[0].engagement.reactions, 7);
         }
         assert_eq!(snapshot.excluded_drafts, 1);
+    }
+
+    #[test]
+    fn private_only_graphql_links_clear_previous_public_links_without_panel_recovery() {
+        let dir = TempDir::new();
+        prior_snapshot(dir.path());
+        let mut fetched_continuation = false;
+        run_with_fetch(
+            &config(),
+            dir.path(),
+            |query, variables| {
+                if query.contains("pullRequests(") {
+                    let links = page(
+                        vec![json!({"id": "internal", "repository": {"visibility": "INTERNAL"}})],
+                        Some("links-2"),
+                    );
+                    let prs = page(vec![pr(1, false, links)], None);
+                    Ok(json!({"repository": {"pullRequests": prs}}))
+                } else if query.contains("closingIssuesReferences(") {
+                    assert_eq!(variables["after"], "links-2");
+                    fetched_continuation = true;
+                    let links = page(
+                        vec![json!({"id": "private", "repository": {"visibility": "PRIVATE"}})],
+                        None,
+                    );
+                    Ok(json!({"node": {"closingIssuesReferences": links}}))
+                } else {
+                    Ok(json!({"repository": {"nameWithOwner": "example/project", "visibility": "PUBLIC"}}))
+                }
+            },
+            |_, _| anyhow::bail!("A missing Development panel should not block this snapshot"),
+        )
+        .unwrap();
+        assert!(fetched_continuation);
+        let bytes = fs::read(dir.path().join("latest.json")).unwrap();
+        let saved: Snapshot = serde_json::from_slice(&bytes).unwrap();
+        assert!(saved.prs[0].linked_issues.is_empty());
     }
 
     #[test]
